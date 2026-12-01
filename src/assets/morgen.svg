@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_2528_4461" x1="39.85" x2="39.85" y1="9.727" y2="69.78" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F692AE" offset="0"/>
+      <stop stop-color="#FCB19B" offset=".5156"/>
+      <stop stop-color="#FCBA79" offset=".724"/>
+      <stop stop-color="#FBC936" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_2528_4461" x1="39.85" x2="39.85" y1="9.727" y2="69.78" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F692AE" offset="0"/>
+      <stop stop-color="#FAA89F" stop-opacity=".54" offset=".3021"/>
+      <stop stop-color="#FCAB8F" stop-opacity=".23" offset=".6458"/>
+      <stop stop-color="#FBC41B" stop-opacity=".81" offset="1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="255" cy="254.4" r="192.2" fill="url(#paint0_linear_2528_4461)"/>
+  <circle cx="255" cy="254.4" r="192.2" fill="url(#paint1_linear_2528_4461)" fill-opacity=".5"/>
+</svg>
