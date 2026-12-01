@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_1101_6512" x2="80" y2="80" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#735CFF" offset="0"/>
+      <stop stop-color="#2D7CF4" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#paint0_linear_1101_6512)"/>
+  <path d="m223.9 135.2c0-17.6 13.95-31.42 31.17-31.42h89.54l70.98 72.45v199.9c0 17.92-14.34 32.06-31.81 32.06h-128.1c-17.6 0-31.81-14.27-31.81-32.06v-240.9z" fill="#fff"/>
+  <path d="m344.6 103.8 70.98 72.26h-46.78c-13.7 0-24.19-10.37-24.19-23.42v-48.83z" fill="#C2CAFF"/>
+  <rect x="250.6" y="225.9" width="130.8" height="27.99" rx="14" fill="#5B5EF9"/>
+  <rect x="250.6" y="282" width="130.8" height="27.77" rx="13.89" fill="#5B5EF9"/>
+  <rect x="250.6" y="338.5" width="82.89" height="27.16" rx="13.58" fill="#5B5EF9"/>
+  <rect x="113.8" y="177.7" width="84.55" height="28.18" rx="14.09" fill="#B9C3FF"/>
+  <rect x="73.75" y="242" width="124.6" height="28.45" rx="14.23" fill="#B9C3FF"/>
+  <rect x="129.7" y="305.8" width="68.67" height="28.09" rx="14.04" fill="#B9C3FF"/>
+</svg>
