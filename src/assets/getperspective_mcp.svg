@@ -1,6 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 256.00 256.00" width="128" height="128">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 256.00 256.00" width="128" height="128"><desc>redeploy 202612021837</desc>
 <circle fill="#7629c8" cx="50.23" cy="46.20" r="21.72"/>
 <circle fill="#ad1bc1" cx="201.92" cy="46.17" r="21.77"/>
 <rect fill="#9f7fea" x="105.09" y="55.56" width="43.92" height="176.88" rx="21.40"/>
