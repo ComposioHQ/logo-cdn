@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_2122_5962" x1="36.86" x2="36.86" y1="4.059" y2="43.33" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EB1946" offset="0"/>
+      <stop stop-color="#ED4C36" offset=".3281"/>
+      <stop stop-color="#F0792A" offset=".6458"/>
+      <stop stop-color="#F59D27" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_2122_5962" x1="66.04" x2="33.67" y1="5.434" y2="41.53" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B30048" offset="0"/>
+      <stop stop-color="#CB273D" offset=".4375"/>
+      <stop stop-color="#E9742D" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m315.3 25.98c-118.7 0-221.4 98.11-225.5 214.3 7.04-9.472 17.92-15.81 30.72-15.81 17.09 0 32.06 11.52 36.54 27.07 3.84-3.584 8.448-5.568 14.34-5.568 11.65 0 20.86 9.152 20.86 20.8 0 2.56-0.256 5.056-0.768 7.232 2.432 1.088 4.352 2.112 6.272 3.584 2.56-7.168 8.768-12.16 16.64-12.16 1.536 0 2.88 0.192 4.16 0.512-0.576-4.8-0.896-9.152-0.896-13.57 0-55.49 46.02-98.43 96.38-98.43 9.792 0 19.26 1.536 27.9 3.52 5.568 1.152 11.2 1.792 16.83 1.792 35.65 0 63.74-28.61 63.74-64.38 0-29.31-19.65-54.53-46.91-61.25-18.75-4.8-39.3-7.68-60.35-7.68z" fill="url(#paint0_linear_2122_5962)"/>
+  <path d="m372 34.75c-86.78 23.62-156.4 101.8-156.4 194.9 0 9.344 0.64 18.88 1.6 27.97 0.064 0.512 0.512 0.512 0.64 0-0.384-1.728-0.256-3.008-0.256-4.8 0-57.41 47.42-98.94 96.51-98.94 9.664 0 19.2 1.536 27.84 3.52 5.568 1.152 11.46 1.92 16.96 1.92 35.78 0 63.55-28.74 63.55-64.58 0-32.13-23.3-57.41-50.43-60.03z" fill="url(#paint1_linear_2122_5962)"/>
+  <circle cx="119.7" cy="269" r="34.54" fill="#F3AB20"/>
+  <circle cx="144.4" cy="328.7" r="18.47" fill="#F3AB20"/>
+  <circle cx="194.4" cy="321.2" r="26.02" fill="#F3AB20"/>
+  <circle cx="233.8" cy="347.5" r="15.01" fill="#F3AB20"/>
+  <circle cx="139.5" cy="381.8" r="23.51" fill="#F3AB20"/>
+  <circle cx="103.6" cy="334.8" r="12.34" fill="#F3AB20"/>
+  <circle cx="172.9" cy="266.7" r="12.63" fill="#F3AB20"/>
+  <circle cx="215" cy="281.7" r="8.144" fill="#F3AB20"/>
+  <circle cx="187.2" cy="283.6" r="4.563" fill="#F3AB20"/>
+  <circle cx="199.3" cy="366.6" r="7.426" fill="#F5B324"/>
+  <circle cx="181.6" cy="392.3" r="13.34" fill="#FCC013"/>
+  <circle cx="228.8" cy="394.5" r="15.91" fill="#FCC311"/>
+  <circle cx="241.9" cy="431.9" r="10.99" fill="#FCCC0D"/>
+  <circle cx="198.5" cy="439.3" r="13.08" fill="#FCC412"/>
+  <circle cx="277" cy="459.7" r="17.18" fill="#FDCF0A"/>
+  <circle cx="271.8" cy="412.8" r="14.23" fill="#FDCF0A"/>
+  <circle cx="292.4" cy="389.9" r="9.413" fill="#FCCC10"/>
+  <circle cx="267.7" cy="364.5" r="9.413" fill="#FBCD15"/>
+  <circle cx="302" cy="431.7" r="9.413" fill="#FCCC0D"/>
+  <circle cx="318.6" cy="405.6" r="7.888" fill="#FCCD16"/>
+  <circle cx="326.6" cy="452" r="8.144" fill="#FDCF11"/>
+  <circle cx="348.8" cy="433.3" r="7.375" fill="#FCCC13"/>
+  <circle cx="341.6" cy="395.4" r="3.456" fill="#FDDA61"/>
+  <circle cx="388.6" cy="426.2" r="5.444" fill="#FDCF26"/>
+  <circle cx="376.9" cy="449.5" r="5.882" fill="#FDD534"/>
+</svg>
