@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_4115_6152" x1="8.937" x2="3.139" y1="3.255" y2="16.02" gradientTransform="scale(16)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64D0A3" offset="0"/>
+      <stop stop-color="#91E0BD" offset=".5104"/>
+      <stop stop-color="#B0EBD5" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_4115_6152" x1="16" x2="29.04" y1="3.03" y2="16.02" gradientTransform="scale(16)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#57C898" offset="0"/>
+      <stop stop-color="#3D9276" offset=".3802"/>
+      <stop stop-color="#26514D" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_4115_6152" x1="3.139" x2="17.55" y1="16.02" y2="28.94" gradientTransform="scale(16)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B0EBD5" offset="0"/>
+      <stop stop-color="#E9FAF3" offset=".6875"/>
+      <stop stop-color="#fff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_4115_6152" x1="27.04" x2="21.24" y1="16.02" y2="27.77" gradientTransform="scale(16)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E685C" offset="0"/>
+      <stop stop-color="#203E42" offset=".5365"/>
+      <stop stop-color="#1B1F2F" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#1A1E2E"/>
+  <path d="m256.2 32.32c-122.6 0-224.2 99.84-224.2 224h31.36c0-107 87.52-192.6 192.8-192.6v-31.36z" fill="url(#paint0_linear_4115_6152)"/>
+  <path d="m256.2 32.32v31.36c105.8 0 192.5 84.16 192.5 192.6h31.36c0-123.4-101.1-224-223.8-224z" fill="url(#paint1_linear_4115_6152)"/>
+  <path d="m63.36 256.3h-31.36c0 126.1 102.6 223.7 224.2 223.7v-31.68c-104.6 0-192.8-85.12-192.8-192z" fill="url(#paint2_linear_4115_6152)"/>
+  <path d="m448.6 256.3c0 84.96-54.88 156.6-126.9 181.1l-11.04 27.04c96.32-22.56 169.3-107.5 169.3-208.2h-31.36z" fill="url(#paint3_linear_4115_6152)"/>
+  <path d="m379.4 182.2-43.84 109.4-43.52-109.4h-35.68l60.8 149.8-44.64 108.8c-2.56 5.28-4.16 6.72-6.56 7.04l-1.76 0.32v31.52h0.8c16.96-0.32 30.4-10.72 36.48-26.72l111.5-270.7h-33.6z" fill="#fff"/>
+  <path d="m187.7 302.2c-24.8 0-43.84-20.48-43.84-46.08 0-25.92 19.52-46.56 43.84-46.56 18.56 0 35.52 12 42.08 27.84l29.92-10.08c-10.88-28.64-39.68-48.16-72.32-48.16-41.76 0-77.12 33.12-77.12 76.48 0 44.64 36.16 76.96 77.44 76.96 32.48 0 62.56-20.8 72-48l-29.92-10.4c-6.24 16.48-23.68 28-42.08 28z" fill="#fff"/>
+</svg>
