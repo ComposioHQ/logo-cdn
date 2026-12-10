@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 192.00 192.00" width="128" height="128">
+<path fill="#ff0000" d="
+  M 101.73 0.00
+  C 150.94 3.97 188.12 40.95 192.00 90.20
+  L 192.00 101.62
+  C 188.20 150.92 151.00 188.09 101.73 192.00
+  L 90.19 192.00
+  C 41.02 187.97 3.95 151.11 0.00 101.90
+  L 0.00 90.32
+  C 3.94 41.13 40.82 3.98 90.04 0.00
+  L 101.73 0.00
+  Z"
+/>
+</svg>
