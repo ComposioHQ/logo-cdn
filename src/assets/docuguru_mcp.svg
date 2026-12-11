@@ -1,0 +1,32 @@
+<svg width="128" height="128" viewBox="154 130 460 460" xmlns="http://www.w3.org/2000/svg">
+  <!-- Same document mark as logo.svg, cropped tight so it fills the tab icon.
+       No wordmark / no shadow: unreadable mush at 16px. -->
+  <defs>
+    <linearGradient id="docGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="foldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <clipPath id="docClip">
+      <rect id="docRect" x="204" y="140" width="360" height="440" rx="80" ry="80"/>
+    </clipPath>
+  </defs>
+
+  <use href="#docRect" fill="url(#docGradient)"/>
+  <g clip-path="url(#docClip)">
+    <path d="M564 140 L564 260 L444 140 Z" fill="url(#foldGradient)"/>
+  </g>
+
+  <g opacity="0.9">
+    <rect x="250" y="215" rx="8" ry="8" width="150" height="16" fill="#e0e7ff"/>
+    <rect x="250" y="245" rx="8" ry="8" width="120" height="16" fill="#c7d2fe" opacity="0.95"/>
+  </g>
+  <g fill="#a5b4fc" opacity="0.95">
+    <rect x="250" y="430" rx="9" ry="9" width="290" height="18"/>
+    <rect x="250" y="465" rx="9" ry="9" width="260" height="18"/>
+    <rect x="250" y="500" rx="9" ry="9" width="220" height="18"/>
+  </g>
+</svg>
