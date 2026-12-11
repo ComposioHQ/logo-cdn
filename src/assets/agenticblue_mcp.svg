@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_6344_48731" x1="23.11" x2="58.28" y1="64.84" y2="16.25" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2391B1" offset="0" />
+      <stop stop-color="#27A9ED" offset=".1449" />
+      <stop stop-color="#317AF6" offset=".4147" />
+      <stop stop-color="#2D62F0" offset=".6325" />
+      <stop stop-color="#217CF6" offset=".8678" />
+      <stop stop-color="#3285F7" offset="1" />
+    </linearGradient>
+    <radialGradient id="paint1_radial_6344_48731" cx="0" cy="0" r="1" gradientTransform="matrix(6.125e-15 100 -103.7 6.349e-15 195.7 164)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".51" offset="0" />
+      <stop stop-color="#fff" stop-opacity="0" offset="1" />
+    </radialGradient>
+    <radialGradient id="paint2_radial_6344_48731" cx="0" cy="0" r="1" gradientTransform="matrix(4.873e-15 79.58 -84.94 5.201e-15 158.3 350)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21C1EF" stop-opacity=".44" offset="0" />
+      <stop stop-color="#21C1EF" stop-opacity="0" offset="1" />
+    </radialGradient>
+    <radialGradient id="paint3_radial_6344_48731" cx="0" cy="0" r="1" gradientTransform="matrix(5.565e-15 90.88 -103.3 6.327e-15 344.8 363.7)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5028E6" stop-opacity=".44" offset="0" />
+      <stop stop-color="#441CC0" stop-opacity="0" offset="1" />
+    </radialGradient>
+    <linearGradient id="paint4_linear_6344_48731" x1="39.99" x2="39.99" y1="9.555" y2="70.45" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#71ADF6" offset="0" />
+      <stop stop-color="#207CF2" stop-opacity="0" offset=".08333" />
+      <stop stop-color="#2547A0" stop-opacity="0" offset=".9167" />
+      <stop stop-color="#20418B" offset="1" />
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="194.8" fill="url(#paint0_linear_6344_48731)" />
+  <ellipse cx="195.7" cy="164" rx="103.7" ry="100" fill="url(#paint1_radial_6344_48731)" opacity=".8" />
+  <ellipse cx="158.3" cy="350" rx="84.94" ry="79.58" fill="url(#paint2_radial_6344_48731)" opacity=".8" />
+  <ellipse cx="344.8" cy="363.7" rx="103.3" ry="90.88" fill="url(#paint3_radial_6344_48731)" opacity=".8" />
+  <circle cx="256" cy="256" r="194.8" fill="url(#paint4_linear_6344_48731)" opacity=".6" />
+</svg>
