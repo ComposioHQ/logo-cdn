@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_11540_32742" x1="6.691" x2="73.22" y1="6.795" y2="73.33" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00C2FF" offset="0"/>
+      <stop stop-color="#1852FC" offset=".224"/>
+      <stop stop-color="#412BFB" offset=".4583"/>
+      <stop stop-color="#7A17FA" offset=".7344"/>
+      <stop stop-color="#E704F9" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_11540_32742" x1="6.691" x2="73.22" y1="6.795" y2="73.33" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11F8FF" offset="0"/>
+      <stop stop-color="#1685FC" stop-opacity="0" offset=".1146"/>
+      <stop stop-color="#C834FE" stop-opacity="0" offset=".8802"/>
+      <stop stop-color="#FF31F9" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_11540_32742" x1="27.1" x2="53.51" y1="14.94" y2="68.22" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F7FC" offset="0"/>
+      <stop stop-color="#EDE9FD" offset=".5521"/>
+      <stop stop-color="#E6DDFB" offset=".7656"/>
+      <stop stop-color="#D4C8F9" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_11540_32742" x1="48.84" x2="48.84" y1="23.21" y2="52.1" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F0FC" offset="0"/>
+      <stop stop-color="#EDE9FD" offset=".5573"/>
+      <stop stop-color="#E7E3FC" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear_11540_32742" x1="46.12" x2="46.12" y1="37.55" y2="40.6" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1822C4" offset="0"/>
+      <stop stop-color="#3834FB" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m391.7 8.192h-271.4c-61.63 0-111.4 47.23-111.4 110.7v267.8c0 64.32 50.24 108.3 110.1 108.3h271.2c60.74 0 111.5-45.18 111.5-109.6v-266.4c0-63.49-49.79-110.7-110.1-110.7z" fill="url(#paint0_linear_11540_32742)"/>
+  <path d="m391 11.97h-270.1c-59.65 0-107.8 45.76-107.8 106.2v267.8c0 61.38 48.96 105.1 106.6 105.1h270.1c58.43 0 107.2-44.86 107.2-105.8v-267.1c0-59.9-47.94-106.2-106-106.2z" opacity=".8" stroke="url(#paint1_linear_11540_32742)" stroke-width="5.867"/>
+  <path d="m427.2 257.5-46.34-30.14-46.21 40.7s48.32 31.49 47.49 32.58c-1.472 2.304-64.64-16.96-64.64-16.96l-73.86 64.9c-9.344 8.192-21.25 13.18-33.86 13.18-25.66 0-46.27-20.03-46.27-46.21 0-16.83 9.664-31.74 23.55-41.47l36.86-25.34h-149.1c-6.016 0-10.56 3.904-10.56 9.088 0 5.568 4.544 9.088 10.05 9.088h65.34c3.904 0 6.208 2.496 6.208 5.504 0 3.52-2.624 5.952-6.272 5.952h-33.28c-5.44 0-8.448 3.712-8.448 8.448v111c0 27.78 24.32 48.19 49.66 48.19 8.512 0 16.77-2.176 24.13-5.824l251.5-132.3c11.33-6.08 18.56-16.96 18.56-29.89 0-9.536-5.312-15.49-14.46-20.54z" fill="#1C0CC2" opacity=".68"/>
+  <path d="m106 240.3h117l-28.29-13.7c-11.07-5.504-18.5-15.62-18.5-27.65 0-16.38 13.76-29.5 29.76-29.5 8.192 0 15.74 3.712 21.82 9.088l43.84 40.9c3.072 2.752 6.528 3.264 9.984 1.152l45.95-31.74-167.3-100.2c-6.72-4.032-14.27-6.208-22.14-6.208-22.4 0-40.64 17.09-40.64 39.74v108c0 6.016 3.072 10.11 8.512 10.11z" fill="#1224CE" opacity=".68"/>
+  <path d="m426.7 250.4-46.66-28.29-45.25 40.64s48.06 33.22 47.36 34.69c-1.024 2.688-64.7-17.15-64.7-17.15l-74.05 66.3c-9.152 8-20.99 13.44-33.47 13.44-25.73 0-45.7-21.12-45.7-47.3 0-17.34 9.984-31.94 24.06-41.66l35.33-23.74h-149.2c-5.824 0-9.92 4.032-9.92 8.96 0 5.312 4.032 8.832 9.408 8.832h65.6c3.968 0 6.4 2.56 6.4 6.144 0 3.904-2.816 6.592-6.592 6.592h-32.96c-5.504 0-8.448 3.392-8.448 8.576v109c0 28.35 24.38 48.45 49.6 48.45 8.512 0 17.02-2.112 24.26-5.824l251.1-132.7c11.58-6.336 18.37-16.96 18.37-29.95 0-10.62-5.248-18.82-14.53-25.02z" fill="url(#paint2_linear_11540_32742)"/>
+  <path d="m105.7 235.8h116.9l-28.48-13.38c-10.88-5.504-17.92-15.36-17.92-26.5 0-16.06 14.02-29.44 30.08-29.44 8.192 0 15.94 3.84 21.95 9.344l43.07 40.45c3.072 2.944 6.208 3.648 9.664 1.472l45.25-30.91-165.5-100.6c-6.656-3.968-14.4-6.656-22.4-6.656-22.34 0-40.7 17.73-40.7 40.58v106.9c0 5.376 3.2 8.768 8.064 8.768z" fill="url(#paint2_linear_11540_32742)"/>
+  <path d="m389.1 159.3-186 129.3c-6.976 5.056-10.88 12.16-10.88 21.12 0 13.57 11.26 23.74 23.87 23.74 6.784 0 13.38-2.816 18.56-6.912 71.62-56.7 145.5-122.8 203.6-175.9 0-1.536-24.38-6.912-49.09 8.64z" fill="url(#paint3_linear_11540_32742)"/>
+  <circle cx="295.2" cy="250.1" r="9.911" fill="url(#paint4_linear_11540_32742)"/>
+</svg>
