@@ -1,0 +1,18 @@
+<!--
+  Browser/search favicon variant of public/brand/connie-icon.svg.
+
+  The #030303 base keeps the icon full bleed (Yann, 2026-10-25) and prevents
+  transparent corners from turning white on hosts that do not apply a crop.
+  The rounded plate and asterisk geometry stay identical to the brand master.
+-->
+<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="favicon-bg" x1="16" y1="0" x2="16" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D2D2D"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="#030303"/>
+  <rect width="32" height="32" rx="8" fill="url(#favicon-bg)"/>
+  <path transform="translate(6.51241 6.11593) scale(1.4)" d="M8.00977 5.13477L12.2285 2.7002L13.5537 4.99512L9.42676 7.37695L13.5537 9.75977L12.2285 12.0547L8.00977 9.61914V14.1201H5.36035V9.72461L1.3252 12.0547L0 9.75977L4.12695 7.37695L0 4.99512L1.3252 2.7002L5.36035 5.0293V0H8.00977V5.13477Z" fill="#FFFFFF"/>
+</svg>
