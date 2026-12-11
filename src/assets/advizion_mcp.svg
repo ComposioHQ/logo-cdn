@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_3108_5426" x1="17.99" x2="30.69" y1="59.65" y2="23.35" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FA0668" offset="0"/>
+      <stop stop-color="#C8179F" offset=".2544"/>
+      <stop stop-color="#2742E7" offset=".5664"/>
+      <stop stop-color="#902BC5" offset=".7218"/>
+      <stop stop-color="#F10A77" offset=".9832"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_3108_5426" x1="63.39" x2="41.13" y1="48.64" y2="12.11" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0097FD" offset="0"/>
+      <stop stop-color="#1984F7" offset=".2835"/>
+      <stop stop-color="#B146BC" offset=".6147"/>
+      <stop stop-color="#E91E77" offset=".8366"/>
+      <stop stop-color="#F9105E" offset=".9392"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_3108_5426" x1="64.68" x2="29.34" y1="47.8" y2="67.22" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05A9FC" offset="0"/>
+      <stop stop-color="#0886F9" offset=".2599"/>
+      <stop stop-color="#0A4AEE" offset=".6293"/>
+      <stop stop-color="#1C42E5" offset=".7124"/>
+      <stop stop-color="#7B2DCD" offset=".8769"/>
+      <stop stop-color="#C71CB9" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#020325"/>
+  <path d="m197.1 110.1-147.1 251.8c-11.14 19.07 2.688 41.86 23.87 41.86h54.46l115-204.1c1.856-3.328 1.856-7.36 0-10.62l-46.27-78.98z" fill="url(#paint0_linear_3108_5426)"/>
+  <path d="m279.9 49.28c-10.88-16.96-36.54-16.96-45.95 0l-28.03 45.82 115.6 195.7c2.944 5.248 8.64 8.512 14.59 8.512h87.04l-143.3-250z" fill="url(#paint1_linear_3108_5426)"/>
+  <path d="m434.8 315.3h-236l-51.26 88.58h291.1c21.18 0 33.41-21.7 22.98-40.19l-26.82-48.38z" fill="url(#paint2_linear_3108_5426)"/>
+  <path d="m197.1 113.3 44.74 76.99c1.344 2.496 1.536 5.056 0.64 7.424" opacity=".5" stroke="#fff" stroke-width="2.257"/>
+  <path d="m207.4 94.91 115.9 195.1c2.688 4.928 7.616 7.744 12.86 7.744h85.63l-143.5-247.9c-10.62-16.51-34.82-16.45-43.71-1.216l-27.2 46.34z" opacity=".5" stroke="#fff" stroke-width="1.884"/>
+  <path d="m199 316.9-49.09 85.31h288.7c20.42 0 31.23-20.48 22.08-37.7l-27.01-47.62h-234.7z" opacity=".5" stroke="#60E8FE" stroke-width="2.257"/>
+  <path d="m196.9 112.4-145.9 249.9c-10.69 18.75 2.816 40.26 23.1 40.26h53.82" opacity=".5" stroke="#89083A" stroke-width="2.257"/>
+</svg>
