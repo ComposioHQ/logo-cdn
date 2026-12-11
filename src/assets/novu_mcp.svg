@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <radialGradient id="paint0_radial_305_1565" cx="0" cy="0" r="1" gradientTransform="matrix(289.8 0 0 289.8 255.7 242.1)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF006E" offset="0"/>
+      <stop stop-color="#FF006E" offset=".3612"/>
+      <stop stop-color="#E200BB" offset=".724"/>
+      <stop stop-color="#E83BD6" offset=".8646"/>
+      <stop stop-color="#FF62D6" offset="1"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear_305_1565" x1="44.14" x2="33.12" y1="46.09" y2="80.64" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF1A65" offset="0"/>
+      <stop stop-color="#FF0076" offset=".3188"/>
+      <stop stop-color="#E200C2" offset=".7425"/>
+      <stop stop-color="#FF52D8" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_305_1565" x1="44.18" x2="39.31" y1=".0001221" y2="34.57" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FEB531" offset=".1124"/>
+      <stop stop-color="#FE5D61" offset=".4183"/>
+      <stop stop-color="#FD1767" offset=".8138"/>
+    </linearGradient>
+  </defs>
+  <path d="m465.6 109.7v95.62c0 52.03-44.35 87.1-87.49 87.23-22.78-0.32-44.67-9.536-60.61-25.54l-212.9-217.5c-63.81 46.91-104.6 122.1-104.6 206.8 0 55.55 17.47 109.8 46.21 146v-96.51c0-50.18 41.86-85.44 87.1-85.44 22.91 0 45.12 9.088 61.38 25.47l212.2 217.2c65.47-48.45 105.2-124.9 105.2-207.4 0-54.78-16.51-105.5-46.4-145.9z" fill="url(#paint0_radial_305_1565)"/>
+  <path d="m144.1 296.4c-9.984-9.792-26.37-2.88-26.37 11.33v163.6c41.79 26.56 90.69 40.58 138.3 40.58 29.7 0 60.22-5.44 84.99-14.21l-196.9-201.3z" fill="url(#paint1_linear_305_1565)"/>
+  <path d="m255.7 0c-28.8 0-58.69 5.056-84.67 14.53l196.9 201.3c10.37 10.56 26.69 3.712 26.69-11.14v-164.2c-40.32-26.11-90.62-40.51-138.9-40.51z" fill="url(#paint2_linear_305_1565)"/>
+</svg>
