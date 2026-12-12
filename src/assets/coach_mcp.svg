@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_2501_4336" x1="40" x2="40" y2="80" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0384D0" offset="0"/>
+      <stop stop-color="#026FAB" offset=".3646"/>
+      <stop stop-color="#02639A" offset=".6927"/>
+      <stop stop-color="#02588A" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_2501_4336" x1="37.46" x2="37.46" y1="18.39" y2="63.65" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0072B4" offset="0"/>
+      <stop stop-color="#016297" offset=".4583"/>
+      <stop stop-color="#014D77" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m0 130.9c0-72.26 58.62-130.9 130.9-130.9h250.2c72.26 0 130.9 58.62 130.9 130.9v251.3c0 72.19-60.48 129.9-130.9 129.9h-250.2c-71.04 0-130.9-58.11-130.9-129.9v-251.3z" fill="url(#paint0_linear_2501_4336)"/>
+  <path d="m345.5 123.2-7.808 74.11c-19.2-7.424-45.18-10.62-67.33-10.62-13.18 0-26.62 1.088-36.93 3.2v119.4c0 17.54 10.75 23.1 44.42 23.1 18.05 0 38.02-3.2 53.89-6.72l14.02 70.21c-11.39 6.08-56.83 12.86-75.9 12.86-105.8 0-134.7-53.18-134.7-152.5v-6.912c0-101.6 39.62-143.5 134.1-143.5 32.38 0 59.78 4.16 76.22 17.34z" fill="url(#paint1_linear_2501_4336)"/>
+  <path d="m343.8 116.2-7.232 76.42c-19.71-7.616-45.31-10.88-67.26-10.88-13.57 0-27.71 1.408-36.86 3.52v119c0 17.73 10.11 22.91 43.33 22.91 19.26 0 40.51-3.328 54.34-6.08l13.7 69.95c-12.54 6.208-57.47 11.14-74.5 11.14-105.7 0-134.9-51.2-134.9-145.8v-7.296c0-102.2 37.38-145 133.7-145 31.3 0 59.71 4.16 75.71 12.1z" fill="#fff"/>
+</svg>
