@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_6909_13982" x1="5.323" x2="5.323" y1="15" y2="25.01" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13B3CA" offset="0"/>
+      <stop stop-color="#2D61F1" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_6909_13982" x1="14.65" x2="14.65" y1="7.491" y2="32.5" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13B3CA" offset="0"/>
+      <stop stop-color="#2D61F1" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_6909_13982" x1="23.98" x2="23.98" y1="2.488" y2="37.51" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13B3CA" offset="0"/>
+      <stop stop-color="#2D61F1" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_6909_13982" x1="33.31" x2="33.31" y1="11.65" y2="28.33" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13B3CA" offset="0"/>
+      <stop stop-color="#2D61F1" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m68.1 191.9c-20.48 0-36.1 16.38-36.1 36.22v55.17c0 20.61 16.9 36.74 36.1 36.74 19.33 0 36.48-16.13 36.48-36.74v-55.17c0-19.84-16.26-36.22-36.48-36.22z" fill="url(#paint0_linear_6909_13982)"/>
+  <path d="m187.5 95.87c-20.35 0-36.22 16.38-36.22 36.48v246.1c0 20.86 17.28 37.5 36.22 37.5 19.07 0 36.48-16.26 36.48-37.5v-246.1c0-20.48-16.13-36.48-36.48-36.48z" fill="url(#paint1_linear_6909_13982)"/>
+  <path d="m306.9 31.87c-20.48 0-35.97 16.38-35.97 36.86v374.3c0 21.25 17.28 37.12 35.97 37.12 18.82 0 36.61-15.49 36.61-37.12v-374.3c0.512-20.74-16-36.86-36.61-36.86z" fill="url(#paint2_linear_6909_13982)"/>
+  <path d="m426.4 149.1c-20.1 0-35.2 16.26-35.2 35.71v141.4c0 20.86 17.15 36.22 35.2 36.22 18.94 0 36.48-15.49 36.48-36.22v-141.4c0-19.71-16.13-35.71-36.48-35.71z" fill="url(#paint3_linear_6909_13982)"/>
+</svg>
