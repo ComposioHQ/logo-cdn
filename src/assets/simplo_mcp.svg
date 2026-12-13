@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 192.00 192.00" width="128" height="128">
+<g stroke-width="2.00" fill="none" stroke-linecap="butt">
+<path stroke="#3ca89e" vector-effect="non-scaling-stroke" d="
+  M 99.17 22.78
+  L 99.23 55.19"
+/>
+<path stroke="#46bdb0" vector-effect="non-scaling-stroke" d="
+  M 99.23 55.19
+  L 75.86 68.71"
+/>
+<path stroke="#3ca89e" vector-effect="non-scaling-stroke" d="
+  M 75.86 68.71
+  L 49.24 84.39"
+/>
+<path stroke="#3ca89e" vector-effect="non-scaling-stroke" d="
+  M 149.41 112.33
+  L 122.84 128.04"
+/>
+<path stroke="#158f85" vector-effect="non-scaling-stroke" d="
+  M 122.84 128.04
+  L 99.24 114.40"
+/>
+<path stroke="#158f85" vector-effect="non-scaling-stroke" d="
+  M 99.22 82.24
+  L 75.86 68.71"
+/>
+<path stroke="#3ca89e" vector-effect="non-scaling-stroke" d="
+  M 99.21 174.63
+  L 99.14 141.92"
+/>
+<path stroke="#46bdb0" vector-effect="non-scaling-stroke" d="
+  M 99.28 141.79
+  L 122.84 128.04"
+/>
+</g>
+<path fill="#6dd5c9" d="
+  M 99.17 22.78
+  L 99.23 55.19
+  L 75.86 68.71
+  L 49.24 84.39
+  L 49.27 53.09
+  A 0.65 0.64 -15.9 0 1 49.58 52.54
+  L 99.17 22.78
+  Z"
+/>
+<path fill="#0b7a73" d="
+  M 99.23 55.19
+  L 99.17 22.78
+  L 125.96 38.61
+  A 0.30 0.30 0.0 0 1 125.96 39.13
+  L 99.23 55.19
+  Z"
+/>
+<ellipse fill="#0b7a73" cx="0.00" cy="0.00" transform="translate(142.21,69.94) rotate(-97.9)" rx="15.95" ry="15.74"/>
+<path fill="#1fa497" d="
+  M 99.23 55.19
+  L 99.22 82.24
+  L 75.86 68.71
+  L 99.23 55.19
+  Z"
+/>
+<path fill="#0b7a73" d="
+  M 75.86 68.71
+  L 99.22 82.24
+  L 149.41 112.33
+  L 122.84 128.04
+  L 99.24 114.40
+  L 49.24 84.39
+  L 75.86 68.71
+  Z"
+/>
+<ellipse fill="#6dd5c9" cx="0.00" cy="0.00" transform="translate(56.20,128.09) rotate(-101.5)" rx="16.15" ry="15.91"/>
+<path fill="#6dd5c9" d="
+  M 149.41 112.33
+  L 149.49 144.30
+  A 0.85 0.84 74.4 0 1 149.07 145.05
+  L 99.21 174.63
+  L 99.14 141.92
+  Q 99.21 141.85 99.28 141.79
+  L 122.84 128.04
+  L 149.41 112.33
+  Z"
+/>
+<path fill="#1fa497" d="
+  M 122.84 128.04
+  L 99.28 141.79
+  L 99.24 114.40
+  L 122.84 128.04
+  Z"
+/>
+<path fill="#0b7a73" d="
+  M 99.14 141.92
+  L 99.21 174.63
+  L 71.90 158.53
+  A 0.26 0.26 0.0 0 1 71.90 158.09
+  L 99.14 141.92
+  Z"
+/>
+</svg>
