@@ -1,0 +1,8 @@
+<svg height="128" width="128" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <title>Katla</title>
+  <!-- The favicon cut of the mark: 2px of margin so tab bars and connector tiles do not crop
+       it, and nudged up and right to balance the bite. In-page logos use the edge-to-edge
+       path. The lighter violet is for dark tab bars, where #5B21B6 all but disappears. -->
+  <style>path{fill:#5B21B6}@media (prefers-color-scheme:dark){path{fill:#C4B5FD}}</style>
+  <path d="M28.804 11.746A14 14 0 1 1 20.254 3.196A6.2 6.2 0 0 0 28.804 11.746Z"/>
+</svg>
