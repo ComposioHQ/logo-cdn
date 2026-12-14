@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_3155_4548" x1="39.97" x2="39.97" y1="23.43" y2="55.97" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F64E0" offset="0"/>
+      <stop stop-color="#4F82E7" offset=".3802"/>
+      <stop stop-color="#A4C2F4" offset=".5833"/>
+      <stop stop-color="#80A9ED" offset=".724"/>
+      <stop stop-color="#6FA0EB" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_3155_4548" x1="46.6" x2="46.6" y1="30.04" y2="43.38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#346CE1" offset="0"/>
+      <stop stop-color="#5183E7" offset=".3229"/>
+      <stop stop-color="#87ABED" offset=".5365"/>
+      <stop stop-color="#75A1ED" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_3155_4548" x1="39.85" x2="39.85" y1="36.65" y2="43.55" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85ABED" offset="0"/>
+      <stop stop-color="#9CBDF2" offset=".5104"/>
+      <stop stop-color="#81A9ED" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear_3155_4548" x1="52.98" x2="50.33" y1="50.08" y2="55.57" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B2CCF5" offset="0"/>
+      <stop stop-color="#8CB2F0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint5_linear_3155_4548" x1="58.97" x2="58.97" y1="42.77" y2="48.07" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D99EC" offset="0"/>
+      <stop stop-color="#A8C6F4" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint7_linear_3155_4548" x1="27.05" x2="29.28" y1="50.08" y2="55.53" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9DBEFA" offset="0"/>
+      <stop stop-color="#6798E9" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect transform="scale(6.4)" width="80" height="80" fill="#F1F0EE"/>
+  <ellipse transform="scale(6.4)" cx="15.73" cy="40.05" rx="1.374" ry="2.264" fill="#5489E9"/>
+  <ellipse transform="scale(6.4)" cx="64.24" cy="39.85" rx="1.345" ry="2.247" fill="#568AE9"/>
+  <ellipse transform="matrix(6.182 1.656 -1.656 6.182 52.06 -23.11)" cx="17.78" cy="29.09" rx=".9352" ry="1.562" fill="#3A71E3"/>
+  <ellipse transform="matrix(6.182 -1.656 1.656 6.182 -34.62 109.4)" cx="62.21" cy="29.09" rx=".9352" ry="1.562" fill="#3A70E2"/>
+  <ellipse transform="matrix(6.182 -1.656 1.656 6.182 -80.46 40.58)" cx="17.79" cy="50.92" rx=".9352" ry="1.562" fill="#7FA8ED"/>
+  <ellipse transform="matrix(6.182 1.656 -1.656 6.182 97.91 -91.96)" cx="62.22" cy="50.92" rx=".9606" ry="1.581" fill="#A4C2F4"/>
+  <ellipse transform="matrix(4.525 4.525 -4.525 4.525 146.1 -60.56)" cx="22.83" cy="22.82" rx="1.297" ry="2.211" fill="#3368E2"/>
+  <ellipse transform="matrix(4.525 4.525 -4.525 4.525 210.5 -216.1)" cx="57.21" cy="22.82" rx="2.211" ry="1.283" fill="#3268E2"/>
+  <ellipse transform="matrix(4.525 4.525 -4.525 4.525 301.7 3.936)" cx="22.83" cy="57.21" rx="2.211" ry="1.283" fill="#78A4ED"/>
+  <ellipse transform="matrix(4.525 4.525 -4.525 4.525 366.1 -151.6)" cx="57.2" cy="57.21" rx="1.297" ry="2.241" fill="#86AEF0"/>
+  <ellipse transform="matrix(6.182 -1.656 1.656 6.182 -23.11 52.05)" cx="29.08" cy="17.78" rx="1.542" ry=".9133" fill="#2A5FE2"/>
+  <ellipse transform="matrix(6.182 1.656 -1.656 6.182 40.56 -80.47)" cx="50.92" cy="17.78" rx="1.519" ry=".9133" fill="#2A5FE2"/>
+  <ellipse transform="matrix(6.182 1.656 -1.656 6.182 109.3 -34.65)" cx="29.1" cy="62.18" rx="1.519" ry=".8825" fill="#88B0EF"/>
+  <ellipse transform="matrix(6.182 -1.656 1.656 6.182 -91.9 97.87)" cx="50.9" cy="62.18" rx="1.519" ry=".8825" fill="#88B0EF"/>
+  <ellipse transform="scale(6.4)" cx="39.86" cy="15.75" rx="2.214" ry="1.346" fill="#285BDF"/>
+  <ellipse transform="scale(6.4)" cx="34.54" cy="20.97" rx="2.583" ry="2.281" fill="#3265E1"/>
+  <ellipse transform="scale(6.4)" cx="45.43" cy="20.97" rx="2.583" ry="2.281" fill="#3064E1"/>
+  <ellipse transform="matrix(4.525 4.525 -4.525 4.525 173 -71.57)" cx="27.01" cy="27.04" rx="2.381" ry="3.217" fill="#3A70E2"/>
+  <ellipse transform="matrix(4.525 -4.525 4.525 4.525 -22.94 290.7)" cx="53.03" cy="27.04" rx="2.381" ry="3.217" fill="#3A70E2"/>
+  <ellipse transform="scale(6.4)" cx="20.99" cy="34.53" rx="2.281" ry="2.613" fill="#4A7EE9"/>
+  <ellipse transform="scale(6.4)" cx="58.96" cy="34.53" rx="2.323" ry="2.613" fill="#4B7EE7"/>
+  <ellipse transform="scale(6.4)" cx="21.02" cy="45.32" rx="2.351" ry="2.704" fill="#A5C3F4"/>
+  <ellipse transform="scale(6.4)" cx="58.94" cy="45.35" rx="2.363" ry="2.661" fill="url(#paint5_linear_3155_4548)"/>
+  <ellipse transform="matrix(4.525 -4.525 4.525 4.525 -189.7 221.8)" cx="27.01" cy="53.12" rx="2.381" ry="3.217" fill="url(#paint7_linear_3155_4548)"/>
+  <ellipse transform="matrix(4.525 4.525 -4.525 4.525 339.7 -140.4)" cx="53.03" cy="53.11" rx="2.453" ry="3.282" fill="url(#paint4_linear_3155_4548)"/>
+  <ellipse transform="scale(6.4)" cx="34.55" cy="58.87" rx="2.583" ry="2.332" fill="#7EA7ED"/>
+  <ellipse transform="scale(6.4)" cx="45.43" cy="58.87" rx="2.583" ry="2.332" fill="#7FAAED"/>
+  <ellipse transform="scale(6.4)" cx="40.1" cy="64.26" rx="2.181" ry="1.336" fill="#8AB1EF"/>
+  <path transform="scale(6.4)" d="m53.43 36.86h-0.84c-1.24 0-2.69-1.38-2.69-2.58v-1.21c0-1.74-1.56-3.03-3.17-3.03-1.78 0-3.12 1.45-3.12 3.13l0.07 1.04c0 1.24-1.46 2.48-2.49 2.48h-1.3c-1.91 0-3.41 1.52-3.41 3.33 0 1.95 1.63 3.53 3.38 3.53 1.89 0 3.51-1.65 3.51-3.49l-0.08-1.15c0-1.31 1.31-2.43 2.37-2.43h1.75c1.57 0 3.26 1.62 3.26 3.1v0.68c0 1.83 1.45 3.12 2.81 3.12 1.62 0 2.82-1.51 2.82-3.29 0-1.76-1.38-3.23-2.87-3.23z" fill="url(#paint1_linear_3155_4548)"/>
+  <circle transform="scale(6.4)" cx="39.85" cy="40.02" r="3.438" fill="url(#paint2_linear_3155_4548)"/>
+  <path transform="scale(6.4)" d="m47.11 43.6c-1.99 0-3.46 1.45-3.46 3.17l0.07 1.04c0 1.46-1.73 2.96-2.94 2.96h-1.6c-1.45 0-2.87-1.66-2.87-3.03v-1.08c0-1.72-1.52-3.04-3.1-3.04h-1.02c-1.42 0-2.99-1.76-2.99-3.04v-1.29c0-1.53 1.67-2.97 2.97-2.97h0.97c1.71 0 3.24-1.61 3.24-3.13l-0.06-1.1c0-1.47 1.63-2.97 2.93-2.97h0.71c1.92 0 3.28-1.41 3.28-2.91 0-1.6-1.59-2.78-3.27-2.78-1.75 0-3.2 1.32-3.2 2.95l0.07 0.91c0 1.31-1.46 2.56-2.6 2.56h-1.1c-1.77 0-3.1 1.47-3.1 3.11l0.08 1.02c0 1.33-1.52 2.63-2.64 2.63h-0.87c-1.73 0-2.86 1.51-2.86 3.19 0 1.87 1.37 3.29 2.9 3.29h1.03c1.23 0 2.38 1.23 2.38 2.29v1.1c0 1.89 1.59 3.17 3.13 3.17h1.12c1.22 0 2.52 1.27 2.52 2.39v1.11c0 1.71 1.55 2.82 3.14 2.82 1.74 0 3.27-1.28 3.27-2.85l-0.07-1.03c0-1.29 1.43-2.48 2.53-2.48h1.02c1.92 0 3.31-1.54 3.31-3.18 0-1.63-1.39-2.83-2.92-2.83z" fill="url(#paint0_linear_3155_4548)"/>
+</svg>
