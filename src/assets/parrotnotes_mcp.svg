@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <clipPath id="clip0_1158_6588">
+      <rect width="80" height="80" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g transform="scale(6.4)" clip-path="url(#clip0_1158_6588)">
+    <path d="m57.46 1.54h-34.92c-13.74 0-21 8.26-21 22.12v33.59c0 14.14 8.66 21.21 21 21.21h34.92c12.34 0 21-7.84 21-21.21v-33.59c0-14.27-7.26-22.12-21-22.12z" fill="#F8F5EF"/>
+    <path d="m69.22 22.16h-7.85c-2.1 0-3.63-1.53-3.63-3.56v-8.34c0-1.05-0.59-1.63-1.56-1.63h-43.37c-2.86 0-4.18 1.32-4.18 4.18v54.46c0 2.71 1.52 4.1 4.18 4.1h54.46c2.63 0 4.1-1.39 4.1-4.1v-42.96c0-1.42-0.76-2.15-2.15-2.15z" fill="#25AAE6"/>
+    <path d="m59.03 9.16v9c0 1.83 1.39 3.06 3.1 3.06h8.84l-11.94-12.06z" fill="#1984B3"/>
+    <circle cx="24.96" cy="34.87" r="12.15" fill="#fff" stroke="#FC4709" stroke-width="1.057"/>
+    <circle cx="54.93" cy="34.87" r="11.95" fill="#fff" stroke="#FC4709" stroke-width="1.057"/>
+    <path d="m36.93 35.24c0.88-0.5 2.06-0.77 3.04-0.77 1.01 0 2.31 0.28 3.1 0.77" stroke="#FC4709" stroke-width="1.057"/>
+    <path d="m48.2 45.63c0 5.43-6.3 10.02-8.23 10.02-2.06 0-8.23-4.79-8.23-10.02 0-4.47 3.88-7.66 8.23-7.66 4.44 0 8.23 3.31 8.23 7.66z" fill="#F98537"/>
+    <path d="m48.12 46.16c-0.32 4.97-6.24 9.45-8.15 9.45-2.09 0-7.82-4.71-8.15-9.45 0.98 3.51 6.86 7.25 8.15 7.25 1.38 0 7.18-3.79 8.15-7.25z" fill="#9E4405"/>
+    <circle cx="26.76" cy="36.58" r="5.672" fill="#49392B"/>
+    <circle cx="53.33" cy="36.58" r="5.672" fill="#49392B"/>
+    <ellipse transform="rotate(-41.9 29.3 33.57)" cx="29.3" cy="33.57" rx=".7326" ry="1.581" fill="#fff"/>
+    <ellipse transform="rotate(-41.9 55.84 33.57)" cx="55.84" cy="33.57" rx=".7326" ry="1.581" fill="#fff"/>
+    <path d="m36.98 41.98c-0.18 0.47-0.79 0.63-1.2 0.37-0.36-0.22-0.26-0.81 0.13-1.32 0.3-0.4 0.78-0.52 1.02-0.34 0.26 0.19 0.19 0.87 0.05 1.29z" fill="#99460D"/>
+    <path d="m42.8 41.98c0.18 0.47 0.79 0.63 1.13 0.37 0.39-0.24 0.24-0.91-0.18-1.41-0.32-0.37-0.79-0.44-0.97-0.25-0.23 0.25-0.11 0.87 0.02 1.29z" fill="#99460D"/>
+    <path d="m60.13 71.21c0.02-0.38 0.02-0.75 0.02-1.13 0-7.75-9.82-13.37-19.62-13.37-2.55 0-4.38 0.37-5.84 0.55-7.3 0.85-14.86 6.53-14.86 12.82 0 0.45 0.03 0.87 0.09 1.29l40.21-0.16z" fill="#EBF9FB"/>
+    <path d="m31.31 59.42v10.59" stroke="#101010" stroke-linecap="round" stroke-width=".5945"/>
+    <path d="m29.95 61.69v6.17" stroke="#101010" stroke-linecap="round" stroke-width=".5382"/>
+    <path d="m34.22 60.75v8.14" stroke="#101010" stroke-linecap="round" stroke-width=".5382"/>
+    <path d="m32.74 62.29v4.93" stroke="#101010" stroke-linecap="round" stroke-width=".6549"/>
+    <path d="m35.65 63.44v2.52" stroke="#101010" stroke-linecap="round" stroke-width=".6853"/>
+    <path d="m37.01 63.66v2.17" stroke="#101010" stroke-linecap="round" stroke-width=".5641"/>
+    <path d="m38.47 63.87v1.74" stroke="#101010" stroke-linecap="round" stroke-width=".5313"/>
+    <path d="m39.84 62.41v4.84" stroke="#101010" stroke-linecap="round" stroke-width=".6209"/>
+    <path d="m41.25 63.13v3.35" stroke="#101010" stroke-linecap="round" stroke-width=".5917"/>
+    <path d="m42.7 63.87v1.72" stroke="#101010" stroke-linecap="round" stroke-width=".5382"/>
+    <path d="m43.98 63.87v1.64" stroke="#101010" stroke-linecap="round" stroke-width=".5945"/>
+    <path d="m45.37 61.69v6.17" stroke="#101010" stroke-linecap="round" stroke-width=".6321"/>
+    <path d="m46.81 59.42v10.59" stroke="#101010" stroke-linecap="round" stroke-width=".5945"/>
+    <path d="m48.24 62.29v4.93" stroke="#101010" stroke-linecap="round" stroke-width=".6549"/>
+    <path d="m49.6 60.72v8.2" stroke="#101010" stroke-linecap="round" stroke-width=".6549"/>
+    <path d="m51.04 63.47v2.37" stroke="#101010" stroke-linecap="round" stroke-width=".6853"/>
+    <path d="m52.77 63.56v2.23" stroke="#101010" stroke-linecap="round" stroke-width=".725"/>
+    <circle cx="54.55" cy="64.75" r=".4417" fill="#101010"/>
+    <circle cx="56.27" cy="64.84" r=".4133" fill="#101010"/>
+    <path d="m26.72 63.56v2.23" stroke="#101010" stroke-linecap="round" stroke-width=".6853"/>
+    <path d="m28.47 63.51v2.31" stroke="#101010" stroke-linecap="round" stroke-width=".725"/>
+    <circle cx="24.98" cy="64.72" r=".4368" fill="#101010"/>
+    <circle cx="23.21" cy="64.84" r=".4183" fill="#101010"/>
+    <path d="m36.99 17.01c-1.24 1.91-3.28 4.05-4.47 3.47-1.11-0.66-0.26-3.57 1.12-5.39 0.82-1.01 1.98-1.24 2.81-0.78 0.85 0.52 1.13 1.73 0.54 2.7z" fill="#1986B7"/>
+    <path d="m46.27 20.55c-0.11 1.25-1.16 1.78-2.19 1.41-2.33-1.01-5.2-4.26-5.65-6.49-0.35-1.87 0.85-3.13 2.48-3.13 3.12 0.17 5.55 5.14 5.36 8.21z" fill="#1986B7"/>
+  </g>
+</svg>
