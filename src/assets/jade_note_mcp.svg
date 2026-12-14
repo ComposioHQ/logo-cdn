@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP-Native Note App for Claude &amp; ChatGPT | JadeNote</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <meta name="description" content="JadeNote is an MCP-native note app. 41 MCP tools let Claude and ChatGPT search, write, link, and version your notes as persistent memory. OAuth 2.0, free plan.">
+    <link rel="canonical" href="https://jadenote.app/">
+    <link rel="alternate" hreflang="en" href="https://jadenote.app/">
+    <link rel="alternate" hreflang="ja" href="https://jadenote.app/ja/">
+    <link rel="alternate" hreflang="zh-CN" href="https://jadenote.app/zh-cn/">
+    <link rel="alternate" hreflang="zh-TW" href="https://jadenote.app/zh-tw/">
+    <link rel="alternate" hreflang="x-default" href="https://jadenote.app/">
+    <meta property="og:title" content="MCP-Native Note App for Claude &#38; ChatGPT | JadeNote">
+    <meta property="og:description" content="An MCP-native note app that doubles as a persistent memory layer. Share your notes over MCP and let Claude or ChatGPT read, write, and grow them.">
+    <meta property="og:url" content="https://jadenote.app/">
+    <meta property="og:site_name" content="JadeNote">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://jadenote.app/icon.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="MCP-Native Note App for Claude &#38; ChatGPT | JadeNote">
+    <meta name="twitter:description" content="An MCP-native note app that doubles as a persistent memory layer. Share your notes over MCP and let Claude or ChatGPT read, write, and grow them.">
+    <meta name="twitter:image" content="https://jadenote.app/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Serif:wght@800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://jadenote.app/#organization","name":"JadeNote","alternateName":"Jade Note","url":"https://jadenote.app/","logo":"https://jadenote.app/icon.png","sameAs":["https://claude.ai/directory/jade-note","https://chatgpt.com/apps/jade-note/asdk_app_6a2a7f2cbb948191a603f3b9dea8e0f0","https://chromewebstore.google.com/detail/jade-note-web-clipper/mofhkpjeoekkkcjlbfpojpdanmceclip","https://play.google.com/store/apps/details?id=com.unrealm.jadenote"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://jadenote.app/#website","name":"JadeNote","alternateName":"Jade Note","url":"https://jadenote.app/","inLanguage":["en","ja","zh-CN","zh-TW"],"publisher":{"@id":"https://jadenote.app/#organization"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://jadenote.app/#software","name":"JadeNote","alternateName":["Jade Note","MCP-Native Note App"],"applicationCategory":"ProductivityApplication","operatingSystem":"Web, Android","url":"https://jadenote.app/","image":"https://jadenote.app/icon.png","inLanguage":"en","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro (monthly)","price":"3","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"3","priceCurrency":"USD","billingDuration":"P1M","unitCode":"MON"}},{"@type":"Offer","name":"Pro (yearly)","price":"30","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"30","priceCurrency":"USD","billingDuration":"P1Y","unitCode":"ANN"}}],"description":"JadeNote is an MCP-native note app. A hosted MCP server with OAuth 2.0 and 41 MCP tools lets Claude and ChatGPT search, write, link, and version your notes as persistent memory.","featureList":["MCP server with OAuth 2.0 for Claude, ChatGPT, and other MCP clients","Semantic and keyword search across all notes","AI can create, append, and patch notes; writes apply immediately and can be undone","Typed links between notes (related, parent, child, continues, references)","Version history, checkpoints, and rollback for every write","Per-category access control (read-write, read-only, no access)","Category wikis maintained automatically as context for your AI","Scheduled and event-driven triggers that generate insights"],"sameAs":["https://claude.ai/directory/jade-note","https://chatgpt.com/apps/jade-note/asdk_app_6a2a7f2cbb948191a603f3b9dea8e0f0","https://chromewebstore.google.com/detail/jade-note-web-clipper/mofhkpjeoekkkcjlbfpojpdanmceclip","https://play.google.com/store/apps/details?id=com.unrealm.jadenote"],"publisher":{"@id":"https://jadenote.app/#organization"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://jadenote.app/#faq","mainEntity":[{"@type":"Question","name":"What makes JadeNote an MCP-native note app?","acceptedAnswer":{"@type":"Answer","text":"MCP is the primary interface, not an add-on. JadeNote ships a hosted MCP server with OAuth 2.0, 41 tools, per-category access levels, and versioned writes — so you connect a URL instead of running a bridge script against a local app."}},{"@type":"Question","name":"Is JadeNote a note app or a memory layer?","acceptedAnswer":{"@type":"Answer","text":"Both. Day to day it's an AI note app for casual notes via a Markdown editor. Share those notes over MCP with ChatGPT or Claude, and AI can read and write them as persistent memory. People and AI grow the same notes — that's the “memory layer” side."}},{"@type":"Question","name":"Which AI clients can I use?","acceptedAnswer":{"@type":"Answer","text":"Any AI agent that supports MCP (Model Context Protocol). Starting with Claude Desktop, MCP clients can read, write, search, link, and version notes with OAuth authentication."}},{"@type":"Question","name":"Is keeping notes up to date a lot of work?","acceptedAnswer":{"@type":"Answer","text":"Hardly any on Pro or Pro Trial. Catch up lets AI check and update freshness, consistency, importance, category Wikis, and link state."}},{"@type":"Question","name":"How long is the Pro trial?","acceptedAnswer":{"@type":"Answer","text":"New users get a 30-day Pro trial with 2,000 AI credits per month."}},{"@type":"Question","name":"How much does JadeNote cost? Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes, there is a free plan. Free costs $0 and includes up to 2,000 notes, 7-day version history, access over MCP, semantic search, 20 trigger runs a month, and nightly Dreaming. Pro costs $3/month (regular $5) or $30/year (regular $50) at the introductory price, which stays locked while the same subscription continues. Pro adds unlimited notes, 90-day version history, 120 trigger runs a month, 5,000 AI credits a month, and on-demand Catch Up. New users start with a 30-day Pro trial."}},{"@type":"Question","name":"What are AI credits used for?","acceptedAnswer":{"@type":"Answer","text":"AI credits cover AI-powered processing. For example, Catch up uses credits when AI reviews and updates your notes, links, and category Wikis. The amount used depends on how much content Catch up processes."}},{"@type":"Question","name":"What happens when AI credits run out?","acceptedAnswer":{"@type":"Answer","text":"AI features pause until the next monthly reset. Notes, categories, search, and settings stay available."}}]}</script>
+    <script>document.documentElement.classList.add("js");</script>
+    <style>
+      /* ============================================================
+         JadeNote — landing page
+         Near-white paper, ink, and jade used only as a spot color. The hero
+         orbit shows JadeNote as the memory shared by AI agents.
+         ============================================================ */
+      :root {
+        color-scheme: light;
+        --paper: #fcfbf8;
+        --paper-2: #f4f2ed;
+        --paper-3: #ffffff;
+        --ink: #141412;
+        --ink-2: #3f3c36;
+        --ink-3: #6b675e;
+        --rule: #d9d4c9;
+        --rule-soft: #e8e4dc;
+        --jade: #00a36a;
+        --jade-bright: #00bb77;
+        --jade-ink: #00774d;
+        --jade-wash: rgba(0, 163, 106, 0.06);
+
+        --display: "Instrument Serif", "Shippori Mincho", "Hiragino Mincho ProN", serif;
+        --serif: "Newsreader", "Noto Serif JP", "Hiragino Mincho ProN", serif;
+        --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+        --maxw: 1360px;
+        --gutter: 48px;
+        --rail: 200px;
+        --nav-h: 69px;
+        --edge: 56px;
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; overflow-x: hidden; scroll-padding-top: var(--nav-h); }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--serif);
+        font-size: 17px;
+        line-height: 1.85;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+        font-optical-sizing: auto;
+      }
+      h1, h2, h3, h4 { margin: 0; font-weight: 400; }
+      h3 { word-break: auto-phrase; }
+      .nw { white-space: nowrap; }
+      p { margin: 0; text-wrap: pretty; }
+      a { color: inherit; text-decoration: none; }
+      img { display: block; max-width: 100%; }
+      ul, ol { margin: 0; padding: 0; list-style: none; }
+      ::selection { background: var(--jade); color: var(--paper-3); }
+
+      .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
+      .mono {
+        font-family: var(--mono);
+        font-size: 11.5px;
+        font-weight: 500;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .jade { color: var(--jade); }
+
+      /* ---------- icons ---------- */
+      .ico { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+      .ico-badge {
+        width: 52px; height: 52px; border-radius: 50%; flex: none;
+        display: grid; place-items: center;
+        border: 1px solid rgba(0, 163, 106, 0.35); background: var(--jade-wash); color: var(--jade-ink);
+      }
+
+      /* ---------- buttons ---------- */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+        min-height: 52px; padding: 0 26px;
+        background: var(--ink); color: var(--paper-3);
+        border: 1px solid var(--ink); border-radius: 2px;
+        font-family: var(--mono); font-size: 12.5px; font-weight: 500;
+        letter-spacing: 0.1em; text-transform: uppercase;
+        cursor: pointer; white-space: nowrap;
+        transition: background .2s ease, border-color .2s ease, color .2s ease;
+      }
+      .btn:hover { background: var(--jade-ink); border-color: var(--jade-ink); }
+      .btn .arr { transition: transform .2s ease; }
+      .btn:hover .arr { transform: translateX(4px); }
+      .btn--ghost { background: transparent; color: var(--ink); }
+      .btn--ghost:hover { background: var(--ink); border-color: var(--ink); color: var(--paper-3); }
+      .btn--sm { min-height: 38px; padding: 0 16px; font-size: 11.5px; }
+      .btn--full { width: 100%; }
+      .btn--xl { min-height: 96px; padding: 0 64px; gap: 20px; font-size: 16px; letter-spacing: 0.08em; }
+      .textlink {
+        font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+        border-bottom: 1px solid currentColor; padding-bottom: 3px;
+        transition: color .2s;
+      }
+      .textlink:hover { color: var(--jade-ink); }
+
+      /* ---------- comma mark ---------- */
+      .comma { display: block; overflow: visible; }
+
+      /* ---------- reveal ---------- */
+      .ln { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+      .ln > span { display: block; }
+      @media (prefers-reduced-motion: no-preference) {
+        .js [data-reveal] .ln > span {
+          transform: translateY(105%);
+          transition: transform 1s cubic-bezier(.2, .7, .1, 1);
+        }
+        .js [data-reveal] .ln:nth-child(2) > span { transition-delay: .09s; }
+        .js [data-reveal] .ln:nth-child(3) > span { transition-delay: .18s; }
+        .js [data-reveal].is-in .ln > span { transform: none; }
+        .js [data-fade] { opacity: 0; transform: translateY(18px); transition: opacity .9s ease, transform .9s cubic-bezier(.2, .7, .1, 1); }
+        .js [data-fade].is-in { opacity: 1; transform: none; }
+        .js [data-unveil] img { clip-path: inset(7% 9% 7% 9%); transition: clip-path 1.4s cubic-bezier(.2, .7, .1, 1); }
+        .js [data-unveil].is-in img { clip-path: inset(0 0 0 0); }
+      }
+
+      /* ============================================================
+         NAV — masthead
+         ============================================================ */
+      .nav {
+        position: sticky; top: 0; z-index: 50;
+        background: rgba(252, 251, 248, 0.92);
+        backdrop-filter: saturate(140%) blur(12px);
+        border-bottom: 1px solid var(--rule);
+      }
+      .nav__inner { display: flex; align-items: center; gap: 36px; min-height: 68px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; font-family: "Noto Serif", Georgia, serif; font-weight: 800; font-size: 18px; line-height: 1; white-space: nowrap; }
+      .brand .comma { width: 21px; height: 27px; }
+      .nav__links { display: flex; gap: 26px; }
+      .nav__links a { font-size: 14.5px; color: var(--ink-2); position: relative; transition: color .15s; }
+      .nav__links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 1px; background: var(--jade); transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
+      .nav__links a:hover { color: var(--ink); }
+      .nav__links a:hover::after { transform: scaleX(1); }
+      .nav__spacer { flex: 1; }
+      .nav__cta { display: flex; align-items: center; gap: 14px; }
+      .nav__toggle { display: none; }
+
+      .langdrop { position: relative; display: inline-block; }
+      .langdrop__btn {
+        font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase;
+        color: var(--ink-2); background: transparent; border: 0; padding: 8px 4px; cursor: pointer;
+        display: inline-flex; align-items: center; gap: 6px;
+      }
+      .langdrop__btn:hover { color: var(--jade-ink); }
+      .langdrop__btn svg { transition: transform .2s; }
+      .langdrop.is-open .langdrop__btn svg { transform: rotate(180deg); }
+      .langdrop__menu {
+        display: none; position: absolute; top: calc(100% + 8px); right: 0; z-index: 60;
+        min-width: 140px; padding: 6px; background: var(--paper-3);
+        border: 1px solid var(--ink); box-shadow: 6px 6px 0 rgba(20, 20, 18, 0.08);
+      }
+      .langdrop.is-open .langdrop__menu { display: block; }
+      .langdrop__menu li { padding: 8px 12px; font-size: 15px; cursor: pointer; color: var(--ink-2); }
+      .langdrop__menu li:hover { background: var(--paper-2); color: var(--ink); }
+      .langdrop__menu li.is-active { color: var(--jade-ink); }
+
+      /* ============================================================
+         SECTION SHELL — margin rail + body
+         ============================================================ */
+      .chap { position: relative; padding: 128px 0; border-top: 1px solid var(--rule); }
+      .chap__grid { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: 0 56px; }
+      .rail { position: relative; }
+      .rail__inner { position: sticky; top: 108px; display: flex; flex-direction: column; gap: 10px; }
+      .rail__num { font-family: var(--display); font-style: italic; font-size: 54px; line-height: 0.9; color: var(--jade); }
+      .rail__label { color: var(--ink-3); max-width: 15ch; line-height: 1.6; }
+      .chap__h {
+        font-family: var(--display); font-weight: 500;
+        font-size: clamp(34px, 4vw, 56px); line-height: 1.35; letter-spacing: 0.02em;
+        word-break: auto-phrase;
+      }
+      .chap__h em { font-style: normal; color: var(--jade); }
+      .chap__intro { margin-top: 24px; max-width: 36em; font-size: 18px; color: var(--ink-2); }
+
+      /* ============================================================
+         HERO — fits the first screen on desktop and phones
+         ============================================================ */
+      .hero {
+        position: relative; overflow: hidden;
+        display: flex; align-items: center;
+        min-height: calc(100vh - var(--nav-h));
+        min-height: calc(100svh - var(--nav-h));
+        padding: 40px 0 104px;
+      }
+      .hero > .wrap { width: 100%; }
+      /* extra side breathing room for the hero and the closing CTA */
+      .hero > .wrap, .coda > .wrap { padding-left: calc(var(--gutter) + var(--edge)); padding-right: calc(var(--gutter) + var(--edge)); }
+      .hero__cols { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 56px; align-items: center; }
+      .hero__h {
+        position: relative; z-index: 2;
+        font-family: var(--display); font-weight: 500;
+        font-size: clamp(44px, 4.6vw, 70px);
+        line-height: 1.45; letter-spacing: 0.02em;
+        word-break: auto-phrase;
+      }
+      .hero__h em { font-style: normal; color: var(--jade); }
+      .hero__h .ln { padding-bottom: 0.12em; margin-bottom: -0.12em; }
+      .hero__lead { margin-top: 28px; font-size: 18px; line-height: 1.95; color: var(--ink-2); max-width: 27em; }
+      .hero__cta { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; }
+
+      /* floating "scroll for more" cue, shown only while the hero fills the screen */
+      .scrollcue {
+        position: absolute; left: 50%; bottom: 28px; z-index: 40;
+        display: inline-flex; align-items: center; gap: 12px;
+        height: 44px; padding: 0 18px 0 20px; border-radius: 2px;
+        background: rgba(255, 255, 255, 0.9); color: var(--ink);
+        border: 1px solid var(--ink);
+        -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+        box-shadow: 6px 6px 0 rgba(20, 20, 18, 0.08);
+        font-family: var(--mono); font-size: 12px; font-weight: 500;
+        letter-spacing: 0.1em; text-transform: uppercase; line-height: 1; white-space: nowrap;
+        transform: translateX(-50%);
+        transition: opacity .35s ease, transform .35s ease, background .2s ease, color .2s ease;
+      }
+      .scrollcue:hover { background: var(--ink); color: var(--paper-3); }
+      .scrollcue svg { width: 14px; height: 14px; fill: none; stroke: var(--jade); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: stroke .2s ease; }
+      .scrollcue:hover svg { stroke: var(--jade-bright); }
+      .js .scrollcue { position: fixed; }
+      .js .scrollcue.is-hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 12px); }
+      @media (prefers-reduced-motion: no-preference) {
+        .scrollcue svg { animation: cue-bob 1.8s ease-in-out infinite; }
+      }
+      @keyframes cue-bob { 50% { transform: translateY(3px); } }
+
+      /* orbit — JadeNote as the core, AI agents in orbit around it */
+      .orbit { position: relative; width: 100%; max-width: min(470px, calc(100svh - 220px)); margin: 0 auto; }
+      /* clip: the spinning square containers would otherwise widen the page at 45° */
+      .orbit__stage { position: relative; aspect-ratio: 1 / 1; overflow: clip; }
+      .orbit__glow { position: absolute; inset: 24%; border-radius: 50%; background: radial-gradient(circle, rgba(0, 187, 119, 0.14) 0%, rgba(0, 187, 119, 0.04) 45%, transparent 70%); pointer-events: none; }
+      .ring { position: absolute; left: 50%; top: 50%; border-radius: 50%; transform: translate(-50%, -50%); }
+      .ring--halo { width: 97%; height: 97%; border: 1px dashed var(--rule); }
+      .ring--outer { width: 76%; height: 76%; border: 1px solid var(--rule); }
+      .ring--inner { width: 46%; height: 46%; border: 1px solid var(--ink); }
+      .ring__spin { position: absolute; inset: 0; border-radius: 50%; }
+      .slot { position: absolute; inset: 0; transform: rotate(var(--a)); pointer-events: none; }
+      .pin { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); }
+      .counter { display: block; }
+      .agent {
+        display: inline-flex; align-items: center; gap: 8px; padding: 0 8px 2px 6px;
+        transform: rotate(calc(-1 * var(--a)));
+        background: var(--paper);
+        font-family: var(--display); font-size: 22px; line-height: 1.1; white-space: nowrap; color: var(--ink);
+        transition: color .3s ease;
+      }
+      .agent::before { content: ""; width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--ink); background: var(--paper-3); flex: none; transition: background .3s, border-color .3s, box-shadow .3s; }
+      .agent.is-on { color: var(--jade-ink); font-style: italic; }
+      .agent.is-on::before { background: var(--jade-bright); border-color: var(--jade-bright); box-shadow: 0 0 0 4px rgba(0, 187, 119, 0.18); }
+      @media (prefers-reduced-motion: no-preference) {
+        .ring--outer > .ring__spin { animation: orbit-cw 96s linear infinite; }
+        .ring--outer .counter { animation: orbit-ccw 96s linear infinite; }
+        .ring--inner > .ring__spin { animation: orbit-ccw 64s linear infinite; }
+        .ring--inner .counter { animation: orbit-cw 64s linear infinite; }
+      }
+      @keyframes orbit-cw { to { transform: rotate(360deg); } }
+      @keyframes orbit-ccw { to { transform: rotate(-360deg); } }
+
+      .orbit__core {
+        position: absolute; left: 50%; top: 50%; z-index: 3; transform: translate(-50%, -50%);
+        width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center;
+        background: var(--paper-3); border: 1px solid var(--ink);
+        box-shadow: 0 0 0 9px rgba(0, 163, 106, 0.07);
+      }
+      .orbit__core .comma { width: 27px; height: 35px; margin-left: 2px; }
+      .orbit__core::after { content: ""; position: absolute; inset: -1px; border-radius: 50%; border: 1px solid var(--jade); opacity: 0; pointer-events: none; }
+      .orbit__core.is-hit::after { animation: ripple 1.1s cubic-bezier(.2, .7, .1, 1); }
+      @keyframes ripple { 0% { opacity: .8; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+
+      .orbit__beams { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; }
+      .orbit__beams line { stroke-width: 1.5; stroke-linecap: round; }
+      .orbit__pulse { position: absolute; z-index: 2; width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; border-radius: 50%; background: var(--jade-bright); box-shadow: 0 0 0 4px rgba(0, 187, 119, 0.2), 0 0 14px rgba(0, 187, 119, 0.6); pointer-events: none; }
+      .orbit__pulse.read { background: var(--ink); box-shadow: 0 0 0 4px rgba(20, 20, 18, 0.08); }
+
+      /* ============================================================
+         FIGURES
+         ============================================================ */
+      .figure { margin: 0; }
+      .figure__frame { border: 1px solid var(--rule); background: var(--paper-3); padding: 8px; box-shadow: 0 24px 60px -32px rgba(20, 20, 18, 0.25); }
+      .figure__frame img { width: 100%; height: auto; }
+      .figcap { display: flex; gap: 18px; justify-content: space-between; align-items: baseline; margin-top: 14px; color: var(--ink-3); font-size: 15px; }
+
+      /* ============================================================
+         01 ABOUT — problem → solution → steps
+         ============================================================ */
+      .ps { margin-top: 56px; display: grid; grid-template-columns: minmax(0, 1fr) 72px minmax(0, 1fr); align-items: stretch; }
+      .ps__card { padding: 36px 36px 40px; border: 1px solid var(--rule); background: var(--paper-3); }
+      .ps__card--solution { border-color: var(--jade); background: var(--jade-wash); }
+      .ps__head { display: flex; align-items: center; gap: 16px; }
+      .ps__tag { color: var(--ink-3); font-size: 13px; letter-spacing: 0.08em; }
+      .ps__card--problem .ico-badge { border-color: var(--rule); background: var(--paper-2); color: var(--ink-3); }
+      .ps__card--solution .ps__tag { color: var(--jade-ink); }
+      .ps__card--solution .ico-badge { background: var(--paper-3); }
+      .ps__card h3 { margin-top: 22px; font-family: var(--display); font-weight: 500; font-size: 25px; line-height: 1.5; letter-spacing: 0.02em; }
+      .ps__card p { margin-top: 12px; font-size: 16px; color: var(--ink-2); }
+      .ps__arrow { display: grid; place-items: center; color: var(--jade); }
+      .ps__arrow .ico { width: 30px; height: 30px; }
+
+      .steps { margin-top: 64px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+      .step { padding: 32px 32px 8px 0; }
+      .step + .step { padding-left: 32px; border-left: 1px solid var(--rule); }
+      .step__top { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+      .step__n { font-family: var(--display); font-style: italic; font-size: 38px; line-height: 1; color: var(--jade); }
+      .step h3 { margin-top: 22px; font-family: var(--display); font-weight: 500; font-size: 23px; line-height: 1.5; letter-spacing: 0.02em; }
+      .step p { margin-top: 10px; font-size: 16px; color: var(--ink-2); }
+      .step code { font-family: var(--mono); font-size: 13px; background: var(--paper-2); padding: 2px 6px; word-break: break-all; }
+      .step .textlink { display: inline-block; margin-top: 16px; font-size: 11.5px; }
+      .about__fig { margin-top: 96px; }
+
+      /* ============================================================
+         02 STRENGTHS / 04 USE CASES — icon cards
+         ============================================================ */
+      .cards {
+        margin-top: 56px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px;
+        background: var(--rule); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule);
+      }
+      .card { padding: 34px 32px 38px; background: var(--paper); }
+      .card__top { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+      .card__n { color: var(--ink-3); }
+      .card h3 { margin-top: 24px; font-family: var(--display); font-weight: 500; font-size: 22px; line-height: 1.5; letter-spacing: 0.02em; }
+      .card p { margin-top: 10px; font-size: 15.5px; color: var(--ink-2); }
+
+      /* ============================================================
+         03 HOW TO — plates
+         ============================================================ */
+      .plates { margin-top: 80px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 64px; }
+      .plate:nth-child(2) { margin-top: 120px; }
+      .plate__img img { width: 100%; height: auto; border-radius: 22px; }
+      .plate .figcap { padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+      .plate__text { margin-top: 22px; }
+      .plate h3 { font-family: var(--display); font-weight: 500; font-size: clamp(22px, 2vw, 27px); line-height: 1.5; letter-spacing: 0.02em; }
+      .plate p { margin-top: 10px; color: var(--ink-2); font-size: 16px; max-width: 34em; }
+
+      /* ============================================================
+         05 PLANS — ledger columns
+         ============================================================ */
+      .plans { background: var(--paper-2); }
+      .plans__top { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap; }
+      .plans__top p { margin-top: 18px; font-size: 18px; color: var(--ink-2); }
+      .seg { display: inline-flex; gap: 26px; border-bottom: 1px solid var(--rule); }
+      .seg button {
+        position: relative; background: none; border: 0; padding: 10px 0 12px; cursor: pointer;
+        font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3);
+      }
+      .seg button::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--ink); transform: scaleX(0); transition: transform .25s; }
+      .seg button.is-active { color: var(--ink); }
+      .seg button.is-active::after { transform: scaleX(1); }
+      .seg .save { color: var(--jade-ink); margin-left: 8px; }
+      .books { margin-top: 56px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); }
+      /* both plan columns share one row grid, so the price underlines line up */
+      .books { grid-template-rows: repeat(5, auto); }
+      .book { padding: 44px 48px 48px 0; display: grid; grid-template-rows: subgrid; grid-row: span 5; align-content: start; }
+      .book + .book { padding: 44px 0 48px 48px; border-left: 1px solid var(--ink); }
+      .book__head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+      .book__name { font-family: var(--display); font-size: 44px; line-height: 1; }
+      .book__badge { color: var(--jade-ink); border: 1px solid var(--jade); padding: 6px 10px; }
+      .book__desc { margin-top: 12px; font-size: 16px; color: var(--ink-2); min-height: 52px; }
+      .book__price { margin-top: 26px; display: flex; align-items: baseline; align-content: flex-end; gap: 12px; flex-wrap: wrap; padding-bottom: 18px; border-bottom: 1px solid var(--rule); }
+      .book__price .amt { font-family: var(--display); font-size: 96px; line-height: 0.85; letter-spacing: -0.02em; }
+      .book__price .per { font-size: 16px; line-height: 1; color: var(--ink-3); font-style: italic; }
+      .book__price .was { font-family: var(--display); font-size: 40px; line-height: 1; color: var(--ink-3); text-decoration: line-through; text-decoration-thickness: 1px; }
+      .book__price .save { align-self: center; background: var(--jade-ink); color: var(--paper-3); padding: 5px 10px; }
+      .book__btn { margin-top: 26px; }
+      .book__list { margin-top: 28px; }
+      .book__list li { display: flex; gap: 14px; align-items: baseline; padding: 11px 0; border-bottom: 1px dotted var(--rule); font-size: 16px; color: var(--ink-2); }
+      /* check mark, not an arrow, so list items don't read as links */
+      .book__list li::before {
+        content: ""; flex: none; width: 11px; height: 6px; margin: 0 2px 0 1px;
+        border-left: 1.6px solid var(--jade); border-bottom: 1.6px solid var(--jade);
+        transform: translateY(-4px) rotate(-45deg);
+      }
+
+      /* ============================================================
+         06 FAQ
+         ============================================================ */
+      .faq__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 56px; }
+      .faq__side { position: relative; }
+      .faq__side-inner { position: sticky; top: 108px; }
+      .faq__side .chap__h { font-size: clamp(34px, 3.6vw, 52px); }
+      .faq__more { margin-top: 30px; }
+      .faq__list { border-top: 1px solid var(--ink); }
+      .faq__item { border-bottom: 1px solid var(--rule); }
+      .faq__q {
+        width: 100%; display: grid; grid-template-columns: 44px minmax(0, 1fr) 22px; gap: 14px; align-items: baseline;
+        background: none; border: 0; padding: 24px 0; cursor: pointer; text-align: left; color: var(--ink);
+        font-family: var(--display); font-size: 20px; line-height: 1.5; font-weight: 500;
+      }
+      .faq__q .qn { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); letter-spacing: .08em; }
+      .faq__q:hover { color: var(--jade-ink); }
+      .faq__q .pl { position: relative; width: 16px; height: 16px; align-self: center; color: var(--jade); }
+      .faq__q .pl::before, .faq__q .pl::after { content: ""; position: absolute; background: currentColor; }
+      .faq__q .pl::before { left: 0; right: 0; top: 50%; height: 1.5px; transform: translateY(-50%); }
+      .faq__q .pl::after { top: 0; bottom: 0; left: 50%; width: 1.5px; transform: translateX(-50%); transition: transform .3s; }
+      .faq__item.is-open .pl::after { transform: translateX(-50%) scaleY(0); }
+      .faq__a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+      .faq__a > * { margin: 0 0 14px 58px; font-size: 17px; color: var(--ink-2); max-width: 40em; }
+      .faq__a > :last-child { margin-bottom: 28px; }
+      .faq__a a { color: var(--jade-ink); text-decoration: underline; text-underline-offset: 3px; }
+      .faq__a img { margin-top: 10px; border: 1px solid var(--rule); }
+      .faq__a ol, .faq__a ul { padding-left: 1.2em; list-style: decimal; }
+      .faq__a ul { list-style: disc; }
+
+      /* ============================================================
+         CODA — catch copy with one large CTA beside it
+         ============================================================ */
+      .coda { position: relative; padding: 112px 0; border-top: 1px solid var(--ink); }
+      .coda__grid { display: flex; align-items: center; justify-content: space-between; gap: 40px 64px; flex-wrap: wrap; }
+      .coda__h { font-family: var(--display); font-weight: 500; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.4; letter-spacing: 0.02em; word-break: auto-phrase; }
+      .coda__h em { font-style: normal; color: var(--jade); }
+
+      /* ============================================================
+         FOOTER — colophon
+         ============================================================ */
+      .foot { background: var(--ink); color: #cfc9bc; padding: 52px 0 30px; }
+      .foot__top { display: flex; justify-content: space-between; align-items: center; gap: 24px 40px; flex-wrap: wrap; }
+      .foot__links { display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: 15px; }
+      .foot__links a:hover { color: var(--jade-bright); }
+      .foot .brand { color: var(--paper-3); }
+      .foot__copy { margin-top: 40px; padding-top: 16px; border-top: 1px solid #3a3833; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: #8d887d; }
+
+      /* ============================================================
+         RESPONSIVE
+         ============================================================ */
+      @media (max-width: 1100px) {
+        :root { --gutter: 32px; --edge: 28px; }
+        .chap__grid { grid-template-columns: minmax(0, 1fr); }
+        .rail__inner { position: static; flex-direction: row; align-items: baseline; gap: 18px; margin-bottom: 26px; }
+        .rail__num { font-size: 40px; }
+        .rail__label { max-width: none; }
+        .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .hero__cols { gap: 32px; }
+      }
+      @media (max-width: 860px) {
+        .nav__links, .nav__cta .langdrop, .nav__cta .btn { display: none; }
+        .nav__toggle {
+          display: inline-flex; align-items: center; gap: 10px; background: none; border: 1px solid var(--ink); padding: 9px 12px; cursor: pointer;
+          font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink);
+        }
+        .nav__toggle i { position: relative; display: block; width: 14px; height: 1.5px; background: currentColor; transition: background .2s; }
+        .nav__toggle i::before, .nav__toggle i::after { content: ""; position: absolute; left: 0; width: 14px; height: 1.5px; background: currentColor; transition: transform .2s, top .2s; }
+        .nav__toggle i::before { top: -4.5px; }
+        .nav__toggle i::after { top: 4.5px; }
+        .nav.is-open .nav__toggle i { background: transparent; }
+        .nav.is-open .nav__toggle i::before { top: 0; transform: rotate(45deg); }
+        .nav.is-open .nav__toggle i::after { top: 0; transform: rotate(-45deg); }
+        .nav.is-open .nav__panel { display: flex; }
+        .hero { align-items: flex-start; padding: 28px 0 88px; }
+        .hero__cols { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+        .orbit { max-width: min(320px, calc(100svh - 470px)); min-width: 236px; }
+        .ps { grid-template-columns: minmax(0, 1fr); }
+        .ps__arrow { padding: 14px 0; }
+        .ps__arrow .ico { transform: rotate(90deg); }
+        .steps { grid-template-columns: minmax(0, 1fr); }
+        .step, .step + .step { padding: 28px 0 22px; border-left: 0; }
+        .step + .step { border-top: 1px solid var(--rule); }
+        .plates { grid-template-columns: minmax(0, 1fr); gap: 64px; }
+        .plate:nth-child(2) { margin-top: 0; }
+        .books { grid-template-columns: minmax(0, 1fr); }
+        .book { padding: 40px 0 44px; }
+        .book + .book { padding: 40px 0 44px; border-left: 0; border-top: 1px solid var(--ink); }
+        .faq__grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+        .faq__side-inner { position: static; }
+        .chap { padding: 88px 0; }
+        .about__fig { margin-top: 72px; }
+      }
+      .nav__panel {
+        display: none; position: absolute; left: 0; right: 0; top: 100%;
+        flex-direction: column; gap: 0; padding: 8px var(--gutter) 24px;
+        background: var(--paper); border-bottom: 1px solid var(--ink);
+      }
+      .nav__panel a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--rule); font-family: var(--display); font-size: 22px; font-weight: 500; }
+      .nav__panel .btn { margin-top: 20px; }
+      .nav__panel-lang { display: flex; flex-wrap: wrap; gap: 18px; padding-top: 18px; }
+      .nav__panel-lang a { font-family: var(--mono) !important; font-size: 12px !important; letter-spacing: .1em; text-transform: uppercase; border: 0 !important; padding: 0 !important; color: var(--ink-3); }
+      .nav__panel-lang a.is-active { color: var(--jade-ink); }
+      @media (min-width: 861px) { .nav.is-open .nav__panel { display: none; } }
+      @media (max-width: 640px) {
+        :root { --gutter: 16px; --edge: 8px; }
+        body { font-size: 16px; }
+        .hero { padding: 22px 0 84px; }
+        .hero__h { font-size: clamp(32px, 9.4vw, 42px); line-height: 1.5; }
+        .hero__lead { margin-top: 16px; font-size: 15.5px; line-height: 1.85; }
+        .hero__cta { margin-top: 22px; gap: 16px 22px; }
+        .hero__cta .btn { width: 100%; }
+        /* .hero clips horizontally, so labels may overhang the small stage */
+        .orbit__stage { overflow: visible; }
+        .ring--outer { width: 72%; height: 72%; }
+        .ring--inner { width: 44%; height: 44%; }
+        .agent { font-size: 15px; gap: 5px; padding: 0 5px 1px 4px; }
+        .agent::before { width: 6px; height: 6px; }
+        .orbit__core { width: 54px; height: 54px; }
+        .orbit__core .comma { width: 20px; height: 26px; }
+        .chap__h, .faq__side .chap__h { font-size: clamp(27px, 8vw, 36px); }
+        .chap__intro { font-size: 16px; }
+        .figure__frame { padding: 4px; }
+        .figcap { flex-direction: column; gap: 6px; font-size: 14px; }
+        .ps__card { padding: 26px 22px 28px; }
+        .ps__card h3 { font-size: 21px; }
+        .cards { grid-template-columns: minmax(0, 1fr); }
+        .card { padding: 28px 4px 30px; }
+        .book__price .amt { font-size: 76px; }
+        .book__name { font-size: 38px; }
+        .faq__q { grid-template-columns: 30px minmax(0, 1fr) 16px; font-size: 17px; }
+        .faq__a > * { margin-left: 44px; }
+        .coda { padding: 80px 0; }
+        .coda__h { font-size: clamp(30px, 8.6vw, 40px); }
+        .btn--xl { width: 100%; min-height: 68px; }
+      }
+      @media (max-width: 640px) and (max-height: 740px) {
+        .agent { font-size: 12px; gap: 4px; }
+        /* short phones: shrink the orbit so the floating cue never covers it */
+        .hero { padding-bottom: 64px; }
+        .orbit { min-width: 0; max-width: calc(100svh - 480px); }
+        .scrollcue { bottom: 14px; height: 40px; font-size: 11.5px; padding: 0 16px 0 18px; }
+        .ring--outer { width: 80%; height: 80%; }
+        .ring--inner { width: 52%; height: 52%; }
+        .orbit__core { width: 36px; height: 36px; box-shadow: 0 0 0 5px rgba(0, 163, 106, 0.07); }
+        .orbit__core .comma { width: 14px; height: 18px; margin-left: 1px; }
+      }
+
+      /* ============================================================
+         ENGLISH — the layout above is shared with /ja/; English keeps
+         Instrument Serif display at weight 400 with italic jade emphasis.
+         ============================================================ */
+      :root {
+        --display: "Instrument Serif", "Times New Roman", serif;
+        --serif: "Newsreader", "Noto Serif", Georgia, serif;
+      }
+      body { font-size: 18px; line-height: 1.55; }
+      h3 { word-break: normal; }
+      .hero__h, .chap__h, .coda__h, .ps__card h3, .step h3, .card h3, .plate h3, .faq__q { font-weight: 400; letter-spacing: -0.01em; }
+      .hero__h em, .chap__h em, .coda__h em { font-style: italic; }
+      .hero__h { font-size: clamp(60px, 6.4vw, 100px); line-height: 1.06; letter-spacing: -0.025em; }
+      .hero__lead { margin-top: 32px; }
+      .hero__h .ln { padding-bottom: 0.2em; margin-bottom: -0.2em; }
+      .hero__lead { font-size: 21px; line-height: 1.5; }
+      .chap__h { font-size: clamp(46px, 5.6vw, 88px); line-height: 1; letter-spacing: -0.015em; word-break: normal; }
+      .faq__side .chap__h { font-size: clamp(46px, 5vw, 76px); }
+      .coda__h { font-size: clamp(50px, 5.8vw, 92px); line-height: 0.98; letter-spacing: -0.025em; word-break: normal; }
+      .chap__intro { font-size: 20px; line-height: 1.5; }
+      .chap__intro a { color: var(--jade-ink); border-bottom: 1px solid currentColor; transition: color .2s; }
+      .chap__intro a:hover { color: var(--ink); }
+      .ps__tag { font-size: 11.5px; letter-spacing: 0.12em; }
+      .ps__card h3 { font-size: 34px; line-height: 1.08; }
+      .step h3 { font-size: 31px; line-height: 1.08; }
+      .card h3 { font-size: 29px; line-height: 1.08; }
+      .plate h3 { font-size: clamp(30px, 2.8vw, 40px); line-height: 1.05; }
+      .ps__card p, .step p, .card p { font-size: 16.5px; line-height: 1.55; }
+      .plate p { font-size: 17px; line-height: 1.55; }
+      .faq__q { font-size: 27px; line-height: 1.15; }
+      .nav__links a { font-size: 15.5px; }
+      .nav__panel a:not(.btn) { font-size: 28px; font-weight: 400; }
+      @media (max-width: 640px) {
+        body { font-size: 17px; }
+        .hero__h { font-size: clamp(46px, 13vw, 60px); line-height: 0.98; }
+        .hero__lead { font-size: 17px; line-height: 1.5; }
+        .chap__h, .faq__side .chap__h { font-size: clamp(38px, 11vw, 52px); }
+        .coda__h { font-size: clamp(40px, 11.4vw, 54px); }
+        .chap__intro { font-size: 17px; }
+        .ps__card h3 { font-size: 28px; }
+        .faq__q { font-size: 22px; }
+      }
+    </style>
+  <script>
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zi6tcy7h74");
+</script>
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rjwjc');
+</script></head>
+  <body>
+    <!-- Brand mark plus the line icons used across the page -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" style="position:absolute" aria-hidden="true">
+      <defs>
+        <linearGradient id="comma-fill" x1="0.3" y1="0" x2="0.6" y2="1">
+          <stop offset="0" stop-color="#3fe3a3"></stop>
+          <stop offset="1" stop-color="#00a36a"></stop>
+        </linearGradient>
+        <symbol id="comma" viewBox="0 0 220 280">
+          <path fill="url(#comma-fill)" d="M112 8c60 0 104 44 104 102 0 76-62 136-150 166-10 3-16-6-10-13 22-24 36-44 42-62C44 196 8 158 8 110 8 52 52 8 112 8Z"></path>
+          <circle cx="98" cy="84" r="13" fill="#fcfbf8"></circle>
+        </symbol>
+        <symbol id="i-silo" viewBox="0 0 24 24"><rect x="2.5" y="7" width="7.5" height="10" rx="1.5"></rect><rect x="14" y="7" width="7.5" height="10" rx="1.5"></rect><path d="M11 9.5l2 5"></path></symbol>
+        <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M12 12c-2-2.7-3.5-4-5.5-4a4 4 0 0 0 0 8c2 0 3.5-1.3 5.5-4zm0 0c2 2.7 3.5 4 5.5 4a4 4 0 0 0 0-8c-2 0-3.5 1.3-5.5 4z"></path></symbol>
+        <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"></path></symbol>
+        <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.5 10.5A8 8 0 0 0 5.3 7.2"></path><path d="M4.5 3.5V8H9"></path><path d="M4.5 13.5a8 8 0 0 0 14.2 3.3"></path><path d="M19.5 20.5V16H15"></path></symbol>
+        <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10.5 13.5"></path><path d="M21 3l-6.5 18-4-7.5L3 9.5z"></path></symbol>
+        <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"></ellipse><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13"></path><path d="M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"></path></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15"></path><path d="M14 6l6 6-6 6"></path></symbol>
+        <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="M13 7l4 4"></path></symbol>
+        <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5"></path><path d="M6 8h12v3a6 6 0 0 1-12 0z"></path><path d="M12 17v4"></path></symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8z"></path><path d="M18.5 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"></path></symbol>
+        <symbol id="i-agents" viewBox="0 0 24 24"><circle cx="12" cy="13" r="3"></circle><circle cx="5" cy="5" r="2"></circle><circle cx="19" cy="5" r="2"></circle><circle cx="12" cy="21" r="1.6"></circle><path d="M6.5 6.5l3.4 4M17.5 6.5l-3.4 4M12 16v3.4"></path></symbol>
+        <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"></path></symbol>
+        <symbol id="i-kanban" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5"></rect><path d="M9 4v16M15 4v16"></path><path d="M5.2 8h1.6M11.2 8h1.6M11.2 11.5h1.6M17.2 8h1.6"></path></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2"></path><path d="M9.5 2.5h5"></path></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></symbol>
+        <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1.5"></rect><path d="M9 7V4.5h6V7"></path><path d="M3 12.5h18"></path></symbol>
+        <symbol id="i-book" viewBox="0 0 24 24"><path d="M3.5 5h6A2.5 2.5 0 0 1 12 7.5V20a2 2 0 0 0-2-2H3.5z"></path><path d="M20.5 5h-6A2.5 2.5 0 0 0 12 7.5V20a2 2 0 0 1 2-2h6.5z"></path></symbol>
+        <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="1.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></symbol>
+        <symbol id="i-library" viewBox="0 0 24 24"><path d="M5 4v16M9 4v16"></path><path d="M13 6.5l3.5-1 4 14.5-3.5 1z"></path><path d="M3 20.5h18"></path></symbol>
+        <symbol id="i-list" viewBox="0 0 24 24"><path d="M9.5 6h10.5M9.5 12h10.5M9.5 18h10.5"></path><path d="M4 6l1.2 1.2L7 5M4 12l1.2 1.2L7 11M4 18l1.2 1.2L7 17"></path></symbol>
+      </defs>
+    </svg>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav" data-nav>
+      <div class="wrap nav__inner">
+        <a class="brand" href="#top" aria-label="JadeNote home">
+          <svg class="comma" aria-hidden="true"><use href="#comma"></use></svg>
+          JadeNote
+        </a>
+        <nav class="nav__links" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#strengths">Why JadeNote</a>
+          <a href="#howto">Get started</a>
+          <a href="/mcp-note-app/">MCP</a>
+          <a href="#plans">Plans</a>
+          <a href="#faq">FAQ</a>
+          <a href="/blog/">Blog</a>
+        </nav>
+        <div class="nav__spacer"></div>
+        <div class="nav__cta">
+          <div class="langdrop">
+            <button class="langdrop__btn" type="button" aria-haspopup="listbox" aria-label="Language">
+              <span>English</span>
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </button>
+            <ul class="langdrop__menu" role="listbox">
+              <li role="option" data-lang="en" class="is-active">English</li>
+              <li role="option" data-lang="ja" data-href="/ja/">日本語</li>
+              <li role="option" data-lang="zh-cn" data-href="/zh-cn/">简体中文</li>
+              <li role="option" data-lang="zh-tw" data-href="/zh-tw/">繁體中文</li>
+            </ul>
+          </div>
+          <a class="btn btn--sm" href="https://my.jadenote.app">Log in</a>
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><i></i>Menu</button>
+        </div>
+      </div>
+      <div class="nav__panel" id="nav-panel">
+        <a href="#about">About</a>
+        <a href="#strengths">Why JadeNote</a>
+        <a href="#howto">Get started</a>
+        <a href="#usecases">Use cases</a>
+        <a href="/mcp-note-app/">MCP</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+        <a href="/blog/">Blog</a>
+        <a class="btn btn--full" href="https://my.jadenote.app">Log in</a>
+        <div class="nav__panel-lang">
+          <a href="#top" class="is-active">English</a>
+          <a href="/ja/" data-lang-link="ja">日本語</a>
+          <a href="/zh-cn/" data-lang-link="zh-cn">简体中文</a>
+          <a href="/zh-tw/" data-lang-link="zh-tw">繁體中文</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__cols">
+          <div class="hero__copy">
+            <h1 class="hero__h" data-reveal>
+              <span class="ln"><span>Connect a memory</span></span>
+              <span class="ln"><span><em>to your AI.</em></span></span>
+            </h1>
+            <p class="hero__lead">JadeNote is an MCP-native note app. Connect your notes to AI agents like Claude, ChatGPT, and Muse, and they keep what matters about you.</p>
+            <div class="hero__cta">
+              <a class="btn" href="https://my.jadenote.app">Start free <span class="arr">→</span></a>
+            </div>
+          </div>
+
+          <div class="hero__orbit">
+            <div class="orbit">
+              <div class="orbit__stage" data-orbit role="img" aria-label="JadeNote at the center, with Claude, ChatGPT, Grok Bot, Hermes Agent, Muse, Codex, and Cursor sharing the same notes">
+                <div class="orbit__glow" aria-hidden="true"></div>
+                <div class="ring ring--halo" aria-hidden="true"></div>
+                <svg class="orbit__beams" aria-hidden="true"></svg>
+
+                <div class="ring ring--outer">
+                  <div class="ring__spin">
+                    <div class="slot" style="--a:45deg"><span class="pin"><span class="counter"><span class="agent" data-agent="Hermes Agent">Hermes Agent</span></span></span></div>
+                    <div class="slot" style="--a:135deg"><span class="pin"><span class="counter"><span class="agent" data-agent="Muse">Muse</span></span></span></div>
+                    <div class="slot" style="--a:225deg"><span class="pin"><span class="counter"><span class="agent" data-agent="Codex">Codex</span></span></span></div>
+                    <div class="slot" style="--a:315deg"><span class="pin"><span class="counter"><span class="agent" data-agent="Cursor">Cursor</span></span></span></div>
+                  </div>
+                </div>
+                <div class="ring ring--inner">
+                  <div class="ring__spin">
+                    <div class="slot" style="--a:0deg"><span class="pin"><span class="counter"><span class="agent" data-agent="Claude">Claude</span></span></span></div>
+                    <div class="slot" style="--a:120deg"><span class="pin"><span class="counter"><span class="agent" data-agent="ChatGPT">ChatGPT</span></span></span></div>
+                    <div class="slot" style="--a:240deg"><span class="pin"><span class="counter"><span class="agent" data-agent="Grok Bot">Grok Bot</span></span></span></div>
+                  </div>
+                </div>
+
+                <div class="orbit__core" data-core title="JadeNote">
+                  <svg class="comma" aria-hidden="true"><use href="#comma"></use></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scrollcue" href="#about" data-scrollcue>Learn more<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v10.5"></path><path d="M3.5 8.5L8 13l4.5-4.5"></path></svg></a>
+    </section>
+
+    <!-- ============ 01 ABOUT ============ -->
+    <section class="chap" id="about">
+      <div class="wrap chap__grid">
+        <aside class="rail"><div class="rail__inner"><span class="rail__num">01</span><span class="mono rail__label">About</span></div></aside>
+        <div>
+          <h2 class="chap__h" data-reveal><span class="ln"><span>What is <em>JadeNote?</em></span></span></h2>
+          <p class="chap__intro" data-fade>A neutral context layer that any AI agent can use.</p>
+
+          <div class="ps">
+            <div class="ps__card ps__card--problem" data-fade>
+              <div class="ps__head">
+                <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-silo"></use></svg></span>
+                <span class="mono ps__tag">The problem</span>
+              </div>
+              <h3>Your AI agents can't share what they know</h3>
+              <p>When you switch between Claude, ChatGPT, Cursor, and others, what you told one AI, or decided with it, is invisible to the rest. You end up explaining the same things again and again.</p>
+            </div>
+            <div class="ps__arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"></use></svg></div>
+            <div class="ps__card ps__card--solution" data-fade>
+              <div class="ps__head">
+                <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-agents"></use></svg></span>
+                <span class="mono ps__tag">The solution</span>
+              </div>
+              <h3>JadeNote is a neutral layer, tied to no single AI</h3>
+              <p>Because your knowledge lives outside any one AI, every agent can reach it freely. Notes one AI leaves behind are picked up by the next.</p>
+            </div>
+          </div>
+
+          <ol class="steps">
+            <li class="step" data-fade>
+                <div class="step__top">
+                  <span class="step__n">1</span>
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-pen"></use></svg></span>
+                </div>
+                <h3>Write</h3>
+                <p>You and your AI write down what should be known and what has been decided, in JadeNote.</p>
+              </li><li class="step" data-fade>
+                <div class="step__top">
+                  <span class="step__n">2</span>
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-plug"></use></svg></span>
+                </div>
+                <h3>Connect</h3>
+                <p>Connect every AI agent you use, such as Claude, ChatGPT, and Cursor, to JadeNote.</p>
+              </li><li class="step" data-fade>
+                <div class="step__top">
+                  <span class="step__n">3</span>
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+                </div>
+                <h3>Hand off</h3>
+                <p>Whichever AI you ask answers from the same notes. What you settled with Claude yesterday, ChatGPT builds on today.</p>
+              </li>
+          </ol>
+
+          <figure class="figure about__fig" data-unveil>
+            <div class="figure__frame">
+              <img src="/screenshots/app-notes-en.webp" width="2880" height="1800" alt="JadeNote notes view with notes in Profile, Projects, Reading notes, and Life categories, a quick note input, and search" loading="lazy">
+            </div>
+            <figcaption class="figcap"><span>The JadeNote notes view. Keep notes organized by category.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 STRENGTHS ============ -->
+    <section class="chap" id="strengths">
+      <div class="wrap chap__grid">
+        <aside class="rail"><div class="rail__inner"><span class="rail__num">02</span><span class="mono rail__label">Strengths</span></div></aside>
+        <div>
+          <h2 class="chap__h" data-reveal><span class="ln"><span>Why <em>JadeNote</em></span></span></h2>
+          <p class="chap__intro" data-fade>An MCP-native note app, not a note app with MCP bolted on. <a href="/mcp-note-app/">See how it compares to other MCP note apps →</a></p>
+          <div class="cards">
+            <div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+                  <span class="mono card__n">01</span>
+                </div>
+                <h3>Fast, precise edits</h3>
+                <p>Notes are structured so AI can work with them directly: it changes just the part that needs changing, precisely, instead of rewriting the whole note. Edits are fast, and unintended changes are less likely.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-infinity"></use></svg></span>
+                  <span class="mono card__n">02</span>
+                </div>
+                <h3>Light on tokens, no rate limit</h3>
+                <p>Only the relevant parts go back and forth, so your AI uses fewer tokens. There is no rate limit on reading or writing over MCP, so agents can keep working as often as you need.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-refresh"></use></svg></span>
+                  <span class="mono card__n">03</span>
+                </div>
+                <h3>Self-cleaning</h3>
+                <p>On all plans, Dreaming reviews changed categories each night to tidy notes, links, and category wikis. On Pro and Trial, you can also run Catch Up on demand.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-send"></use></svg></span>
+                  <span class="mono card__n">04</span>
+                </div>
+                <h3>Calls AI agents, too</h3>
+                <p>JadeNote isn&#39;t only operated by AI. Add a flag to a note and it can start an agent, such as a Claude Code routine, over a webhook, with results coming back as comments. Your notes become the baton that passes knowledge between people and AI.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-folder"></use></svg></span>
+                  <span class="mono card__n">05</span>
+                </div>
+                <h3>Scope access by category</h3>
+                <p>Organize work, journals, and reading notes into categories, then choose which ones your AI can edit, only read, or not see at all.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg></span>
+                  <span class="mono card__n">06</span>
+                </div>
+                <h3>Automatic reviews with triggers</h3>
+                <p>Schedule AI tasks like &quot;review last week&#39;s notes every Monday&quot;. Results arrive as insights.</p>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 HOW TO ============ -->
+    <section class="chap" id="howto">
+      <div class="wrap chap__grid">
+        <aside class="rail"><div class="rail__inner"><span class="rail__num">03</span><span class="mono rail__label">How to start</span></div></aside>
+        <div>
+          <h2 class="chap__h" data-reveal><span class="ln"><span>How to <em>get started</em></span></span></h2>
+          <p class="chap__intro" data-fade>Write in the app or use it from the AI you already have. Both lead to the same notes.</p>
+
+          <ol class="steps">
+            <li class="step" data-fade>
+              <div class="step__top">
+                <span class="step__n">1</span>
+                <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-user"></use></svg></span>
+              </div>
+              <h3>Create a free account</h3>
+              <p>Sign up in your browser and start writing right away. There's an Android app too.</p>
+              <a class="textlink" href="https://my.jadenote.app">Start free →</a>
+            </li>
+            <li class="step" data-fade>
+              <div class="step__top">
+                <span class="step__n">2</span>
+                <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-plug"></use></svg></span>
+              </div>
+              <h3>Connect ChatGPT or Claude</h3>
+              <p>Add JadeNote in your AI's connector settings, sign in, and allow access. The server URL is <code>https://api.jadenote.app/mcp</code>.</p>
+              <a class="textlink" href="/docs/chatgpt-connector/">ChatGPT setup →</a>
+              <a class="textlink" href="/docs/claude-connector/">Claude setup →</a>
+            </li>
+            <li class="step" data-fade>
+              <div class="step__top">
+                <span class="step__n">3</span>
+                <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+              </div>
+              <h3>Just ask</h3>
+              <p>Try "@JadeNote, summarize my recent reading notes." Your AI finds the right notes, answers from them, and writes new decisions back.</p>
+            </li>
+          </ol>
+
+          <div class="plates">
+            <article class="plate">
+              <figure class="figure plate__img" data-unveil>
+                <img src="/screenshots/mcp-chat-search.png" width="776" height="1100" alt="ChatGPT conversation asking @JadeNote to find recent notes about space, returning semantic search results from the user's notes" loading="lazy">
+              </figure>
+              <div class="figcap"><span>Finding notes from ChatGPT</span></div>
+              <div class="plate__text" data-fade>
+                <h3>Find notes without the exact words</h3>
+                <p>Mention @JadeNote and it finds notes by meaning: journals, quotes, passing thoughts.</p>
+              </div>
+            </article>
+            <article class="plate">
+              <figure class="figure plate__img" data-unveil>
+                <img src="/screenshots/mcp-chat-feedback.png" width="901" height="1100" alt="ChatGPT conversation asking @JadeNote for feedback, returning advice grounded in the user's habit-tracking notes" loading="lazy">
+              </figure>
+              <div class="figcap"><span>Advice based on your notes</span></div>
+              <div class="plate__text" data-fade>
+                <h3>Advice grounded in your own records</h3>
+                <p>Your AI reads your real habit logs and journals, so it can point out what's working, what isn't, and what to focus on next week.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 USE CASES ============ -->
+    <section class="chap" id="usecases">
+      <div class="wrap chap__grid">
+        <aside class="rail"><div class="rail__inner"><span class="rail__num">04</span><span class="mono rail__label">Use cases</span></div></aside>
+        <div>
+          <h2 class="chap__h" data-reveal><span class="ln"><span>Ways to <em>use it</em></span></span></h2>
+          <div class="cards">
+            <div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-kanban"></use></svg></span>
+                </div>
+                <h3>Task management on Kanban</h3>
+                <p>Show a category with a status field as a Kanban board. Drag cards to move work along, and ask your AI to &quot;sum up this week&#39;s open tasks&quot;.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-database"></use></svg></span>
+                </div>
+                <h3>A customer database</h3>
+                <p>Add fields like company, contact, and deal stage to a category, and your notes become a customer database. Your AI filters records by any field and suggests next steps.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"></use></svg></span>
+                </div>
+                <h3>Keep a project&#39;s history</h3>
+                <p>Collect progress updates and meeting notes, and your AI drafts answers and documents with the full backstory.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-book"></use></svg></span>
+                </div>
+                <h3>Build up research and learning</h3>
+                <p>Record reading notes, findings, and what you learn. With triggers, JadeNote sends you regular progress summaries.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-calendar"></use></svg></span>
+                </div>
+                <h3>Daily logs and reflection</h3>
+                <p>Write down journals and small wins, then ask your AI for advice and your next goals.</p>
+              </div><div class="card" data-fade>
+                <div class="card__top">
+                  <span class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-list"></use></svg></span>
+                </div>
+                <h3>Everyday lists</h3>
+                <p>Wish lists, travel ideas, places to go. Jot them down and ask your AI for suggestions.</p>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 PLANS ============ -->
+    <section class="chap plans" id="plans">
+      <div class="wrap chap__grid">
+        <aside class="rail"><div class="rail__inner"><span class="rail__num">05</span><span class="mono rail__label">Plans</span></div></aside>
+        <div>
+          <div class="plans__top">
+            <div>
+              <h2 class="chap__h" data-reveal><span class="ln"><span>Start <em>free.</em></span></span></h2>
+              <p>Try every AI feature with a 30-day Pro trial.</p>
+            </div>
+            <div class="seg" data-billing>
+              <button class="is-active" type="button" data-bill="monthly">Monthly</button>
+              <button type="button" data-bill="yearly">Yearly<span class="save">Save</span></button>
+            </div>
+          </div>
+
+          <div class="books">
+            <div class="book">
+              <div class="book__head"><span class="book__name">Free</span></div>
+              <p class="book__desc">Notes, categories, search, and starter automation.</p>
+              <div class="book__price"><span class="amt">$0</span><span class="per">/ month</span></div>
+              <div class="book__btn"><a class="btn btn--ghost btn--full" href="https://my.jadenote.app">Start free</a></div>
+              <ul class="book__list">
+                <li>Create &amp; edit up to 2,000 notes, organize &amp; search by category</li>
+                <li>Version History (7 days)</li>
+                <li>Access your notes over MCP</li>
+                <li>Semantic search and RAG indexing</li>
+                <li>Note creation &amp; edit suggestions</li>
+                <li>20 trigger runs / month</li>
+                <li>Dreaming: automatic nightly Catch Up for changed categories</li>
+              </ul>
+            </div>
+
+            <div class="book">
+              <div class="book__head"><span class="book__name">Pro</span><span class="mono book__badge">30-day Pro trial</span></div>
+              <p class="book__desc">Full AI across notes, categories, suggestions, and automation.</p>
+              <div class="book__price"><span class="was" data-was>$5</span><span class="amt" data-price>$3</span><span class="per" data-period>/ month</span><span class="mono save">40% off</span></div>
+              <div class="book__btn"><a class="btn btn--full" href="https://my.jadenote.app/welcome">Start Pro trial <span class="arr">→</span></a></div>
+              <ul class="book__list">
+                <li>Everything in Free</li>
+                <li>Or $30 / year billed yearly (regular $50). The introductory price stays locked while you remain subscribed</li>
+                <li>Unlimited notes</li>
+                <li>Version History (90 days)</li>
+                <li>120 trigger runs / month</li>
+                <li>Flag webhooks</li>
+                <li>On-demand Catch Up for notes, links, and category wikis</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 FAQ ============ -->
+    <section class="chap" id="faq">
+      <div class="wrap chap__grid">
+        <aside class="rail"><div class="rail__inner"><span class="rail__num">06</span><span class="mono rail__label">FAQ</span></div></aside>
+        <div class="faq__grid">
+          <div class="faq__side">
+            <div class="faq__side-inner">
+              <h2 class="chap__h" data-reveal>
+                <span class="ln"><span>Frequently asked</span></span>
+                <span class="ln"><span><em>questions</em></span></span>
+              </h2>
+              <p class="faq__more"><a class="textlink" href="/faq/">See all questions →</a></p>
+            </div>
+          </div>
+          <div class="faq__list" data-faq>
+            <div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q01</span><span>What makes JadeNote an MCP-native note app?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>MCP is the primary interface, not an add-on. JadeNote ships a hosted MCP server with OAuth 2.0, 41 tools, per-category access levels, and versioned writes — so you connect a URL instead of running a bridge script against a local app.</p></div>
+              </div><div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q02</span><span>Is JadeNote a note app or a memory layer?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>Both. Day to day it's an AI note app for casual notes via a Markdown editor. Share those notes over MCP with ChatGPT or Claude, and AI can read and write them as persistent memory. People and AI grow the same notes — that's the “memory layer” side.</p></div>
+              </div><div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q03</span><span>Which AI clients can I use?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>Any AI agent that supports MCP (Model Context Protocol). Starting with Claude Desktop, MCP clients can read, write, search, link, and version notes with OAuth authentication.</p></div>
+              </div><div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q04</span><span>Is keeping notes up to date a lot of work?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>Hardly any on Pro or Pro Trial. Catch up lets AI check and update freshness, consistency, importance, category Wikis, and link state.</p></div>
+              </div><div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q05</span><span>How long is the Pro trial?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>New users get a 30-day Pro trial with 2,000 AI credits per month.</p></div>
+              </div><div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q06</span><span>How much does JadeNote cost? Is it free?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>Yes, there is a free plan. Free costs $0 and includes up to 2,000 notes, 7-day version history, access over MCP, semantic search, 20 trigger runs a month, and nightly Dreaming. Pro costs $3/month (regular $5) or $30/year (regular $50) at the introductory price, which stays locked while the same subscription continues. Pro adds unlimited notes, 90-day version history, 120 trigger runs a month, 5,000 AI credits a month, and on-demand Catch Up. New users start with a 30-day Pro trial.</p></div>
+              </div><div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q07</span><span>What are AI credits used for?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>AI credits cover AI-powered processing. For example, Catch up uses credits when AI reviews and updates your notes, links, and category Wikis. The amount used depends on how much content Catch up processes.</p></div>
+              </div><div class="faq__item">
+                <button class="faq__q" type="button" aria-expanded="false"><span class="qn">Q08</span><span>What happens when AI credits run out?</span><span class="pl"></span></button>
+                <div class="faq__a"><p>AI features pause until the next monthly reset. Notes, categories, search, and settings stay available.</p></div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CODA ============ -->
+    <section class="coda">
+      <div class="wrap coda__grid">
+        <h2 class="coda__h" data-reveal>
+          <span class="ln"><span>Start with today's notes.</span></span>
+          <span class="ln"><span><em>Give your AI a memory.</em></span></span>
+        </h2>
+        <a class="btn btn--xl" href="https://my.jadenote.app">Start free <span class="arr">→</span></a>
+      </div>
+    </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="foot">
+      <div class="wrap">
+        <div class="foot__top">
+          <a class="brand" href="#top" aria-label="JadeNote home"><svg class="comma" aria-hidden="true"><use href="#comma"></use></svg>JadeNote</a>
+          <div class="foot__links">
+            <a href="#about">About</a>
+            <a href="#strengths">Why JadeNote</a>
+            <a href="#howto">Get started</a>
+            <a href="/mcp-note-app/">MCP note app</a>
+            <a href="#plans">Plans</a>
+            <a href="#faq">FAQ</a>
+            <a href="/blog/">Blog</a>
+            <a href="/terms/">Terms</a>
+            <a href="/privacy/">Privacy</a>
+          </div>
+        </div>
+        <p class="foot__copy mono"><span>© 2026 JadeNote</span><span>Made with ❤ in Yokohama, Japan</span></p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        // Scroll reveals: headline lines, fades, and figure unveils.
+        var revealEls = document.querySelectorAll("[data-reveal], [data-fade], [data-unveil]");
+        if ("IntersectionObserver" in window && !reduce) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+            });
+          }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+          revealEls.forEach(function (el) { io.observe(el); });
+        } else {
+          revealEls.forEach(function (el) { el.classList.add("is-in"); });
+        }
+
+        // Orbit diagram: agents circle the JadeNote core; one at a time sends a
+        // beam inward (jade) or receives one outward (ink).
+        var orbit = document.querySelector("[data-orbit]");
+        if (orbit && !reduce) {
+          var svgNS = "http://www.w3.org/2000/svg";
+          var beams = orbit.querySelector(".orbit__beams");
+          var core = orbit.querySelector("[data-core]");
+          var agentEls = {};
+          orbit.querySelectorAll("[data-agent]").forEach(function (el) { agentEls[el.dataset.agent] = el; });
+          var events = [
+            { a: "Claude", dir: "write" },
+            { a: "Grok Bot", dir: "read" },
+            { a: "ChatGPT", dir: "read" },
+            { a: "Hermes Agent", dir: "write" },
+            { a: "Muse", dir: "write" },
+            { a: "Codex", dir: "write" },
+            { a: "Cursor", dir: "read" }
+          ];
+          function centerOf(el, box) {
+            var r = el.getBoundingClientRect();
+            return { x: r.left - box.left + r.width / 2, y: r.top - box.top + r.height / 2 };
+          }
+          var idx = 0, running = false, timer = null;
+          function fire() {
+            if (!running) return;
+            var e = events[idx++ % events.length];
+            var el = agentEls[e.a];
+            var color = e.dir === "write" ? "#00bb77" : "#141412";
+            el.classList.add("is-on");
+            var line = document.createElementNS(svgNS, "line");
+            line.setAttribute("stroke", color);
+            beams.appendChild(line);
+            var dot = document.createElement("span");
+            dot.className = "orbit__pulse" + (e.dir === "read" ? " read" : "");
+            orbit.appendChild(dot);
+            var start = null, dur = 1000, tail = 500;
+            (function step(t) {
+              if (start === null) start = t;
+              var box = orbit.getBoundingClientRect();
+              beams.setAttribute("viewBox", "0 0 " + box.width + " " + box.height);
+              var a = centerOf(el, box), c = centerOf(core, box);
+              var from = e.dir === "write" ? a : c, to = e.dir === "write" ? c : a;
+              var p = Math.min(1, (t - start) / dur);
+              var k = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+              var hx = from.x + (to.x - from.x) * k, hy = from.y + (to.y - from.y) * k;
+              var q = Math.max(0, k - 0.35);
+              line.setAttribute("x1", from.x + (to.x - from.x) * q); line.setAttribute("y1", from.y + (to.y - from.y) * q);
+              line.setAttribute("x2", hx); line.setAttribute("y2", hy);
+              dot.style.left = hx + "px"; dot.style.top = hy + "px";
+              var fade = Math.max(0, (t - start - dur) / tail);
+              line.setAttribute("stroke-opacity", String(0.55 * (1 - fade)));
+              if (p >= 1 && !dot.dataset.done) {
+                dot.dataset.done = "1";
+                dot.remove();
+                if (e.dir === "write") { core.classList.remove("is-hit"); void core.offsetWidth; core.classList.add("is-hit"); }
+              }
+              if (t - start < dur + tail) { requestAnimationFrame(step); return; }
+              line.remove();
+              el.classList.remove("is-on");
+              timer = setTimeout(fire, 700);
+            })(performance.now());
+          }
+          new IntersectionObserver(function (entries) {
+            var visible = entries[0].isIntersecting;
+            if (visible && !running) { running = true; timer = setTimeout(fire, 500); }
+            if (!visible) { running = false; clearTimeout(timer); }
+          }).observe(orbit);
+        }
+
+        // Floating scroll cue: visible only while the hero still fills most of
+        // the screen; hidden once the reader starts scrolling into the page.
+        var cue = document.querySelector("[data-scrollcue]");
+        var hero = document.querySelector(".hero");
+        if (cue && hero) {
+          var cueTick = false;
+          function updateCue() {
+            cueTick = false;
+            var hidden = window.scrollY > Math.min(160, hero.offsetHeight * 0.25);
+            cue.classList.toggle("is-hidden", hidden);
+            if (hidden) cue.setAttribute("tabindex", "-1"); else cue.removeAttribute("tabindex");
+          }
+          window.addEventListener("scroll", function () {
+            if (!cueTick) { cueTick = true; requestAnimationFrame(updateCue); }
+          }, { passive: true });
+          updateCue();
+        }
+
+        // FAQ accordion
+        document.querySelectorAll("[data-faq] .faq__item").forEach(function (item) {
+          var q = item.querySelector(".faq__q");
+          var a = item.querySelector(".faq__a");
+          q.addEventListener("click", function () {
+            var open = item.classList.contains("is-open");
+            item.classList.toggle("is-open", !open);
+            q.setAttribute("aria-expanded", open ? "false" : "true");
+            a.style.maxHeight = open ? "0px" : a.scrollHeight + "px";
+          });
+        });
+
+        // Pricing toggle
+        var billing = document.querySelector("[data-billing]");
+        if (billing) {
+          var priceEl = document.querySelector("[data-price]");
+          var periodEl = document.querySelector("[data-period]");
+          var wasEl = document.querySelector("[data-was]");
+          billing.querySelectorAll("button").forEach(function (b) {
+            b.addEventListener("click", function () {
+              billing.querySelectorAll("button").forEach(function (x) { x.classList.remove("is-active"); });
+              b.classList.add("is-active");
+              if (b.dataset.bill === "yearly") {
+                if (wasEl) wasEl.textContent = "$50";
+                priceEl.textContent = "$30"; periodEl.textContent = "/ year";
+              } else {
+                if (wasEl) wasEl.textContent = "$5";
+                priceEl.textContent = "$3"; periodEl.textContent = "/ month";
+              }
+            });
+          });
+        }
+
+        // Language dropdown
+        var drop = document.querySelector(".langdrop");
+        if (drop) {
+          drop.querySelector(".langdrop__btn").addEventListener("click", function (e) {
+            e.stopPropagation();
+            drop.classList.toggle("is-open");
+          });
+          drop.querySelectorAll("[data-lang]").forEach(function (li) {
+            li.addEventListener("click", function () {
+              try { localStorage.setItem("jn_lang", li.dataset.lang); } catch (e) {}
+              if (li.dataset.href) window.location.href = li.dataset.href;
+              drop.classList.remove("is-open");
+            });
+          });
+          document.addEventListener("click", function () { drop.classList.remove("is-open"); });
+        }
+        document.querySelectorAll("[data-lang-link]").forEach(function (a) {
+          a.addEventListener("click", function () {
+            try { localStorage.setItem("jn_lang", a.dataset.langLink); } catch (e) {}
+          });
+        });
+
+        // Mobile menu
+        var nav = document.querySelector("[data-nav]");
+        var toggle = nav && nav.querySelector(".nav__toggle");
+        if (toggle) {
+          function setOpen(open) {
+            nav.classList.toggle("is-open", open);
+            toggle.setAttribute("aria-expanded", open ? "true" : "false");
+            toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+          }
+          toggle.addEventListener("click", function () { setOpen(!nav.classList.contains("is-open")); });
+          nav.querySelectorAll(".nav__panel a").forEach(function (a) { a.addEventListener("click", function () { setOpen(false); }); });
+          document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+        }
+      })();
+    </script>
+  </body>
+</html>
