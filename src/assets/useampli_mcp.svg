@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <radialGradient id="paint0_radial_4982_45847" cx="0" cy="0" r="1" gradientTransform="matrix(48.25 388.3 -388.3 48.25 208.3 136.1)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8E5FD" offset="0"/>
+      <stop stop-color="#C4E3FD" offset=".5514"/>
+      <stop stop-color="#B2D8FC" offset=".7833"/>
+      <stop stop-color="#9AC7FC" offset="1"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear_4982_45847" x1="8.543" x2="8.543" y1=".05664" y2="16.34" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B7CBFC" offset="0"/>
+      <stop stop-color="#82B9FC" offset=".6467"/>
+      <stop stop-color="#70AFFF" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_4982_45847" x1="71.82" x2="71.82" y1=".05664" y2="16.52" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B1D3FC" offset="0"/>
+      <stop stop-color="#7BB9FE" offset=".5856"/>
+      <stop stop-color="#68ABFC" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m398.1 512h-283.2c-63.17 0-114.9-51.26-114.9-115.1v-280.7c0-5.312 0.384-10.5 1.024-15.68 12.8-56.7 59.78-100.1 108.1-100.1h293.4c52.86 3.2 101.1 46.34 108.5 100.7 0.64 4.864 1.024 9.984 1.024 15.1v280.7c0 63.87-51.78 115.1-113.9 115.1z" fill="url(#paint0_radial_4982_45847)"/>
+  <path d="m109.1 0.384c-43.9 26.3-82.11 62.85-108.6 104.2 4.928-57.28 52.29-102.4 108.6-104.2z" fill="url(#paint1_linear_4982_45847)"/>
+  <path d="m511.5 105.7c-28.99-42.75-69.06-80.19-109.4-105.3 56.7 2.24 105.6 48.7 109.4 105.3z" fill="url(#paint2_linear_4982_45847)"/>
+  <ellipse transform="matrix(.9935 .1141 -.1141 .9935 30.32 -4.831)" cx="57.38" cy="262.5" rx="48.31" ry="51.04" fill="#112144"/>
+  <circle cx="46.38" cy="238.6" r="11.16" fill="#fff"/>
+  <ellipse transform="matrix(.9952 .09815 -.09815 .9952 24.86 -43.59)" cx="455.5" cy="230.9" rx="48.09" ry="50.93" fill="#112144"/>
+  <circle cx="444.6" cy="204.9" r="11.1" fill="#fff"/>
+  <path d="m305.8 268.9c-9.152 19.01-29.18 29.89-50.05 29.89-18.3 0-35.14-8.384-44.29-22.14-3.2-4.544-8.576-5.504-12.93-2.816-4.032 2.56-4.992 7.616-3.328 12.16 8.576 21.5 36.35 35.9 60.54 35.9 33.92 0 62.14-22.59 67.58-46.85 1.088-4.864-0.64-9.728-5.632-11.39-4.736-1.472-9.664 0.704-11.9 5.248z" fill="#112144"/>
+  <path d="m65.34 355.5c0 26.82-33.73 47.42-65.15 49.66-0.128-2.688-0.192-5.376-0.192-8.128v-85.89c34.05 1.152 65.34 20.86 65.34 44.35z" fill="#FDBDC5"/>
+  <path d="m512 272.8v96.77c-34.05-0.896-60.16-19.65-60.16-43.39 0-26.18 30.59-48.13 60.16-53.38z" fill="#FDBDC5"/>
+</svg>
