@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_1802_11210" x1="3.644" x2="44.36" y1="3.644" y2="44.36" gradientTransform="scale(10.67)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36E4E4" offset="0"/>
+      <stop stop-color="#8892A4" offset=".455"/>
+      <stop stop-color="#BF627D" offset=".745"/>
+      <stop stop-color="#F13D61" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m0 128c0-70.72 57.28-128 128-128h256c70.72 0 128 57.28 128 128v256c0 70.72-57.28 128-128 128h-256c-70.72 0-128-57.28-128-128v-256z" fill="url(#paint0_linear_1802_11210)"/>
+  <path d="m148.4 146.7h214.8v45.65h-76.91v187.9h-60.27v-187.9h-77.65v-45.65z" fill="#fff"/>
+</svg>
