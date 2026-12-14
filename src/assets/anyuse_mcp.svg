@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 1254 1254" role="img" aria-label="橙色圆角底板和奶油白 A 形标尺 Logo">
+<title>A 形标尺 Logo · 橙色完整版</title>
+<defs>
+  <linearGradient id="orange" x1="0" y1="0" x2="0.1" y2="1" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#FF7904"/>
+    <stop offset="0.47" stop-color="#FF6900"/>
+    <stop offset="1" stop-color="#F45105"/>
+  </linearGradient>
+</defs>
+<!-- 四角完全透明：底板使用圆角矢量形状，而不是黑色位图。 -->
+<rect x="0" y="0" width="1254" height="1254" rx="226" ry="226" fill="url(#orange)"/>
+<!-- 可独立编辑的奶油白前景矢量路径 -->
+<g fill="#FFF7E3" fill-rule="evenodd">
+<rect x="783" y="929" width="15" height="64" rx="2"/>
+<rect x="440" y="929" width="15" height="64" rx="2"/>
+<rect x="698" y="911" width="14" height="82" rx="2"/>
+<rect x="525" y="911" width="15" height="82" rx="2"/>
+<rect x="613" y="865" width="14" height="128" rx="2"/>
+<path d="
+  M 582 238 H 657
+  C 675 238 689 244 697 259
+  L 960 789 L 1067 991
+  Q 1069 995 1065 995
+  H 902 Q 899 995 897 991
+  L 800 806 Q 797 801 802 801
+  C 859 800 914 809 958 824
+  Q 968 827 965 822
+  C 936 789 843 767 760 767
+  C 592 767 410 858 310 991
+  Q 308 994 305 994
+  H 184 Q 180 994 182 990
+  C 229 902 302 839 371 803
+  C 482 744 613 701 745 718
+  Q 753 719 750 713
+  L 627 471 Q 622 461 617 471
+  L 491 720 Q 489 723 485 725
+  C 409 746 333 787 266 840
+  Q 262 843 264 838
+  L 540 267 C 549 248 563 238 582 238
+  Z"/>
+</g>
+</svg>
