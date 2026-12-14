@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_2213_4702" x1="40" x2="40" y1="6.829" y2="72.83" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBFBFD" offset="0"/>
+      <stop stop-color="#F0F0F5" offset=".849"/>
+      <stop stop-color="#E4E4EC" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_2213_4702" x1="18.33" x2="62.9" y1="12.33" y2="66.81" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4133" offset="0"/>
+      <stop stop-color="#F80C14" offset=".4115"/>
+      <stop stop-color="#E20613" offset=".7188"/>
+      <stop stop-color="#CE041A" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_2213_4702" x1="19.48" x2="61.67" y1="11.75" y2="65.65" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6951" offset="0"/>
+      <stop stop-color="#FA1C1D" stop-opacity="0" offset=".2374"/>
+      <stop stop-color="#EA0714" stop-opacity="0" offset=".7386"/>
+      <stop stop-color="#EA0714" offset=".9288"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_2213_4702" x1="58.81" x2="53.21" y1="14.82" y2="20.6" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDECEC" offset="0"/>
+      <stop stop-color="#FCAEB1" offset=".4844"/>
+      <stop stop-color="#FC9A9D" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear_2213_4702" x1="40.06" x2="40.06" y1="24.82" y2="45.59" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAFAFA" offset="0"/>
+      <stop stop-color="#EDEEF0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint5_linear_2213_4702" x1="40" x2="40" y1="49.92" y2="52.22" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9F9FC" offset="0"/>
+      <stop stop-color="#F0F1F5" offset=".5521"/>
+      <stop stop-color="#D8D9E0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint6_linear_2213_4702" x1="36.52" x2="36.52" y1="55.57" y2="57.75" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9F9FC" offset="0"/>
+      <stop stop-color="#F0F1F5" offset=".5521"/>
+      <stop stop-color="#D8D9E0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint7_linear_2213_4702" x1="32.41" x2="32.41" y1="60.76" y2="62.93" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9F9FC" offset="0"/>
+      <stop stop-color="#F0F1F5" offset=".5521"/>
+      <stop stop-color="#D8D9E0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m74.11 120.5c0-42.3 34.3-76.8 76.35-76.8h158.5c11.97 0 23.42 4.672 31.94 13.18l83.2 83.33c9.024 9.088 14.08 21.25 14.08 33.98v220.2c0 39.81-33.28 71.74-72.96 71.74h-219.9c-39.62 0-72.26-29.44-72.26-69.25l1.024-276.4z" fill="url(#paint0_linear_2213_4702)"/>
+  <path d="m84.93 119.9c0-36.8 31.23-65.34 65.73-65.34h161.5c11.39 0 17.79 4.352 17.79 14.66v51.97c0 19.14 13.7 30.14 32.7 31.55h43.71c13.25 0 20.67 8.32 20.67 20.35v220.6c0 33.73-29.7 58.75-61.63 58.75h-221c-32.83 0-59.46-26.18-59.46-58.75v-273.8z" fill="url(#paint1_linear_2213_4702)"/>
+  <path d="m92.48 120.2c0-33.66 28.35-59.78 59.58-59.78h163.4c4.352 0 7.36 1.408 7.36 3.136h-165.6c-32.51 0-60.67 26.5-60.67 59.46v269.6c0 28.48 23.62 49.98 49.92 49.98h215.8c31.55 0 55.62-23.3 55.62-50.94v-228.8c4.416 1.6 4.288 5.824 4.288 11.14v218.2c0 31.49-27.9 55.62-59.39 55.62h-217.9c-29.5 0-52.42-23.42-52.42-53.82v-273.8z" fill="url(#paint2_linear_2213_4702)" opacity=".8"/>
+  <path d="m328.9 58.94v61.95c0 20.35 15.04 33.22 34.37 33.22h46.02c7.168 0 13.44 2.688 17.41 6.656-0.96-3.84-3.52-8.32-7.808-12.67l-81.02-83.52c-2.688-2.944-5.824-4.736-8.96-5.632z" fill="#FBDADE" opacity=".8"/>
+  <path d="m330.9 59.97v61.06c0 18.3 14.78 29.44 30.98 29.44h51.07c4.288 0 8.64 1.216 11.46 2.816l-93.5-93.31z" fill="url(#paint3_linear_2213_4702)"/>
+  <path d="m326.1 67.84v55.49c0 20.99 16.06 34.82 34.5 34.82h46.66c9.024 0 14.46 4.288 16.7 8.832 1.92-8.832-4.672-15.1-15.49-15.62h-47.23c-16.58-1.024-28.99-11.84-30.08-28.03l-0.896-52.99c0-2.688-2.496-4.096-4.16-2.496z" fill="#990009" opacity=".5"/>
+  <path d="m196 175.8v107.4c0 13.18 16.13 20.86 28.67 14.46l85.06-47.42c14.02-8.128 13.12-29.31-0.256-36.99l-88.13-52.67c-12.8-7.488-25.34 1.6-25.34 15.23z" fill="#8D0006" opacity=".6"/>
+  <path d="m195.6 173.6v101.9c0 13.12 13.76 20.61 25.66 14.21l87.81-48.13c11.33-6.848 10.43-24.13-0.704-30.4l-88.13-50.82c-12.35-6.4-24.64 1.088-24.64 13.25z" fill="url(#paint4_linear_2213_4702)"/>
+  <path d="m314.9 222c0.256 5.632-3.2 10.75-9.408 14.08l-85.38 46.98c-10.82 6.464-22.59 0.384-24.38-8.768-0.256 13.82 13.57 20.61 25.22 14.98l87.94-47.87c7.616-4.928 8.96-12.93 6.016-19.39z" fill="#A69FB1" opacity=".5"/>
+  <path d="m146.7 321.7c-10.75 0.448-10.43 16.32 0.96 16.45l213.6 0.448c12.35 0 12.35-16.96-0.128-17.15l-214.5 0.256z" fill="#870007" opacity=".6"/>
+  <path d="m146.9 320.6c-9.92 0-10.11 13.95 0.576 13.82l212.7-0.384c11.14 0 10.37-14.59-0.128-14.59l-213.2 1.152z" fill="url(#paint5_linear_2213_4702)"/>
+  <path d="m146.8 356.5c-10.43 1.024-9.472 16.19 1.088 16.45h167.2c12.29 0.128 11.78-16.96 0.64-16.83l-169 0.384z" fill="#870007" opacity=".6"/>
+  <path d="m147.1 355.6c-10.18 0.448-9.92 13.95 0.576 13.95h167.4c10.82 0 10.69-13.95 0.448-13.95h-168.4z" fill="url(#paint6_linear_2213_4702)"/>
+  <path d="m146.3 389.8c-10.3 1.216-9.088 16.13 1.856 16.38h114.4c11.84 0 11.97-16.77 0.32-16.77l-116.6 0.384z" fill="#870007" opacity=".6"/>
+  <path d="m146.7 388.9c-9.856 0.448-9.344 13.7 0.896 13.7h114.9c10.75 0 10.75-13.89 0.192-13.89l-116 0.192z" fill="url(#paint7_linear_2213_4702)"/>
+</svg>
