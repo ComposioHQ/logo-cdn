@@ -1,0 +1,18 @@
+<svg width="128" height="128" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="evonx-favicon-grad" x1="16" y1="16" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C5CFF" />
+      <stop offset="1" stop-color="#5B7FFF" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#050816" />
+  <g transform="translate(3 2)" stroke="url(#evonx-favicon-grad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M18 16 H40 Q46 16 46 22 V38 Q46 44 40 44 H18" />
+    <path d="M18 30 H46" />
+  </g>
+  <g transform="translate(3 2)" fill="url(#evonx-favicon-grad)">
+    <circle cx="16" cy="16" r="4" />
+    <circle cx="16" cy="30" r="4" />
+    <circle cx="16" cy="44" r="4" />
+  </g>
+</svg>
