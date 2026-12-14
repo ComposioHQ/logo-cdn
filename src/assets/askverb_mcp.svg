@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="128" height="128">
+  <!--
+    FAVICON: a different drawing of the same mark, not a scaled copy.
+
+    At 16px the original strokes blur into one shape and the two colours stop
+    reading as two. So: thicker arms throughout, and a slightly wider angle at
+    the turn to keep the gold and the ink visibly separate.
+
+    It keeps the tile. A bare mark on a browser tab has to survive whatever
+    chrome colour the user's theme happens to be, and the ink arm loses that
+    fight on a dark tab strip.
+  -->
+  <rect width="64" height="64" rx="12" fill="#FDFAF1"/>
+  <g transform="rotate(-5 32 32)">
+    <path d="M17.5 24 L27 36.5 L30.5 50 L8.5 29 Z" fill="#FFC400"/>
+    <path d="M27 36.5 L50 10 L54.5 14.5 L30.5 50 Z" fill="#15141A"/>
+  </g>
+</svg>
