@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <radialGradient id="paint0_radial_1538_47942" cx="0" cy="0" r="1" gradientTransform="matrix(1.965e-14 -321 319.4 1.956e-14 256 351.5)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#77BCFF" offset="0"/>
+      <stop stop-color="#5BA2FC" offset=".349"/>
+      <stop stop-color="#3182F7" offset=".6875"/>
+      <stop stop-color="#2C7AF3" offset=".8542"/>
+      <stop stop-color="#87BBFB" offset="1"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear_1538_47942" x1="20" x2="20" y1="2.436" y2="37.56" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8ABDFA" stop-opacity="0" offset="0"/>
+      <stop stop-color="#5397F3" stop-opacity="0" offset=".1719"/>
+      <stop stop-color="#317FE8" stop-opacity=".51" offset=".4271"/>
+      <stop stop-color="#3781E2" stop-opacity=".51" offset=".7083"/>
+      <stop stop-color="#A4D2FF" offset="1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="224.6" fill="url(#paint0_radial_1538_47942)"/>
+  <circle cx="256" cy="256" r="224.6" fill="url(#paint1_linear_1538_47942)" fill-opacity=".7"/>
+</svg>
