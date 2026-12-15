@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <radialGradient id="paint0_radial_1521_5671" cx="0" cy="0" r="1" gradientTransform="matrix(256.8 0 0 256.8 359.4 351.2)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DD1BF" offset="0" />
+      <stop stop-color="#B1E2D7" offset=".3243" />
+      <stop stop-color="#F3F2EC" offset=".7477" />
+    </radialGradient>
+    <radialGradient id="paint1_radial_1521_5671" cx="0" cy="0" r="1" gradientTransform="matrix(16.69 50.91 -50.91 16.69 344.5 341.3)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAF9F5" offset="0" />
+      <stop stop-color="#F7F6F1" offset=".4115" />
+      <stop stop-color="#97D9CA" offset="1" />
+    </radialGradient>
+  </defs>
+  <circle cx="355.5" cy="351.5" r="36.37" fill="url(#paint1_radial_1521_5671)" />
+  <path d="m236.1 103.8v175.2c0 18.56-14.78 33.41-32.51 33.41-17.79 0-31.62-14.85-31.62-32.45v-7.232h-63.81v7.232c0 55.1 46.78 95.36 95.42 95.36 50.62 0 96.45-40.77 96.45-96.32v-175.2h-63.94z" fill="#1E2126" />
+</svg>
