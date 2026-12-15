@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 256.00 256.00" width="128" height="128">
+<rect fill="#367aec" x="-64.06" y="-64.03" transform="translate(80.49,80.52) rotate(-0.1)" width="128.12" height="128.06" rx="16.27"/>
+<rect fill="#367aec" x="168.43" y="16.47" width="72.12" height="224.06" rx="16.28"/>
+<path fill="#367aec" d="
+  M 144.56 184.80
+  L 144.56 224.26
+  A 16.29 16.29 0.0 0 1 128.27 240.55
+  L 32.72 240.55
+  A 16.29 16.29 0.0 0 1 16.43 224.26
+  L 16.43 184.80
+  A 16.29 16.29 0.0 0 1 32.72 168.51
+  L 128.27 168.51
+  A 16.29 16.29 0.0 0 1 144.56 184.80
+  Z"
+/>
+</svg>
