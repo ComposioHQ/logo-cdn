@@ -1,0 +1,10 @@
+<svg width="128" height="128" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bottom-left cube face -->
+  <path d="M4 20L16 26L16 14L4 8V20Z" fill="#10B981" opacity="0.6" />
+  <!-- Bottom-right cube face -->
+  <path d="M16 14L28 8V20L16 26V14Z" fill="#34D399" opacity="0.4" />
+  <!-- Top face -->
+  <path d="M4 8L16 2L28 8L16 14L4 8Z" fill="#6EE7B7" opacity="0.8" />
+  <!-- Small accent cube -->
+  <path d="M18 8L24 5L30 8L24 11L18 8Z" fill="#22D3EE" opacity="0.7" />
+</svg>
