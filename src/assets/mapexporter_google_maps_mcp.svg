@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- MapExporter 品牌标「落点成行」：Atlas 渐变方块 + 白色 pin，pin 中心是三条记录（地图上的点 → 导出的数据）。规范见 docs/design/brand/README.md -->
+  <defs>
+    <linearGradient id="mx-logo-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a73e8"/>
+      <stop offset=".55" stop-color="#0aa5d6"/>
+      <stop offset="1" stop-color="#14b37d"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="8" fill="url(#mx-logo-grad)"/>
+  <path d="M9.18 17.5A8.4 8.4 0 1 1 22.82 17.5L16 27Z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M12.3 9.4h.01M15 9.4h5.2M12.3 12.6h.01M15 12.6h5.2M12.3 15.8h.01M15 15.8h3.4" fill="none" stroke="#1765cc" stroke-width="2" stroke-linecap="round"/>
+</svg>
