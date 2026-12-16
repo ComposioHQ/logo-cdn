@@ -1,0 +1,18 @@
+<svg height="128" width="128" aria-label="Signal over Noise" role="img" viewBox="-5 -12 192 192" xmlns="http://www.w3.org/2000/svg">
+<style>
+.ink { stop-color: #15172d; }
+.eye { fill: #ffffff; }
+@media (prefers-color-scheme: dark) {
+  .ink { stop-color: #ffffff; }
+  .eye { fill: #15172d; }
+}
+</style>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="body" x1="127.5" x2="12.79" y1="-0.52" y2="251.84">
+<stop class="ink" offset="0.1" />
+<stop offset="1" stop-color="#8aabf7" />
+</linearGradient>
+</defs>
+<path d="M169.144 16.6981C160.419 6.08647 147.536 0 133.797 0H60.5067C38.6986 0 19.8152 15.5307 15.6057 36.9293L0.868378 111.853C-1.78259 125.33 1.70149 139.144 10.4268 149.753C19.1515 160.361 32.034 166.446 45.7693 166.446H119.04C140.844 166.446 159.726 150.918 163.939 129.527L178.695 54.6061C181.351 41.1267 177.869 27.3097 169.144 16.6981Z" fill="url(#body)" />
+<circle class="eye" cx="134.364" cy="47.13" r="22.3" />
+</svg>
