@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 256.00 256.00" width="128" height="128">
+<ellipse fill="#000000" cx="0.00" cy="0.00" transform="translate(128.19,64.20) rotate(-179.7)" rx="38.47" ry="37.89"/>
+<path fill="#000000" d="
+  M 222.64 96.35
+  C 245.85 99.59 259.39 119.81 254.50 142.71
+  C 250.32 162.31 231.89 173.87 212.21 171.13
+  C 192.54 168.39 177.97 152.22 179.31 132.23
+  C 180.88 108.86 199.44 93.12 222.64 96.35
+  Z"
+/>
+<ellipse fill="#000000" cx="0.00" cy="0.00" transform="translate(38.83,133.74) rotate(-0.2)" rx="38.51" ry="37.88"/>
+<ellipse fill="#000000" cx="0.00" cy="0.00" transform="translate(128.20,195.94) rotate(-178.4)" rx="38.58" ry="37.94"/>
+</svg>
