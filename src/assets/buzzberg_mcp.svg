@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <radialGradient id="paint0_radial_1152_5879" cx="0" cy="0" r="1" gradientTransform="matrix(304.4 0 0 304.4 256 256)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFA338" offset="0"/>
+      <stop stop-color="#EEA339" offset=".5613"/>
+      <stop stop-color="#F1AD4D" offset=".7387"/>
+      <stop stop-color="#FDD086" offset="1"/>
+    </radialGradient>
+  </defs>
+  <path d="m430.3 0h-348.5c-45.18 0-81.73 36.54-81.73 81.73v348.5c0 45.18 36.54 81.73 81.73 81.73h348.5c45.18 0 81.73-36.54 81.73-81.73v-348.5c0-45.18-36.54-81.73-81.73-81.73z" fill="url(#paint0_radial_1152_5879)"/>
+  <path d="m256.5 130-79.17 49.6v69.63l79.17 49.6 79.04-49.6v-69.63l-79.04-49.6z" fill="#fff"/>
+  <path d="m303.4 328.4h-94.14c-6.976 0-12.1 5.312-12.1 12.67 0 6.912 5.76 12.42 12.1 12.42h94.14c6.784 0 12.22-5.696 12.22-12.42 0-7.168-5.248-12.67-12.22-12.67z" fill="#fff"/>
+  <path d="m288.6 378.2h-64.77c-6.912 0-12.03 5.248-12.03 12.93 0 6.784 5.632 11.9 12.03 11.9h64.77c6.912 0 12.42-5.504 12.42-11.9 0-7.488-5.12-12.93-12.42-12.93z" fill="#fff"/>
+  <path d="m273.9 428.1h-35.26c-6.784 0-11.9 5.248-11.9 12.8 0 6.72 5.632 12.03 11.9 12.03h35.26c6.784 0 12.42-5.504 12.42-12.03 0-7.36-5.44-12.8-12.42-12.8z" fill="#FFFCF9"/>
+  <circle cx="127.5" cy="79.73" r="13.87" fill="#fff"/>
+  <path d="m133.3 73.41c6.784-4.992 14.91-7.232 22.78-7.232 28.93 0.96 59.84 28.42 70.46 63.81" stroke="#fff" stroke-linecap="round" stroke-width="14.93"/>
+  <circle cx="384.9" cy="79.73" r="13.87" fill="#fff"/>
+  <path d="m380.3 73.41c-6.72-4.992-14.91-7.232-22.78-7.232-28.93 0.96-60.93 28.42-71.17 63.81" stroke="#fff" stroke-linecap="round" stroke-width="14.93"/>
+</svg>
