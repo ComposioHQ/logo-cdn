@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <radialGradient id="paint0_radial_15412_45826" cx="0" cy="0" r="1" gradientTransform="matrix(317.8 409.9 -409.9 317.8 128.2 12.09)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#384266" offset="0"/>
+      <stop stop-color="#1C2543" offset=".5208"/>
+      <stop stop-color="#0D1325" offset="1"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear_15412_45826" x1="11.7" x2="50.76" y1="5.629" y2="59.15" gradientTransform="scale(8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".16" offset="0"/>
+      <stop stop-color="#fff" stop-opacity=".08" offset=".4844"/>
+      <stop stop-color="#fff" stop-opacity=".12" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_15412_45826" x1="34.47" x2="45.94" y1="22.39" y2="41.5" gradientTransform="scale(8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#77C9FD" offset="0"/>
+      <stop stop-color="#2974F4" offset="1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="256" fill="url(#paint0_radial_15412_45826)"/>
+  <circle cx="256" cy="256" r="249.7" stroke="url(#paint1_linear_15412_45826)" stroke-opacity=".75" stroke-width="10.24"/>
+  <path d="m187.8 162.5c-51.12 0-93.2 41.44-93.2 93.28 0 53.76 44.56 94.08 93.68 94.08 26 0 52.96-12 68.32-30l-15.84-23.12c-12.4 16.08-33.2 25.84-52.72 25.84-35.84 0-66.24-29.44-66.24-66.64 0-37.52 30.56-66.16 66-66.16 21.6 0 41.44 10.72 52.4 25.92l16.4-23.2c-16.96-18.56-42.96-30-68.8-30z" fill="#fff"/>
+  <path d="m272.1 214.7c-9.2 11.12-14.4 25.76-14.4 41.04 0 15.6 5.2 31.28 14.4 41.2 6.16-12.08 9.52-26.4 9.52-41.2 0-15.04-3.28-29.12-9.52-41.04z" fill="#fff"/>
+  <path d="m323.8 162.5c-49.84 0-92.96 40.64-92.96 93.28 0 55.44 46.24 94.08 93.36 94.08 50.32 0 93.36-41.2 93.36-94.08 0-52.8-43.76-93.28-93.76-93.28zm0.24 160.1c-35.52 0-66.16-28.96-66.16-66.8 0-36.88 30.32-66 65.92-66 35.52 0 67.04 28.24 67.04 66 0 37.84-31.76 66.8-66.8 66.8z" fill="url(#paint2_linear_15412_45826)"/>
+</svg>
