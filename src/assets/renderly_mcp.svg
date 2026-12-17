@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 256.00 256.00" width="128" height="128">
+<rect fill="#000000" x="71.39" y="25.63" width="24.62" height="25.74" rx="0.49"/>
+<rect fill="#000000" x="-12.12" y="-12.70" transform="translate(113.64,68.88) rotate(-0.2)" width="24.24" height="25.40" rx="0.59"/>
+<rect fill="#000000" x="71.26" y="56.55" width="24.92" height="24.92" rx="0.69"/>
+<rect fill="#000000" x="131.31" y="86.42" width="24.40" height="24.40" rx="0.50"/>
+<rect fill="#000000" x="-12.43" y="-11.94" transform="translate(83.74,98.81) rotate(0.1)" width="24.86" height="23.88" rx="0.58"/>
+<rect fill="#000000" x="-12.01" y="-12.01" transform="translate(113.68,98.88) rotate(0.1)" width="24.02" height="24.02" rx="0.58"/>
+<rect fill="#000000" x="-12.41" y="-12.02" transform="translate(83.68,128.53) rotate(-0.1)" width="24.82" height="24.04" rx="0.64"/>
+<rect fill="#000000" x="-12.04" y="-12.04" transform="translate(113.57,128.49) rotate(0.2)" width="24.08" height="24.08" rx="0.61"/>
+<rect fill="#000000" x="-12.04" y="-12.04" transform="translate(143.36,128.48) rotate(0.1)" width="24.08" height="24.08" rx="0.55"/>
+<rect fill="#000000" x="160.90" y="116.44" width="24.80" height="24.16" rx="0.43"/>
+<rect fill="#000000" x="-12.39" y="-12.00" transform="translate(83.71,158.13) rotate(-0.1)" width="24.78" height="24.00" rx="0.66"/>
+<rect fill="#000000" x="-12.03" y="-12.03" transform="translate(113.62,158.19) rotate(0.1)" width="24.06" height="24.06" rx="0.58"/>
+<rect fill="#000000" x="-12.23" y="-12.23" transform="translate(143.53,158.49) rotate(-0.2)" width="24.46" height="24.46" rx="0.58"/>
+<rect fill="#000000" x="-12.09" y="-12.83" transform="translate(113.70,188.20) rotate(0.2)" width="24.18" height="25.66" rx="0.72"/>
+<rect fill="#000000" x="-12.50" y="-12.50" transform="translate(83.72,188.02) rotate(0.1)" width="25.00" height="25.00" rx="0.64"/>
+<rect fill="#000000" x="-12.30" y="-12.83" transform="translate(83.67,218.56) rotate(0.1)" width="24.60" height="25.66" rx="0.63"/>
+</svg>
