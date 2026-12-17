@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="128" height="128">
+  <rect width="100" height="100" rx="20" fill="#2563eb"/>
+  <!-- Cat head: ears softened (tips raised from y=10 to y=14) -->
+  <path d="M 23 14
+    Q 11 28, 16 46
+    Q 11 56, 14 66
+    Q 20 86, 50 86
+    Q 80 86, 86 66
+    Q 89 56, 84 46
+    Q 89 28, 77 14
+    Q 70 27, 60 32
+    Q 55 32, 50 32
+    Q 45 32, 40 32
+    Q 30 27, 23 14 Z"
+    fill="white"/>
+  <!-- Eyes -->
+  <circle cx="38" cy="56" r="4.5" fill="#2563eb"/>
+  <circle cx="62" cy="56" r="4.5" fill="#2563eb"/>
+  <!-- Nose: small inverted triangle -->
+  <polygon points="50,63 47,68 53,68" fill="#2563eb"/>
+</svg>
