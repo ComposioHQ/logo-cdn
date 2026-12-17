@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 180.00 180.00" width="128" height="128">
+<path stroke="#8fa2d7" stroke-width="2.00" fill="none" stroke-linecap="butt" vector-effect="non-scaling-stroke" d="
+  M 136.63 89.98
+  A 46.63 46.63 0.0 0 0 90.00 43.35
+  A 46.63 46.63 0.0 0 0 43.37 89.98
+  A 46.63 46.63 0.0 0 0 90.00 136.61
+  A 46.63 46.63 0.0 0 0 136.63 89.98"
+/>
+<path fill="#ffffff" d="
+  M 47.57 10.15
+  L 131.45 10.15
+  A 35.92 35.92 0.0 0 1 167.37 46.07
+  L 167.37 130.08
+  A 35.92 35.92 0.0 0 1 131.45 166.00
+  L 47.57 166.00
+  A 35.92 35.92 0.0 0 1 11.65 130.08
+  L 11.65 46.07
+  A 35.92 35.92 0.0 0 1 47.57 10.15
+  Z
+  M 136.63 89.98
+  A 46.63 46.63 0.0 0 0 90.00 43.35
+  A 46.63 46.63 0.0 0 0 43.37 89.98
+  A 46.63 46.63 0.0 0 0 90.00 136.61
+  A 46.63 46.63 0.0 0 0 136.63 89.98
+  Z"
+/>
+<circle fill="#1e45ae" cx="90.00" cy="89.98" r="46.63"/>
+</svg>
