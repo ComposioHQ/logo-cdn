@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_1205_5033" x1="26.63" x2="22.22" y1="24.72" y2="32.51" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9321" offset="0"/>
+      <stop stop-color="#FCB01A" offset=".4792"/>
+      <stop stop-color="#FDF8B7" offset="1"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial_1205_5033" cx="0" cy="0" r="1" gradientTransform="matrix(-164.1 129.3 -124.2 -157.5 353.3 404.2)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFC813" offset="0"/>
+      <stop stop-color="#FC8D00" offset=".2135"/>
+      <stop stop-color="#FC4817" offset=".5833"/>
+      <stop stop-color="#E42705" offset=".7812"/>
+    </radialGradient>
+    <linearGradient id="paint2_linear_1205_5033" x1="24.73" x2="13.81" y1=".167" y2="16.29" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBB703" offset="0"/>
+      <stop stop-color="#FDD648" offset=".2344"/>
+      <stop stop-color="#FDE386" offset=".4375"/>
+      <stop stop-color="#FDA638" offset=".7292"/>
+      <stop stop-color="#FC7417" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_1205_5033" x1="25.57" x2="32.33" y1="6.629" y2="19.24" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDD531" offset="0"/>
+      <stop stop-color="#FDC626" offset=".3281"/>
+      <stop stop-color="#FD8F01" offset=".5833"/>
+      <stop stop-color="#FD7015" offset=".7812"/>
+      <stop stop-color="#FD8667" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear_1205_5033" x1="12.83" x2="7.551" y1="20.2" y2="30.73" gradientTransform="scale(12.8)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCD552" offset="0"/>
+      <stop stop-color="#FCA328" offset=".349"/>
+      <stop stop-color="#FC6A17" offset=".6458"/>
+      <stop stop-color="#FC4D0D" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m400.4 390c0-40.19-53.12-65.79-91.26-84.74l-67.58 15.74c37.5 31.1 97.02 71.55 86.14 100.2-1.92 4.48-5.248 7.552-9.6 9.088 27.14 10.88 82.3-4.736 82.3-40.32z" fill="url(#paint0_linear_1205_5033)"/>
+  <path d="m400.4 390c0-10.37-4.608-22.53-10.75-30.59 1.664 4.992 2.304 12.42 2.304 18.69 0 30.21-41.47 50.43-87.42 50.43-84.35-2.944-154.5-57.47-156.5-78.34-21.5 1.664-42.88 25.98-42.88 52.61 0 48.38 81.92 88.45 156.5 88.45 95.49 0 138.8-54.53 138.8-101.2z" fill="url(#paint1_radial_1205_5033)"/>
+  <path d="m288.8 2.176c-4.992 0-5.376 5.76-3.84 12.42 2.304 9.344 3.584 17.41 3.584 27.26 0 43.26-27.39 70.91-52.35 93.06-28.29 24.7-52.74 53.38-52.74 93.95 0 10.75 1.536 20.1 4.224 27.14 41.09-7.808 102.8-22.27 137.1-46.34 27.52-19.71 41.47-53.38 41.47-92.42 0-51.2-56.06-115.1-77.44-115.1z" fill="url(#paint2_linear_1205_5033)"/>
+  <path d="m351.7 70.53c4.608 13.18 7.04 27.65 7.04 44.03 0 56.32-39.81 91.01-87.17 109.4-31.23 12.29-62.59 22.27-83.97 30.08 6.272 30.46 32.9 59.26 56.7 67.33 20.61-1.536 48.13-8.192 65.28-15.36 48-20.1 79.49-65.66 79.49-119.3 0-41.73-16.64-87.55-37.38-116.2z" fill="url(#paint3_linear_1205_5033)"/>
+  <path d="m187.6 254.1c-53.38 23.81-97.79 62.21-97.79 110 0 33.92 16.13 61.57 35.07 79.49-8.448-11.52-13.7-25.34-13.7-40.06 0-52.22 79.23-77.82 133.1-82.18-22.78-15.62-45.82-42.62-56.7-67.2z" fill="url(#paint4_linear_1205_5033)"/>
+  <path d="m187.6 254.1c-53.38 23.81-97.79 62.21-97.79 110 0 10.5 1.792 21.12 4.224 29.57-0.512-4.096-0.768-8.704-0.768-13.57 0-55.42 52.35-96.38 97.54-118-1.024-2.56-2.176-5.248-3.2-7.936z" fill="#FDF891" opacity=".3"/>
+  <path d="m241.5 318.7c-36.61 2.688-78.08 17.15-97.41 32.13l3.84-0.64c21.76-15.87 62.98-25.86 96.38-28.8l-2.816-2.688z" fill="#FDF891" opacity=".3"/>
+  <path d="m309.1 305.3c-21.25 8.32-49.02 13.82-66.18 15.74l3.072 1.024c19.71-1.792 47.74-8.32 65.15-15.23l-2.048-1.536z" fill="#FDA951" opacity=".3"/>
+  <path d="m351.7 70.53c8.704 19.2 7.936 34.56 7.04 49.02 2.048-18.05-0.64-35.71-5.376-47.62l-1.664-1.408z" fill="#FDD560" opacity=".3"/>
+</svg>
