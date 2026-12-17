@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_10052_49023" x1="25.81" x2="45.95" y1="40.45" y2="17.89" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5467F6" offset="0" />
+      <stop stop-color="#69A5FA" offset=".4271" />
+      <stop stop-color="#3E7AF9" offset=".7396" />
+      <stop stop-color="#548FF7" offset=".8594" />
+      <stop stop-color="#C7E7FF" offset="1" />
+    </linearGradient>
+    <linearGradient id="paint1_linear_10052_49023" x1="44.32" x2="68.35" y1="29.08" y2="51.71" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B62EF" offset="0" />
+      <stop stop-color="#7092FA" offset=".3229" />
+      <stop stop-color="#A9B1FC" offset=".6458" />
+      <stop stop-color="#D6CAFD" offset=".875" />
+      <stop stop-color="#E2D6FF" offset="1" />
+    </linearGradient>
+    <linearGradient id="paint2_linear_10052_49023" x1="18.6" x2="42.94" y1="62.94" y2="41.64" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E22DB" offset="0" />
+      <stop stop-color="#5A62F7" offset=".4427" />
+      <stop stop-color="#7597FC" offset=".7135" />
+      <stop stop-color="#80A1FC" offset=".8854" />
+      <stop stop-color="#4066EE" offset="1" />
+    </linearGradient>
+  </defs>
+  <path d="m334.3 157.1-13.25-24.64c-11.01-20.35-30.08-33.22-51.52-33.22-24.9 0-48.9 16.26-63.36 43.78l-85.44 169.2c28.8-21.12 61.25-34.18 89.98-39.17 6.016-1.024 10.82-4.928 13.06-10.24l41.09-92.67c7.104-14.91 21.76-24.77 37.38-24.77 11.01 0 22.59 4.8 32.06 11.78z" fill="url(#paint0_linear_10052_49023)" />
+  <path d="m421.4 359-75.33-171.8c-8.576-18.24-24.9-29.63-42.94-29.63-23.36 0-36.99 21.06-28.35 41.86l82.37 184.2c7.936 17.54 22.4 28.48 36.1 28.48 18.62 0 32.51-14.85 32.51-34.18 0-6.144-1.664-12.8-4.352-18.94z" fill="url(#paint1_linear_10052_49023)" />
+  <path d="m311.7 310.3c-25.79-17.09-54.59-25.66-83.52-25.66-41.28 0-84.8 19.58-121 53.44-13.89 12.99-21.18 26.62-21.18 38.98 0 20.74 17.47 36.29 36.93 36.29 12.03 0 24.58-6.72 35.14-18.37 28.29-31.62 60.99-47.42 92.74-47.42 34.69 0.64 70.85 14.91 96.7 40.83l-35.84-78.08z" fill="url(#paint2_linear_10052_49023)" />
+</svg>
