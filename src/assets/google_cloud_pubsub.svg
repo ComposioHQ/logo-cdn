@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <linearGradient id="paint0_linear_807_4195" x1="11.59" x2="36.81" y1="10.47" y2="36.21" gradientTransform="scale(10.67)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF4081" offset="0"/>
+      <stop stop-color="#FF2432" offset=".1354"/>
+      <stop stop-color="#FF2D28" offset=".2865"/>
+      <stop stop-color="#FF6D07" offset=".4323"/>
+      <stop stop-color="#FFB500" offset=".5781"/>
+      <stop stop-color="#FAD400" offset=".7188"/>
+      <stop stop-color="#99D906" offset=".8542"/>
+      <stop stop-color="#02C551" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_807_4195" x1="14.27" x2="38.27" y1="35.75" y2="27.75" gradientTransform="scale(10.67)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0588FF" offset="0"/>
+      <stop stop-color="#0492F3" offset=".3906"/>
+      <stop stop-color="#02B295" offset=".6406"/>
+      <stop stop-color="#02BD56" offset=".8594"/>
+      <stop stop-color="#28C832" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m429.2 169.7c-2.667-2.56-4.587-6.08-6.187-9.387-31.57-64.53-95.89-106.8-168.4-106.8-89.07 0-163.5 64.64-177.6 140.7l106.9-16.21c17.39-21.12 43.2-33.71 71.57-33.71 39.57 0 74.67 24.43 88.11 62.08l8.64 27.31 17.81 8c22.08 9.067 35.09 29.01 35.09 51.73 0 31.68-26.35 56.32-58.03 56.32h-198.5c-24.21 0-41.6-19.73-41.6-43.73l-91.09-0.7467c0 78.61 64.43 135.4 136.6 135.4h192.4c82.88 0 150.8-65.49 150.8-146.6 0-50.88-24.43-96.32-66.56-124.4z" fill="url(#paint0_linear_807_4195)"/>
+  <path d="m148.4 173.1c-72.21 0-132.6 59.31-132.6 132.7v1.28c0 77.87 64.53 133.5 136.7 133.5h192.5c2.773 0 5.653-0.1067 8.427-0.32l-5.653-90.56h-198.8c-23.57 0-42.03-19.31-42.03-43.41 0-23.68 19.52-42.35 42.03-42.35 10.56 0 20.8 4.053 28.59 11.09l11.2 10.99 63.47-63.79c-24.96-30.08-64.32-49.17-103.9-49.17z" fill="url(#paint1_linear_807_4195)"/>
+  <path d="m370 241.6-17.81-7.893-7.573-24.21c-13.23-39.04-49.28-65.17-89.17-65.17-28.37 0-55.57 13.33-71.25 33.49 26.35 7.467 53.01 24.32 68.05 44.48l-63.47 63.79-10.67-10.45c-7.787-7.147-18.13-11.63-29.12-11.63-22.93 0-42.03 19.09-42.03 42.35 0 24.11 19.52 43.41 42.03 43.41h198.8c32 0 57.28-24.85 57.28-56.32 0-24.11-14.61-43.09-35.09-51.84z" fill="#fff"/>
+</svg>
