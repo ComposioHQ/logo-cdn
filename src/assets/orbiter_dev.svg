@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 512 512">
+<!-- SVG created with Arrow, by QuiverAI (https://quiver.ai) -->
+  <defs>
+    <radialGradient id="paint0_radial_11344_34937" cx="0" cy="0" r="1" gradientTransform="matrix(-235.7 259.2 -259.2 -235.7 278.3 230.1)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181B34" offset="0"/>
+      <stop stop-color="#100F20" offset=".5684"/>
+      <stop stop-color="#0A0815" offset="1"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear_11344_34937" x1="40" x2="40" y2="80" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#272226" offset="0"/>
+      <stop stop-color="#17141A" offset=".1111"/>
+      <stop stop-color="#17141A" offset=".8889"/>
+      <stop stop-color="#231D21" offset="1"/>
+    </linearGradient>
+    <radialGradient id="paint2_radial_11344_34937" cx="0" cy="0" r="1" gradientTransform="matrix(91.34 157 -157 91.34 185.4 212.1)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#81CAFE" offset="0"/>
+      <stop stop-color="#187CF4" offset=".3622"/>
+      <stop stop-color="#0D3C99" offset=".6796"/>
+      <stop stop-color="#081166" offset=".8889"/>
+    </radialGradient>
+    <linearGradient id="paint3_linear_11344_34937" x1="36.53" x2="40.83" y1="36.99" y2="51.14" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#162C4F" offset="0"/>
+      <stop stop-color="#0D2144" offset=".4485"/>
+      <stop stop-color="#0B1A3A" offset="1"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear_11344_34937" x1="57.83" x2="57.83" y1="26.16" y2="37.51" gradientTransform="scale(6.4)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE89B" offset="0"/>
+      <stop stop-color="#F2CE66" offset=".5521"/>
+      <stop stop-color="#E6B953" offset=".8281"/>
+    </linearGradient>
+  </defs>
+  <path d="m406 0h-299.9c-58.05 0-106 48-106 106v299.9c0 58.05 48 106 106 106h299.9c58.05 0 106-48 106-106v-299.9c0-58.05-48-106-106-106z" fill="url(#paint0_radial_11344_34937)"/>
+  <path d="m406 2.432h-299.9c-56.77 0-103.6 46.85-103.6 103.6v299.9c0 56.77 46.85 103.6 103.6 103.6h299.9c56.77 0 103.6-46.85 103.6-103.6v-299.9c0-56.77-46.85-103.6-103.6-103.6z" stroke="url(#paint1_linear_11344_34937)" stroke-width="4.876"/>
+  <circle cx="233.8" cy="284.8" r="114.9" fill="url(#paint2_radial_11344_34937)"/>
+  <circle cx="233.8" cy="284.8" r="78.47" fill="#131830"/>
+  <circle cx="233.2" cy="284.8" r="47.79" fill="url(#paint3_linear_11344_34937)"/>
+  <circle cx="233.5" cy="284.8" r="31.15" fill="#131934"/>
+  <circle cx="233.9" cy="285" r="14.26" fill="#8DE9F8"/>
+  <circle cx="234" cy="285.2" r="4.006" fill="#121833"/>
+  <path d="m352.1 167.4c-4.48 0-7.68 18.62-7.68 36.35s3.648 36.29 7.232 36.29c24.26 0 44.16-15.74 44.16-37.06 0-20.93-21.31-35.58-43.71-35.58z" fill="url(#paint4_linear_11344_34937)"/>
+  <path d="m354.3 184.6c-2.368 0-3.52 10.24-3.52 19.52 0 10.05 1.472 19.26 3.776 19.26 13.31 0 24.64-9.088 24.64-20.29 0-11.33-13.38-18.5-24.9-18.5z" fill="#131427"/>
+  <path d="m356.4 196.4c-0.704 0-0.896 4.544-0.896 7.616 0 3.776 0.192 7.04 0.896 7.04 5.312 0 8.896-3.008 8.896-7.36 0-4.416-4.672-7.296-8.896-7.296z" fill="#68645E"/>
+</svg>
