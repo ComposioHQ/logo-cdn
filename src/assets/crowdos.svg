@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!--
+    Favicon — simplified G mark.
+    The full logo (apps/web/public/logo-mark.svg) carries 3 nested arcs;
+    at 16-32px the inner arcs collapse into noise. This favicon shows
+    the outer arc + horizon only, at slightly larger dot sizes so the
+    cresting silhouette still reads in a browser tab.
+    Dark rounded square backdrop matches the app shell so the tab
+    chrome doesn't clash with macOS / iOS dock backgrounds.
+  -->
+  <rect width="128" height="128" rx="7" fill="#0C0A0E"/>
+  <g fill="#D4A853">
+    <circle cx="6"     cy="22"    r="0.9"/>
+    <circle cx="6.55"  cy="18.6"  r="1.15"/>
+    <circle cx="8.1"   cy="15.55" r="1.4"/>
+    <circle cx="10.55" cy="13.1"  r="1.65"/>
+    <circle cx="13.6"  cy="11.55" r="1.9"/>
+    <circle cx="17"    cy="11"    r="2.15"/>
+    <circle cx="20.4"  cy="11.55" r="1.9"/>
+    <circle cx="23.45" cy="13.1"  r="1.65"/>
+    <circle cx="25.9"  cy="15.55" r="1.4"/>
+    <circle cx="27.45" cy="18.6"  r="1.15"/>
+    <circle cx="28"    cy="22"    r="0.9"/>
+  </g>
+  <line x1="5" y1="22" x2="29" y2="22" stroke="#D4A853" stroke-opacity="0.35" stroke-width="0.9"/>
+</svg>
