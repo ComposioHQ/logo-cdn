@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 180.00 180.00" width="128" height="128">
+<g stroke-width="2.00" fill="none" stroke-linecap="butt">
+<path stroke="#9eb9dc" vector-effect="non-scaling-stroke" d="
+  M 176.76 66.54
+  L 3.60 66.52"
+/>
+<path stroke="#abdeae" vector-effect="non-scaling-stroke" d="
+  M 177.10 72.48
+  L 3.37 72.47"
+/>
+</g>
+<path fill="#3c72b9" d="
+  M 176.76 66.54
+  L 3.60 66.52
+  C 5.66 45.17 13.78 24.38 24.78 6.05
+  A 0.55 0.55 0.0 0 1 25.48 5.83
+  Q 57.81 20.52 89.73 4.85
+  A 1.06 1.03 44.3 0 1 90.64 4.85
+  Q 122.64 20.54 154.91 5.86
+  A 0.54 0.53 61.9 0 1 155.60 6.07
+  C 166.62 24.49 174.72 45.17 176.76 66.54
+  Z"
+/>
+<path fill="#ffffff" d="
+  M 176.76 66.54
+  L 177.10 72.48
+  L 3.37 72.47
+  L 3.60 66.52
+  L 176.76 66.54
+  Z"
+/>
+<path fill="#57bd5c" d="
+  M 177.10 72.48
+  Q 177.80 108.04 153.87 134.64
+  C 139.97 150.09 122.80 161.39 103.79 169.82
+  Q 95.65 173.43 90.74 174.80
+  A 2.20 2.09 -46.5 0 1 89.76 174.85
+  Q 88.13 174.54 81.77 171.99
+  C 57.32 162.17 34.50 146.95 19.30 125.47
+  Q 2.45 101.65 3.37 72.47
+  L 177.10 72.48
+  Z"
+/>
+</svg>
