@@ -1,0 +1,956 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 128.00 128.00" width="128" height="128">
+<g stroke-width="2.00" fill="none" stroke-linecap="butt">
+<path stroke="#c7e5f1" vector-effect="non-scaling-stroke" d="
+  M 21.05 0.00
+  C 18.42 11.49 10.54 18.14 0.00 22.68"
+/>
+<path stroke="#b6dae6" vector-effect="non-scaling-stroke" d="
+  M 32.38 0.00
+  Q 31.70 5.72 29.54 11.02"
+/>
+<path stroke="#bdd7e2" vector-effect="non-scaling-stroke" d="
+  M 29.54 11.02
+  L 16.28 28.28"
+/>
+<path stroke="#c4d0d8" vector-effect="non-scaling-stroke" d="
+  M 16.28 28.28
+  L 0.00 30.75"
+/>
+<path stroke="#9dd0dc" vector-effect="non-scaling-stroke" d="
+  M 43.63 0.00
+  L 40.88 21.49"
+/>
+<path stroke="#add4df" vector-effect="non-scaling-stroke" d="
+  M 40.88 21.49
+  L 29.54 11.02"
+/>
+<path stroke="#88c3ce" vector-effect="non-scaling-stroke" d="
+  M 56.39 0.00
+  L 53.44 26.12"
+/>
+<path stroke="#95bfc6" vector-effect="non-scaling-stroke" d="
+  M 53.44 26.12
+  L 48.71 28.95"
+/>
+<path stroke="#a1c2ca" vector-effect="non-scaling-stroke" d="
+  M 48.71 28.95
+  Q 44.94 29.17 41.29 28.20"
+/>
+<path stroke="#a4cdd8" vector-effect="non-scaling-stroke" d="
+  M 41.29 28.20
+  L 40.88 21.49"
+/>
+<path stroke="#63b6c2" vector-effect="non-scaling-stroke" d="
+  M 66.48 0.00
+  L 71.21 23.04"
+/>
+<path stroke="#80b4bb" vector-effect="non-scaling-stroke" d="
+  M 71.21 23.04
+  L 62.95 27.71"
+/>
+<path stroke="#89b9c0" vector-effect="non-scaling-stroke" d="
+  M 62.95 27.71
+  L 53.44 26.12"
+/>
+<path stroke="#32a9b7" vector-effect="non-scaling-stroke" d="
+  M 96.51 0.00
+  Q 99.49 8.25 105.14 15.06"
+/>
+<path stroke="#a5d7dd" vector-effect="non-scaling-stroke" d="
+  M 105.14 15.06
+  Q 103.31 19.71 97.54 21.31"
+/>
+<path stroke="#42a3ad" vector-effect="non-scaling-stroke" d="
+  M 97.54 21.31
+  L 93.69 20.59"
+/>
+<path stroke="#a5d7dd" vector-effect="non-scaling-stroke" d="
+  M 93.69 20.59
+  Q 93.54 19.32 93.05 18.34
+  A 0.19 0.19 0.0 0 0 92.69 18.38
+  Q 91.57 23.03 88.84 26.79"
+/>
+<path stroke="#58abb4" vector-effect="non-scaling-stroke" d="
+  M 88.84 26.79
+  Q 81.20 24.50 73.47 25.78"
+/>
+<path stroke="#67acb4" vector-effect="non-scaling-stroke" d="
+  M 73.47 25.78
+  L 71.21 23.04"
+/>
+<path stroke="#299da9" vector-effect="non-scaling-stroke" d="
+  M 128.00 26.84
+  Q 120.74 24.64 118.09 23.62
+  Q 115.99 22.81 114.14 21.28"
+/>
+<path stroke="#8cd1d9" vector-effect="non-scaling-stroke" d="
+  M 114.14 21.28
+  Q 107.82 19.55 106.00 13.62
+  A 0.21 0.20 46.0 0 0 105.61 13.61
+  L 105.14 15.06"
+/>
+<path stroke="#b1c6cd" vector-effect="non-scaling-stroke" d="
+  M 41.29 28.20
+  L 34.98 30.17"
+/>
+<path stroke="#bbcad2" vector-effect="non-scaling-stroke" d="
+  M 34.98 30.17
+  Q 25.55 29.96 16.28 28.28"
+/>
+<path stroke="#9ccbcf" vector-effect="non-scaling-stroke" d="
+  M 114.14 21.28
+  Q 108.71 22.66 106.85 27.30
+  Q 106.52 28.13 106.11 28.96
+  A 0.26 0.26 0.0 0 1 105.65 28.97
+  Q 105.28 28.23 104.98 27.45
+  Q 103.20 22.70 97.54 21.31"
+/>
+<path stroke="#9ccbcf" vector-effect="non-scaling-stroke" d="
+  M 93.69 20.59
+  Q 97.35 31.42 109.46 34.40"
+/>
+<path stroke="#a7c6c7" vector-effect="non-scaling-stroke" d="
+  M 109.46 34.40
+  L 103.84 36.23"
+/>
+<path stroke="#b1c4c2" vector-effect="non-scaling-stroke" d="
+  M 103.84 36.23
+  Q 99.23 38.48 96.27 42.74"
+/>
+<path stroke="#bdc1bc" vector-effect="non-scaling-stroke" d="
+  M 96.27 42.74
+  Q 94.00 46.12 92.90 50.98"
+/>
+<path stroke="#c6c6c2" vector-effect="non-scaling-stroke" d="
+  M 92.90 50.98
+  L 90.30 44.01"
+/>
+<path stroke="#bfcccc" vector-effect="non-scaling-stroke" d="
+  M 90.30 44.01
+  C 86.99 38.46 82.55 35.99 76.47 34.42"
+/>
+<path stroke="#c2d5d6" vector-effect="non-scaling-stroke" d="
+  M 76.47 34.42
+  Q 77.14 33.78 78.87 33.55"
+/>
+<path stroke="#b3d3d6" vector-effect="non-scaling-stroke" d="
+  M 78.87 33.55
+  Q 84.82 31.79 88.84 26.79"
+/>
+<path stroke="#b3d3d6" vector-effect="non-scaling-stroke" d="
+  M 92.87 41.43
+  A 0.12 0.12 0.0 0 0 92.99 41.34
+  Q 94.42 36.33 99.34 34.60
+  A 0.34 0.34 0.0 0 0 99.34 33.95
+  Q 94.39 32.27 93.08 27.29
+  A 0.20 0.20 0.0 0 0 92.88 27.15
+  A 0.20 0.20 0.0 0 0 92.69 27.29
+  Q 91.37 32.27 86.41 33.94
+  A 0.34 0.34 0.0 0 0 86.41 34.59
+  Q 91.33 36.33 92.75 41.34
+  A 0.12 0.12 0.0 0 0 92.87 41.43"
+/>
+<path stroke="#449296" vector-effect="non-scaling-stroke" d="
+  M 128.00 38.31
+  L 109.46 34.40"
+/>
+<path stroke="#75a9ad" vector-effect="non-scaling-stroke" d="
+  M 78.87 33.55
+  Q 75.32 30.06 73.47 25.78"
+/>
+<path stroke="#81a2a3" vector-effect="non-scaling-stroke" d="
+  M 76.47 34.42
+  Q 73.95 36.31 72.71 39.11"
+/>
+<path stroke="#c2d5d6" vector-effect="non-scaling-stroke" d="
+  M 72.71 39.11
+  Q 67.83 38.24 65.19 41.20"
+/>
+<path stroke="#99aaaa" vector-effect="non-scaling-stroke" d="
+  M 65.19 41.20
+  Q 60.64 39.93 56.98 37.02"
+/>
+<path stroke="#8dafb3" vector-effect="non-scaling-stroke" d="
+  M 56.98 37.02
+  Q 60.85 32.90 62.95 27.71"
+/>
+<path stroke="#a2afb0" vector-effect="non-scaling-stroke" d="
+  M 56.98 37.02
+  L 48.96 36.29"
+/>
+<path stroke="#a2b8bc" vector-effect="non-scaling-stroke" d="
+  M 48.96 36.29
+  L 48.71 28.95"
+/>
+<path stroke="#adb2b3" vector-effect="non-scaling-stroke" d="
+  M 48.96 36.29
+  L 35.84 42.51"
+/>
+<path stroke="#d6dddf" vector-effect="non-scaling-stroke" d="
+  M 35.84 42.51
+  Q 34.23 39.04 30.24 38.94"
+/>
+<path stroke="#b8bfc4" vector-effect="non-scaling-stroke" d="
+  M 30.24 38.94
+  Q 33.64 35.03 34.98 30.17"
+/>
+<path stroke="#e1e1e4" vector-effect="non-scaling-stroke" d="
+  M 30.24 38.94
+  Q 24.83 38.47 23.09 42.79"
+/>
+<path stroke="#c8bcbd" vector-effect="non-scaling-stroke" d="
+  M 23.09 42.79
+  L 0.00 45.26"
+/>
+<path stroke="#85938e" vector-effect="non-scaling-stroke" d="
+  M 90.30 44.01
+  Q 83.66 44.81 77.23 47.00"
+/>
+<path stroke="#bfcccc" vector-effect="non-scaling-stroke" d="
+  M 77.23 47.00
+  Q 78.20 40.22 72.71 39.11"
+/>
+<path stroke="#598b8a" vector-effect="non-scaling-stroke" d="
+  M 128.00 41.37
+  Q 115.72 39.86 103.84 36.23"
+/>
+<path stroke="#d6d4d3" vector-effect="non-scaling-stroke" d="
+  M 65.19 41.20
+  Q 64.18 42.97 64.22 44.80"
+/>
+<path stroke="#aea19c" vector-effect="non-scaling-stroke" d="
+  M 64.22 44.80
+  Q 54.22 47.70 45.00 52.37"
+/>
+<path stroke="#b69e97" vector-effect="non-scaling-stroke" d="
+  M 45.00 52.37
+  L 36.01 54.06"
+/>
+<path stroke="#d6d4d3" vector-effect="non-scaling-stroke" d="
+  M 36.01 54.06
+  L 35.84 42.51"
+/>
+<path stroke="#6f857f" vector-effect="non-scaling-stroke" d="
+  M 128.00 49.04
+  Q 111.69 48.08 96.27 42.74"
+/>
+<path stroke="#dfc9c3" vector-effect="non-scaling-stroke" d="
+  M 36.01 54.06
+  L 36.05 63.53"
+/>
+<path stroke="#e3c2b9" vector-effect="non-scaling-stroke" d="
+  M 36.05 63.53
+  L 36.15 76.24"
+/>
+<path stroke="#e9bbae" vector-effect="non-scaling-stroke" d="
+  M 36.15 76.24
+  Q 36.28 80.93 37.90 85.22"
+/>
+<path stroke="#f0b5a7" vector-effect="non-scaling-stroke" d="
+  M 37.90 85.22
+  C 41.17 92.71 50.13 93.35 56.86 90.98
+  A 3.79 3.65 17.4 0 0 57.72 90.55
+  Q 63.25 86.76 63.69 79.53"
+/>
+<path stroke="#e9bbae" vector-effect="non-scaling-stroke" d="
+  M 63.69 79.53
+  L 64.18 72.04"
+/>
+<path stroke="#e3c2b9" vector-effect="non-scaling-stroke" d="
+  M 64.18 72.04
+  L 64.19 62.03"
+/>
+<path stroke="#dfc9c3" vector-effect="non-scaling-stroke" d="
+  M 64.19 62.03
+  L 64.20 56.71"
+/>
+<path stroke="#d7ccc8" vector-effect="non-scaling-stroke" d="
+  M 64.20 56.71
+  L 64.22 44.80"
+/>
+<path stroke="#c6c6c2" vector-effect="non-scaling-stroke" d="
+  M 77.23 47.00
+  L 77.30 54.21"
+/>
+<path stroke="#d1c1b9" vector-effect="non-scaling-stroke" d="
+  M 77.30 54.21
+  L 77.27 64.03"
+/>
+<path stroke="#d8b5a9" vector-effect="non-scaling-stroke" d="
+  M 77.27 64.03
+  L 77.26 73.79"
+/>
+<path stroke="#e3b0a0" vector-effect="non-scaling-stroke" d="
+  M 77.26 73.79
+  Q 77.51 82.69 74.21 90.93"
+/>
+<path stroke="#f6a690" vector-effect="non-scaling-stroke" d="
+  M 74.21 90.93
+  C 68.43 102.66 58.15 104.91 45.79 104.19"
+/>
+<path stroke="#f2ad9b" vector-effect="non-scaling-stroke" d="
+  M 45.79 104.19
+  Q 34.59 103.15 28.31 94.95"
+/>
+<path stroke="#f0b5a7" vector-effect="non-scaling-stroke" d="
+  M 28.31 94.95
+  Q 25.21 90.21 24.03 84.78"
+/>
+<path stroke="#e9bbae" vector-effect="non-scaling-stroke" d="
+  M 24.03 84.78
+  L 22.94 74.03"
+/>
+<path stroke="#ebc5bc" vector-effect="non-scaling-stroke" d="
+  M 22.94 74.03
+  L 22.96 66.78"
+/>
+<path stroke="#eacbc5" vector-effect="non-scaling-stroke" d="
+  M 22.96 66.78
+  L 22.98 59.78"
+/>
+<path stroke="#e8d2ce" vector-effect="non-scaling-stroke" d="
+  M 22.98 59.78
+  L 23.00 52.28"
+/>
+<path stroke="#e6dad9" vector-effect="non-scaling-stroke" d="
+  M 23.00 52.28
+  L 23.09 42.79"
+/>
+<path stroke="#cfaca7" vector-effect="non-scaling-stroke" d="
+  M 23.00 52.28
+  L 0.00 55.76"
+/>
+<path stroke="#84877f" vector-effect="non-scaling-stroke" d="
+  M 92.90 50.98
+  Q 93.03 51.80 92.71 53.27"
+/>
+<path stroke="#8c8479" vector-effect="non-scaling-stroke" d="
+  M 92.71 53.27
+  L 87.78 53.97"
+/>
+<path stroke="#97877c" vector-effect="non-scaling-stroke" d="
+  M 87.78 53.97
+  L 77.30 54.21"
+/>
+<path stroke="#837f73" vector-effect="non-scaling-stroke" d="
+  M 128.00 54.41
+  Q 110.39 52.84 92.71 53.27"
+/>
+<path stroke="#b7968c" vector-effect="non-scaling-stroke" d="
+  M 64.20 56.71
+  C 57.35 57.10 50.56 56.35 45.00 52.37"
+/>
+<path stroke="#c38c7d" vector-effect="non-scaling-stroke" d="
+  M 64.19 62.03
+  L 36.05 63.53"
+/>
+<path stroke="#d39e94" vector-effect="non-scaling-stroke" d="
+  M 22.98 59.78
+  L 0.00 62.00"
+/>
+<path stroke="#937767" vector-effect="non-scaling-stroke" d="
+  M 128.00 57.89
+  Q 113.18 56.87 98.51 58.52"
+/>
+<path stroke="#c5bdb6" vector-effect="non-scaling-stroke" d="
+  M 98.51 58.52
+  Q 95.94 55.44 90.71 56.41"
+/>
+<path stroke="#977f70" vector-effect="non-scaling-stroke" d="
+  M 90.71 56.41
+  L 87.78 53.97"
+/>
+<path stroke="#d1c1b9" vector-effect="non-scaling-stroke" d="
+  M 90.71 56.41
+  Q 85.71 57.53 86.26 64.06"
+/>
+<path stroke="#a97663" vector-effect="non-scaling-stroke" d="
+  M 86.26 64.06
+  L 77.27 64.03"
+/>
+<path stroke="#cdb9b0" vector-effect="non-scaling-stroke" d="
+  M 98.51 58.52
+  Q 99.80 60.91 99.53 64.05"
+/>
+<path stroke="#d8b5a9" vector-effect="non-scaling-stroke" d="
+  M 99.53 64.05
+  L 99.53 71.55"
+/>
+<path stroke="#e3b0a0" vector-effect="non-scaling-stroke" d="
+  M 99.53 71.55
+  L 99.53 81.06"
+/>
+<path stroke="#f2ad9b" vector-effect="non-scaling-stroke" d="
+  M 99.53 81.06
+  L 99.53 89.80"
+/>
+<path stroke="#f6a690" vector-effect="non-scaling-stroke" d="
+  M 99.53 89.80
+  Q 99.52 94.02 99.42 98.25
+  Q 99.27 104.46 93.00 104.53
+  Q 86.52 104.60 86.36 98.25
+  Q 86.25 93.52 86.24 88.79"
+/>
+<path stroke="#e3b0a0" vector-effect="non-scaling-stroke" d="
+  M 86.24 88.79
+  L 86.24 73.29"
+/>
+<path stroke="#d8b5a9" vector-effect="non-scaling-stroke" d="
+  M 86.24 73.29
+  L 86.26 64.06"
+/>
+<path stroke="#a56f59" vector-effect="non-scaling-stroke" d="
+  M 128.00 63.88
+  L 99.53 64.05"
+/>
+<path stroke="#d69182" vector-effect="non-scaling-stroke" d="
+  M 22.96 66.78
+  L 0.00 68.74"
+/>
+<path stroke="#cd7d68" vector-effect="non-scaling-stroke" d="
+  M 64.18 72.04
+  L 36.15 76.24"
+/>
+<path stroke="#bc654a" vector-effect="non-scaling-stroke" d="
+  M 86.24 73.29
+  L 77.26 73.79"
+/>
+<path stroke="#bc654a" vector-effect="non-scaling-stroke" d="
+  M 128.00 70.63
+  L 99.53 71.55"
+/>
+<path stroke="#d5806b" vector-effect="non-scaling-stroke" d="
+  M 22.94 74.03
+  L 0.00 76.75"
+/>
+<path stroke="#da5731" vector-effect="non-scaling-stroke" d="
+  M 128.00 74.24
+  L 127.78 78.47"
+/>
+<path stroke="#d65e3c" vector-effect="non-scaling-stroke" d="
+  M 127.78 78.47
+  L 99.53 81.06"
+/>
+<path stroke="#d97156" vector-effect="non-scaling-stroke" d="
+  M 63.69 79.53
+  L 37.90 85.22"
+/>
+<path stroke="#da5731" vector-effect="non-scaling-stroke" d="
+  M 86.24 88.79
+  L 74.21 90.93"
+/>
+<path stroke="#d97156" vector-effect="non-scaling-stroke" d="
+  M 24.03 84.78
+  L 0.00 85.75"
+/>
+<path stroke="#f54515" vector-effect="non-scaling-stroke" d="
+  M 128.00 99.34
+  C 110.17 103.34 95.38 111.65 86.44 128.00"
+/>
+<path stroke="#e8542c" vector-effect="non-scaling-stroke" d="
+  M 0.00 107.86
+  Q 23.15 109.32 45.79 104.19"
+/>
+<path stroke="#e8542c" vector-effect="non-scaling-stroke" d="
+  M 99.53 89.80
+  L 127.23 85.44
+  A 0.59 0.59 0.0 0 0 127.73 84.86
+  L 127.78 78.47"
+/>
+<path stroke="#e26343" vector-effect="non-scaling-stroke" d="
+  M 28.31 94.95
+  L 0.00 95.49"
+/>
+</g>
+<path fill="#c7ecf9" d="
+  M 21.05 0.00
+  C 18.42 11.49 10.54 18.14 0.00 22.68
+  L 0.00 0.00
+  L 21.05 0.00
+  Z"
+/>
+<path fill="#c6dde8" d="
+  M 32.38 0.00
+  Q 31.70 5.72 29.54 11.02
+  L 16.28 28.28
+  L 0.00 30.75
+  L 0.00 22.68
+  C 10.54 18.14 18.42 11.49 21.05 0.00
+  L 32.38 0.00
+  Z"
+/>
+<path fill="#a5d6e3" d="
+  M 43.63 0.00
+  L 40.88 21.49
+  L 29.54 11.02
+  Q 31.70 5.72 32.38 0.00
+  L 43.63 0.00
+  Z"
+/>
+<path fill="#94c9d4" d="
+  M 56.39 0.00
+  L 53.44 26.12
+  L 48.71 28.95
+  Q 44.94 29.17 41.29 28.20
+  L 40.88 21.49
+  L 43.63 0.00
+  L 56.39 0.00
+  Z"
+/>
+<path fill="#7cbdc8" d="
+  M 66.48 0.00
+  L 71.21 23.04
+  L 62.95 27.71
+  L 53.44 26.12
+  L 56.39 0.00
+  L 66.48 0.00
+  Z"
+/>
+<path fill="#4aaebb" d="
+  M 96.51 0.00
+  Q 99.49 8.25 105.14 15.06
+  Q 103.31 19.71 97.54 21.31
+  L 93.69 20.59
+  Q 93.54 19.32 93.05 18.34
+  A 0.19 0.19 0.0 0 0 92.69 18.38
+  Q 91.57 23.03 88.84 26.79
+  Q 81.20 24.50 73.47 25.78
+  L 71.21 23.04
+  L 66.48 0.00
+  L 96.51 0.00
+  Z"
+/>
+<path fill="#19a3b3" d="
+  M 128.00 0.00
+  L 128.00 26.84
+  Q 120.74 24.64 118.09 23.62
+  Q 115.99 22.81 114.14 21.28
+  Q 107.82 19.55 106.00 13.62
+  A 0.21 0.20 46.0 0 0 105.61 13.61
+  L 105.14 15.06
+  Q 99.49 8.25 96.51 0.00
+  L 128.00 0.00
+  Z"
+/>
+<path fill="#b4d1db" d="
+  M 29.54 11.02
+  L 40.88 21.49
+  L 41.29 28.20
+  L 34.98 30.17
+  Q 25.55 29.96 16.28 28.28
+  L 29.54 11.02
+  Z"
+/>
+<path fill="#ffffff" d="
+  M 114.14 21.28
+  Q 108.71 22.66 106.85 27.30
+  Q 106.52 28.13 106.11 28.96
+  A 0.26 0.26 0.0 0 1 105.65 28.97
+  Q 105.28 28.23 104.98 27.45
+  Q 103.20 22.70 97.54 21.31
+  Q 103.31 19.71 105.14 15.06
+  L 105.61 13.61
+  A 0.21 0.20 46.0 0 1 106.00 13.62
+  Q 107.82 19.55 114.14 21.28
+  Z"
+/>
+<path fill="#ffffff" d="
+  M 93.69 20.59
+  Q 97.35 31.42 109.46 34.40
+  L 103.84 36.23
+  Q 99.23 38.48 96.27 42.74
+  Q 94.00 46.12 92.90 50.98
+  L 90.30 44.01
+  C 86.99 38.46 82.55 35.99 76.47 34.42
+  Q 77.14 33.78 78.87 33.55
+  Q 84.82 31.79 88.84 26.79
+  Q 91.57 23.03 92.69 18.38
+  A 0.19 0.19 0.0 0 1 93.05 18.34
+  Q 93.54 19.32 93.69 20.59
+  Z
+  M 92.87 41.43
+  A 0.12 0.12 0.0 0 0 92.99 41.34
+  Q 94.42 36.33 99.34 34.60
+  A 0.34 0.34 0.0 0 0 99.34 33.95
+  Q 94.39 32.27 93.08 27.29
+  A 0.20 0.20 0.0 0 0 92.88 27.15
+  A 0.20 0.20 0.0 0 0 92.69 27.29
+  Q 91.37 32.27 86.41 33.94
+  A 0.34 0.34 0.0 0 0 86.41 34.59
+  Q 91.33 36.33 92.75 41.34
+  A 0.12 0.12 0.0 0 0 92.87 41.43
+  Z"
+/>
+<path fill="#39979e" d="
+  M 97.54 21.31
+  Q 103.20 22.70 104.98 27.45
+  Q 105.28 28.23 105.65 28.97
+  A 0.26 0.26 0.0 0 0 106.11 28.96
+  Q 106.52 28.13 106.85 27.30
+  Q 108.71 22.66 114.14 21.28
+  Q 115.99 22.81 118.09 23.62
+  Q 120.74 24.64 128.00 26.84
+  L 128.00 38.31
+  L 109.46 34.40
+  Q 97.35 31.42 93.69 20.59
+  L 97.54 21.31
+  Z"
+/>
+<path fill="#66a7ad" d="
+  M 88.84 26.79
+  Q 84.82 31.79 78.87 33.55
+  Q 75.32 30.06 73.47 25.78
+  Q 81.20 24.50 88.84 26.79
+  Z"
+/>
+<path fill="#84aaad" d="
+  M 71.21 23.04
+  L 73.47 25.78
+  Q 75.32 30.06 78.87 33.55
+  Q 77.14 33.78 76.47 34.42
+  Q 73.95 36.31 72.71 39.11
+  Q 67.83 38.24 65.19 41.20
+  Q 60.64 39.93 56.98 37.02
+  Q 60.85 32.90 62.95 27.71
+  L 71.21 23.04
+  Z"
+/>
+<path fill="#96b4b8" d="
+  M 53.44 26.12
+  L 62.95 27.71
+  Q 60.85 32.90 56.98 37.02
+  L 48.96 36.29
+  L 48.71 28.95
+  L 53.44 26.12
+  Z"
+/>
+<path fill="#66a7ad" d="
+  M 92.88 27.15
+  A 0.20 0.20 0.0 0 1 93.08 27.29
+  Q 94.39 32.27 99.34 33.95
+  A 0.34 0.34 0.0 0 1 99.34 34.60
+  Q 94.42 36.33 92.99 41.34
+  A 0.12 0.12 0.0 0 1 92.87 41.43
+  A 0.12 0.12 0.0 0 1 92.75 41.34
+  Q 91.33 36.33 86.41 34.59
+  A 0.34 0.34 0.0 0 1 86.41 33.94
+  Q 91.37 32.27 92.69 27.29
+  A 0.20 0.20 0.0 0 1 92.88 27.15
+  Z"
+/>
+<path fill="#adbbbf" d="
+  M 41.29 28.20
+  Q 44.94 29.17 48.71 28.95
+  L 48.96 36.29
+  L 35.84 42.51
+  Q 34.23 39.04 30.24 38.94
+  Q 33.64 35.03 34.98 30.17
+  L 41.29 28.20
+  Z"
+/>
+<path fill="#c2c3c8" d="
+  M 16.28 28.28
+  Q 25.55 29.96 34.98 30.17
+  Q 33.64 35.03 30.24 38.94
+  Q 24.83 38.47 23.09 42.79
+  L 0.00 45.26
+  L 0.00 30.75
+  L 16.28 28.28
+  Z"
+/>
+<path fill="#7e9998" d="
+  M 76.47 34.42
+  C 82.55 35.99 86.99 38.46 90.30 44.01
+  Q 83.66 44.81 77.23 47.00
+  Q 78.20 40.22 72.71 39.11
+  Q 73.95 36.31 76.47 34.42
+  Z"
+/>
+<path fill="#4f8d8e" d="
+  M 109.46 34.40
+  L 128.00 38.31
+  L 128.00 41.37
+  Q 115.72 39.86 103.84 36.23
+  L 109.46 34.40
+  Z"
+/>
+<path fill="#ada9a7" d="
+  M 48.96 36.29
+  L 56.98 37.02
+  Q 60.64 39.93 65.19 41.20
+  Q 64.18 42.97 64.22 44.80
+  Q 54.22 47.70 45.00 52.37
+  L 36.01 54.06
+  L 35.84 42.51
+  L 48.96 36.29
+  Z"
+/>
+<path fill="#638885" d="
+  M 103.84 36.23
+  Q 115.72 39.86 128.00 41.37
+  L 128.00 49.04
+  Q 111.69 48.08 96.27 42.74
+  Q 99.23 38.48 103.84 36.23
+  Z"
+/>
+<path fill="#ffffff" d="
+  M 30.24 38.94
+  Q 34.23 39.04 35.84 42.51
+  L 36.01 54.06
+  L 36.05 63.53
+  L 36.15 76.24
+  Q 36.28 80.93 37.90 85.22
+  C 41.17 92.71 50.13 93.35 56.86 90.98
+  A 3.79 3.65 17.4 0 0 57.72 90.55
+  Q 63.25 86.76 63.69 79.53
+  L 64.18 72.04
+  L 64.19 62.03
+  L 64.20 56.71
+  L 64.22 44.80
+  Q 64.18 42.97 65.19 41.20
+  Q 67.83 38.24 72.71 39.11
+  Q 78.20 40.22 77.23 47.00
+  L 77.30 54.21
+  L 77.27 64.03
+  L 77.26 73.79
+  Q 77.51 82.69 74.21 90.93
+  C 68.43 102.66 58.15 104.91 45.79 104.19
+  Q 34.59 103.15 28.31 94.95
+  Q 25.21 90.21 24.03 84.78
+  L 22.94 74.03
+  L 22.96 66.78
+  L 22.98 59.78
+  L 23.00 52.28
+  L 23.09 42.79
+  Q 24.83 38.47 30.24 38.94
+  Z"
+/>
+<path fill="#cdb4b2" d="
+  M 23.09 42.79
+  L 23.00 52.28
+  L 0.00 55.76
+  L 0.00 45.26
+  L 23.09 42.79
+  Z"
+/>
+<path fill="#8c8c84" d="
+  M 90.30 44.01
+  L 92.90 50.98
+  Q 93.03 51.80 92.71 53.27
+  L 87.78 53.97
+  L 77.30 54.21
+  L 77.23 47.00
+  Q 83.66 44.81 90.30 44.01
+  Z"
+/>
+<path fill="#7b8279" d="
+  M 128.00 49.04
+  L 128.00 54.41
+  Q 110.39 52.84 92.71 53.27
+  Q 93.03 51.80 92.90 50.98
+  Q 94.00 46.12 96.27 42.74
+  Q 111.69 48.08 128.00 49.04
+  Z"
+/>
+<path fill="#af9991" d="
+  M 64.22 44.80
+  L 64.20 56.71
+  C 57.35 57.10 50.56 56.35 45.00 52.37
+  Q 54.22 47.70 64.22 44.80
+  Z"
+/>
+<path fill="#bf9387" d="
+  M 45.00 52.37
+  C 50.56 56.35 57.35 57.10 64.20 56.71
+  L 64.19 62.03
+  L 36.05 63.53
+  L 36.01 54.06
+  L 45.00 52.37
+  Z"
+/>
+<path fill="#d1a49c" d="
+  M 23.00 52.28
+  L 22.98 59.78
+  L 0.00 62.00
+  L 0.00 55.76
+  L 23.00 52.28
+  Z"
+/>
+<path fill="#8b7b6d" d="
+  M 128.00 54.41
+  L 128.00 57.89
+  Q 113.18 56.87 98.51 58.52
+  Q 95.94 55.44 90.71 56.41
+  L 87.78 53.97
+  L 92.71 53.27
+  Q 110.39 52.84 128.00 54.41
+  Z"
+/>
+<path fill="#a28273" d="
+  M 87.78 53.97
+  L 90.71 56.41
+  Q 85.71 57.53 86.26 64.06
+  L 77.27 64.03
+  L 77.30 54.21
+  L 87.78 53.97
+  Z"
+/>
+<path fill="#ffffff" d="
+  M 98.51 58.52
+  Q 99.80 60.91 99.53 64.05
+  L 99.53 71.55
+  L 99.53 81.06
+  L 99.53 89.80
+  Q 99.52 94.02 99.42 98.25
+  Q 99.27 104.46 93.00 104.53
+  Q 86.52 104.60 86.36 98.25
+  Q 86.25 93.52 86.24 88.79
+  L 86.24 73.29
+  L 86.26 64.06
+  Q 85.71 57.53 90.71 56.41
+  Q 95.94 55.44 98.51 58.52
+  Z"
+/>
+<path fill="#9a7360" d="
+  M 128.00 57.89
+  L 128.00 63.88
+  L 99.53 64.05
+  Q 99.80 60.91 98.51 58.52
+  Q 113.18 56.87 128.00 57.89
+  Z"
+/>
+<path fill="#d4978b" d="
+  M 22.98 59.78
+  L 22.96 66.78
+  L 0.00 68.74
+  L 0.00 62.00
+  L 22.98 59.78
+  Z"
+/>
+<path fill="#c78472" d="
+  M 64.19 62.03
+  L 64.18 72.04
+  L 36.15 76.24
+  L 36.05 63.53
+  L 64.19 62.03
+  Z"
+/>
+<path fill="#b06a52" d="
+  M 86.26 64.06
+  L 86.24 73.29
+  L 77.26 73.79
+  L 77.27 64.03
+  L 86.26 64.06
+  Z"
+/>
+<path fill="#b06a52" d="
+  M 128.00 63.88
+  L 128.00 70.63
+  L 99.53 71.55
+  L 99.53 64.05
+  L 128.00 63.88
+  Z"
+/>
+<path fill="#d78a79" d="
+  M 22.96 66.78
+  L 22.94 74.03
+  L 0.00 76.75
+  L 0.00 68.74
+  L 22.96 66.78
+  Z"
+/>
+<path fill="#c76041" d="
+  M 128.00 70.63
+  L 128.00 74.24
+  L 127.78 78.47
+  L 99.53 81.06
+  L 99.53 71.55
+  L 128.00 70.63
+  Z"
+/>
+<path fill="#d2765d" d="
+  M 64.18 72.04
+  L 63.69 79.53
+  L 37.90 85.22
+  Q 36.28 80.93 36.15 76.24
+  L 64.18 72.04
+  Z"
+/>
+<path fill="#c76041" d="
+  M 86.24 73.29
+  L 86.24 88.79
+  L 74.21 90.93
+  Q 77.51 82.69 77.26 73.79
+  L 86.24 73.29
+  Z"
+/>
+<path fill="#d2765d" d="
+  M 22.94 74.03
+  L 24.03 84.78
+  L 0.00 85.75
+  L 0.00 76.75
+  L 22.94 74.03
+  Z"
+/>
+<path fill="#ec4d21" d="
+  M 128.00 74.24
+  L 128.00 99.34
+  C 110.17 103.34 95.38 111.65 86.44 128.00
+  L 0.00 128.00
+  L 0.00 107.86
+  Q 23.15 109.32 45.79 104.19
+  C 58.15 104.91 68.43 102.66 74.21 90.93
+  L 86.24 88.79
+  Q 86.25 93.52 86.36 98.25
+  Q 86.52 104.60 93.00 104.53
+  Q 99.27 104.46 99.42 98.25
+  Q 99.52 94.02 99.53 89.80
+  L 127.23 85.44
+  A 0.59 0.59 0.0 0 0 127.73 84.86
+  L 127.78 78.47
+  L 128.00 74.24
+  Z"
+/>
+<path fill="#e45b37" d="
+  M 127.78 78.47
+  L 127.73 84.86
+  A 0.59 0.59 0.0 0 1 127.23 85.44
+  L 99.53 89.80
+  L 99.53 81.06
+  L 127.78 78.47
+  Z"
+/>
+<path fill="#e06b4e" d="
+  M 63.69 79.53
+  Q 63.25 86.76 57.72 90.55
+  A 3.79 3.65 17.4 0 1 56.86 90.98
+  C 50.13 93.35 41.17 92.71 37.90 85.22
+  L 63.69 79.53
+  Z"
+/>
+<path fill="#e06b4e" d="
+  M 24.03 84.78
+  Q 25.21 90.21 28.31 94.95
+  L 0.00 95.49
+  L 0.00 85.75
+  L 24.03 84.78
+  Z"
+/>
+<path fill="#e45b37" d="
+  M 28.31 94.95
+  Q 34.59 103.15 45.79 104.19
+  Q 23.15 109.32 0.00 107.86
+  L 0.00 95.49
+  L 28.31 94.95
+  Z"
+/>
+<path fill="#fe3d09" d="
+  M 128.00 99.34
+  L 128.00 128.00
+  L 86.44 128.00
+  C 95.38 111.65 110.17 103.34 128.00 99.34
+  Z"
+/>
+</svg>
