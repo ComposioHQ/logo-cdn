@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0.00 0.00 512.00 512.00" width="128" height="128">
+<rect fill="#ac75ff" x="-78.84" y="-16.64" transform="translate(199.61,69.53) rotate(-0.1)" width="157.68" height="33.28" rx="16.27"/>
+<rect fill="#ac75ff" x="-93.19" y="-16.62" transform="translate(156.57,116.18) rotate(-0.1)" width="186.38" height="33.24" rx="16.30"/>
+<rect fill="#ac75ff" x="-102.77" y="-16.65" transform="translate(115.89,162.79) rotate(-0.1)" width="205.54" height="33.30" rx="16.36"/>
+<rect fill="#ac75ff" x="-102.77" y="-16.65" transform="translate(115.89,209.47) rotate(0.1)" width="205.54" height="33.30" rx="16.36"/>
+<rect fill="#ac75ff" x="-78.81" y="-16.66" transform="translate(312.07,209.40) rotate(-0.1)" width="157.62" height="33.32" rx="16.29"/>
+<rect fill="#ac75ff" x="-93.19" y="-16.65" transform="translate(156.57,256.06) rotate(0.1)" width="186.38" height="33.30" rx="16.33"/>
+<rect fill="#ac75ff" x="-93.19" y="-16.65" transform="translate(355.12,256.06) rotate(0.1)" width="186.38" height="33.30" rx="16.33"/>
+<rect fill="#ac75ff" x="-78.84" y="-16.64" transform="translate(199.61,302.73) rotate(-0.1)" width="157.68" height="33.28" rx="16.27"/>
+<rect fill="#ac75ff" x="-102.77" y="-16.66" transform="translate(395.80,302.67) rotate(-0.1)" width="205.54" height="33.32" rx="16.36"/>
+<rect fill="#ac75ff" x="292.98" y="332.68" width="205.60" height="33.30" rx="16.36"/>
+<rect fill="#ac75ff" x="261.90" y="379.35" width="186.42" height="33.28" rx="16.32"/>
+<rect fill="#ac75ff" x="-78.83" y="-16.66" transform="translate(312.07,442.60) rotate(0.1)" width="157.66" height="33.32" rx="16.29"/>
+</svg>
