@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<svg height="128" width="128" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
   <defs>
     <linearGradient id="tile-gradient" x1="40.5" y1="396" x2="360" y2="35" gradientUnits="userSpaceOnUse">
       <stop stop-color="#377FEA"/>
@@ -6,7 +6,7 @@
     </linearGradient>
   </defs>
   <g transform="scale(2.5)">
-    <rect width="128" height="128" rx="115" fill="url(#tile-gradient)"/>
+    <rect width="400" height="400" rx="115" fill="url(#tile-gradient)"/>
     <g fill="#fff">
       <rect x="116" width="25" height="75"/>
       <rect x="116" y="325" width="25" height="75"/>
